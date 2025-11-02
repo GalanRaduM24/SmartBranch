@@ -1,0 +1,762 @@
+{
+  "source": "c:\\Users\\radum\\Desktop\\Raiffeisen\\git_folder\\competition.json",
+  "count": 189,
+  "data": [
+    {
+      "name": "Agentia Bucuresti Plaza Mall",
+      "profit": 1782.0
+    },
+    {
+      "name": "Agentia Bucuresti AFI Cotroceni Mall",
+      "profit": 16920.0
+    },
+    {
+      "name": "Agentia Bucuresti Park Lake Mall",
+      "profit": 1087.0
+    },
+    {
+      "name": "Agentia Bucuresti Militari Shopping Mall",
+      "profit": 34145.0
+    },
+    {
+      "name": "Agentia Mega Mall",
+      "profit": 18049.0
+    },
+    {
+      "name": "Agentia Auchan Pallady Mall",
+      "profit": 47348.0
+    },
+    {
+      "name": "Agentia Sun Plaza Mall",
+      "profit": 28010.0
+    },
+    {
+      "name": "Agentia Auchan Vitan Mall",
+      "profit": 11432.0
+    },
+    {
+      "name": "Agentia Bucuresti Mall",
+      "profit": 38828.0
+    },
+    {
+      "name": "Agentia Bucuresti Baneasa Mall",
+      "profit": 8859.0
+    },
+    {
+      "name": "Agentia Colosseum Mall",
+      "profit": 36528.0
+    },
+    {
+      "name": "Agentia Bucuresti Promenada Mall",
+      "profit": 14303.0
+    },
+    {
+      "name": "Agentia Veranda Mall",
+      "profit": 13330.0
+    },
+    {
+      "name": "Agentia Basarabia",
+      "profit": 28141.0
+    },
+    {
+      "name": "Agentia Rosetti",
+      "profit": 43824.0
+    },
+    {
+      "name": "Agentia Dimitrie Pompeiu",
+      "profit": 40855.0
+    },
+    {
+      "name": "Agentia Victoria",
+      "profit": 36064.0
+    },
+    {
+      "name": "Agentia Domenii",
+      "profit": 21887.0
+    },
+    {
+      "name": "Agentia 1 Mai",
+      "profit": 28036.0
+    },
+    {
+      "name": "Agentia Lujerului",
+      "profit": 32786.0
+    },
+    {
+      "name": "Agentia Libertatii",
+      "profit": 44014.0
+    },
+    {
+      "name": "Agentia Berceni",
+      "profit": 18352.0
+    },
+    {
+      "name": "Agentia Bucurestii Noi",
+      "profit": 5900.0
+    },
+    {
+      "name": "Agentia Brancoveanu",
+      "profit": 25954.0
+    },
+    {
+      "name": "Agentia Coposu",
+      "profit": 19160.0
+    },
+    {
+      "name": "Agentia Decebal",
+      "profit": 26502.0
+    },
+    {
+      "name": "Agentia Ghencea",
+      "profit": 49054.0
+    },
+    {
+      "name": "Agentia Piata Romana",
+      "profit": 18410.0
+    },
+    {
+      "name": "Agentia Apusului",
+      "profit": 24759.0
+    },
+    {
+      "name": "Agentia Gorjului",
+      "profit": 16119.0
+    },
+    {
+      "name": "Agentia Lacul Tei",
+      "profit": 11014.0
+    },
+    {
+      "name": "Agentia Patrascanu",
+      "profit": 48702.0
+    },
+    {
+      "name": "Agentia Titan",
+      "profit": 2569.0
+    },
+    {
+      "name": "Agentia Universitate",
+      "profit": 33737.0
+    },
+    {
+      "name": "Agentia Theodor Pallady",
+      "profit": 26800.0
+    },
+    {
+      "name": "Agentia Centrul Civic",
+      "profit": 34457.0
+    },
+    {
+      "name": "Agentia Unirii Bucuresti",
+      "profit": 34495.0
+    },
+    {
+      "name": "Sucursala Bucuresti Vest",
+      "profit": 44541.0
+    },
+    {
+      "name": "Agentia Marriott",
+      "profit": 25635.0
+    },
+    {
+      "name": "Agentia Perla Bucuresti",
+      "profit": 42728.0
+    },
+    {
+      "name": "Agentia Piata Chibrit",
+      "profit": 16237.0
+    },
+    {
+      "name": "Agentia Mosilor",
+      "profit": 34788.0
+    },
+    {
+      "name": "Agentia Sebastian",
+      "profit": 19885.0
+    },
+    {
+      "name": "Stup",
+      "profit": 30073.0
+    },
+    {
+      "name": "Agentia Stirbei Voda",
+      "profit": 6424.0
+    },
+    {
+      "name": "Agentia Drumul Taberei",
+      "profit": 18438.0
+    },
+    {
+      "name": "Agentia Valea Argesului",
+      "profit": 43278.0
+    },
+    {
+      "name": "Sucursala Bucuresti Est",
+      "profit": 26677.0
+    },
+    {
+      "name": "Agentia Amzei",
+      "profit": 42746.0
+    },
+    {
+      "name": "Agentia Rahova",
+      "profit": 47482.0
+    },
+    {
+      "name": "Agentia Bagdasar",
+      "profit": 49812.0
+    },
+    {
+      "name": "Sucursala Bucuresti Nord",
+      "profit": 26275.0
+    },
+    {
+      "name": "Agentia Doamna Ghica",
+      "profit": 37712.0
+    },
+    {
+      "name": "Agentia Calea Giurgiului",
+      "profit": 25709.0
+    },
+    {
+      "name": "Agentia Bucur Obor",
+      "profit": 13677.0
+    },
+    {
+      "name": "Agentia Iancului",
+      "profit": 3007.0
+    },
+    {
+      "name": "Agentia Mihai Bravu",
+      "profit": 19051.0
+    },
+    {
+      "name": "Agentia Dristor",
+      "profit": 14415.0
+    },
+    {
+      "name": "Agentia Vitan",
+      "profit": 25940.0
+    },
+    {
+      "name": "Agentia Soseaua Oltenitei",
+      "profit": 16644.0
+    },
+    {
+      "name": "Agentia Oraselul Copiilor",
+      "profit": 7281.0
+    },
+    {
+      "name": "Agentia Pantelimon",
+      "profit": 10946.0
+    },
+    {
+      "name": "Agentia Morarilor",
+      "profit": 38411.0
+    },
+    {
+      "name": "Agentia Stefan Cel Mare",
+      "profit": 42792.0
+    },
+    {
+      "name": "Agentia Crangasi",
+      "profit": 16214.0
+    },
+    {
+      "name": "Agentia Sema Parc",
+      "profit": 23830.0
+    },
+    {
+      "name": "Agentia Timpuri Noi",
+      "profit": 28282.0
+    },
+    {
+      "name": "Agentia Dorobanti",
+      "profit": 30328.0
+    },
+    {
+      "name": "Agentia Aviatiei",
+      "profit": 40818.0
+    },
+    {
+      "name": "Agentia Gara De Nord",
+      "profit": 35089.0
+    },
+    {
+      "name": "Agentia Valea Ialomitei",
+      "profit": 38141.0
+    },
+    {
+      "name": "Agentia Tineretului",
+      "profit": 13463.0
+    },
+    {
+      "name": "Agentia Lipscani",
+      "profit": 3934.0
+    },
+    {
+      "name": "Agentia Margeanului",
+      "profit": 43096.0
+    },
+    {
+      "name": "Agentia Divizia pentru Medici Bucuresti",
+      "profit": 39847.0
+    },
+    {
+      "name": "BCR Unirea Center",
+      "profit": 23386.0
+    },
+    {
+      "name": "BCR Unirea",
+      "profit": 22483.0
+    },
+    {
+      "name": "BCR Izvor",
+      "profit": 45275.0
+    },
+    {
+      "name": "BCR Universitate",
+      "profit": 37049.0
+    },
+    {
+      "name": "BCR Libertatii",
+      "profit": 37847.0
+    },
+    {
+      "name": "BCR Nerva Traian",
+      "profit": 46493.0
+    },
+    {
+      "name": "BCR Gheorghe Sincai",
+      "profit": 46985.0
+    },
+    {
+      "name": "BCR Unic",
+      "profit": 23975.0
+    },
+    {
+      "name": "BCR Serban Voda",
+      "profit": 38874.0
+    },
+    {
+      "name": "BCR Romana",
+      "profit": 3009.0
+    },
+    {
+      "name": "BCR Plevnei",
+      "profit": 46335.0
+    },
+    {
+      "name": "BCR Sector 5",
+      "profit": 35797.0
+    },
+    {
+      "name": "BCR Mosilor",
+      "profit": 44610.0
+    },
+    {
+      "name": "BCR Dristor",
+      "profit": 27762.0
+    },
+    {
+      "name": "BCR Sebastian",
+      "profit": 10471.0
+    },
+    {
+      "name": "BCR Sector 3",
+      "profit": 23515.0
+    },
+    {
+      "name": "BCR Mihai Bravu",
+      "profit": 25900.0
+    },
+    {
+      "name": "BCR Sector 1",
+      "profit": 9251.0
+    },
+    {
+      "name": "BCR Stefan cel Mare",
+      "profit": 47448.0
+    },
+    {
+      "name": "BCR Dorobanti",
+      "profit": 16026.0
+    },
+    {
+      "name": "BCR Piata Victoriei",
+      "profit": 5030.0
+    },
+    {
+      "name": "BCR Constantin Brancoveanu",
+      "profit": 38056.0
+    },
+    {
+      "name": "BCR Bobocica",
+      "profit": 10345.0
+    },
+    {
+      "name": "BCR Sector 2",
+      "profit": 45915.0
+    },
+    {
+      "name": "BCR Grivita",
+      "profit": 39082.0
+    },
+    {
+      "name": "BCR Park Lake",
+      "profit": 37414.0
+    },
+    {
+      "name": "BCR Toporasi",
+      "profit": 32555.0
+    },
+    {
+      "name": "BCR The Bridge",
+      "profit": 48606.0
+    },
+    {
+      "name": "BCR Lacul Tei",
+      "profit": 3217.0
+    },
+    {
+      "name": "BCR Politehnica",
+      "profit": 46141.0
+    },
+    {
+      "name": "BCR Rahova",
+      "profit": 3649.0
+    },
+    {
+      "name": "BCR Dr. Obregia",
+      "profit": 8234.0
+    },
+    {
+      "name": "BCR Ion Mihalache",
+      "profit": 34773.0
+    },
+    {
+      "name": "BCR Sector 6",
+      "profit": 35325.0
+    },
+    {
+      "name": "BCR Colentina",
+      "profit": 22308.0
+    },
+    {
+      "name": "BCR Drumul Taberei 34",
+      "profit": 46365.0
+    },
+    {
+      "name": "BCR Oltenitei",
+      "profit": 24214.0
+    },
+    {
+      "name": "BCR Balta Alba",
+      "profit": 2273.0
+    },
+    {
+      "name": "BCR Private Banking Bucuresti",
+      "profit": 29794.0
+    },
+    {
+      "name": "BCR Crangasi",
+      "profit": 14555.0
+    },
+    {
+      "name": "BCR Giurgiului",
+      "profit": 28227.0
+    },
+    {
+      "name": "BCR Mall Plaza",
+      "profit": 30504.0
+    },
+    {
+      "name": "BCR Lujerului",
+      "profit": 8943.0
+    },
+    {
+      "name": "BCR Ghencea",
+      "profit": 16991.0
+    },
+    {
+      "name": "BCR Th. Pallady",
+      "profit": 20099.0
+    },
+    {
+      "name": "BCR Berceni",
+      "profit": 3142.0
+    },
+    {
+      "name": "BCR Pantelimon",
+      "profit": 35194.0
+    },
+    {
+      "name": "BCR Iris Titan",
+      "profit": 47159.0
+    },
+    {
+      "name": "BCR WTC",
+      "profit": 15544.0
+    },
+    {
+      "name": "BCR Pipera",
+      "profit": 18304.0
+    },
+    {
+      "name": "BCR Pantelimon II",
+      "profit": 29285.0
+    },
+    {
+      "name": "BCR Drumul Taberei",
+      "profit": 19314.0
+    },
+    {
+      "name": "BCR Piata Chibrit",
+      "profit": 30983.0
+    },
+    {
+      "name": "BCR Vergului (Cora)",
+      "profit": 8936.0
+    },
+    {
+      "name": "BCR Titan",
+      "profit": 30738.0
+    },
+    {
+      "name": "BCR Popesti Leordeni",
+      "profit": 46842.0
+    },
+    {
+      "name": "BCR Iuliu Maniu",
+      "profit": 8896.0
+    },
+    {
+      "name": "BCR Ikea Pallady",
+      "profit": 17637.0
+    },
+    {
+      "name": "BCR Ikea Baneasa",
+      "profit": 5072.0
+    },
+    {
+      "name": "BCR Baneasa",
+      "profit": 6293.0
+    },
+    {
+      "name": "BCR Voluntari",
+      "profit": 4707.0
+    },
+    {
+      "name": "BCR Bucurestii Noi",
+      "profit": 26388.0
+    },
+    {
+      "name": "BCR Bragadiru",
+      "profit": 9124.0
+    },
+    {
+      "name": "BCR Otopeni",
+      "profit": 10969.0
+    },
+    {
+      "name": "BCR Buftea",
+      "profit": 30286.0
+    },
+    {
+      "name": "BCR Bolintin Vale",
+      "profit": 28050.0
+    },
+    {
+      "name": "BCR Videle",
+      "profit": 29726.0
+    },
+    {
+      "name": "BCR Titu",
+      "profit": 19633.0
+    },
+    {
+      "name": "BCR Urziceni",
+      "profit": 46742.0
+    },
+    {
+      "name": "BCR Ploiesti Sud",
+      "profit": 20112.0
+    },
+    {
+      "name": "ING Office Theodor Pallady",
+      "profit": 40829.0
+    },
+    {
+      "name": "ING Bank Obregia",
+      "profit": 32450.0
+    },
+    {
+      "name": "ING Office Bucur Obor",
+      "profit": 36748.0
+    },
+    {
+      "name": "ING Office Cotroceni Mall",
+      "profit": 15434.0
+    },
+    {
+      "name": "ING Office Stefan cel Mare Polona",
+      "profit": 45291.0
+    },
+    {
+      "name": "ING Office Mosilor",
+      "profit": 48377.0
+    },
+    {
+      "name": "ING Office Titan",
+      "profit": 13027.0
+    },
+    {
+      "name": "ING Office Buzesti",
+      "profit": 16667.0
+    },
+    {
+      "name": "ING Bank Uverturii",
+      "profit": 34915.0
+    },
+    {
+      "name": "ING Office 1 Decembrie",
+      "profit": 18479.0
+    },
+    {
+      "name": "ING Office 13 Septembrie",
+      "profit": 7415.0
+    },
+    {
+      "name": "ING Office Alba Iulia",
+      "profit": 35522.0
+    },
+    {
+      "name": "ING Office Bucurestii Noi",
+      "profit": 8137.0
+    },
+    {
+      "name": "ING Office Aviatiei",
+      "profit": 33191.0
+    },
+    {
+      "name": "ING Office Balcescu",
+      "profit": 45147.0
+    },
+    {
+      "name": "ING Office Baneasa",
+      "profit": 39931.0
+    },
+    {
+      "name": "ING Office Brancoveanu",
+      "profit": 2074.0
+    },
+    {
+      "name": "ING Office Dorobanti",
+      "profit": 18823.0
+    },
+    {
+      "name": "ING Office Dristor",
+      "profit": 12332.0
+    },
+    {
+      "name": "ING Office Drumul Taberei",
+      "profit": 20200.0
+    },
+    {
+      "name": "ING Office Gara de Nord",
+      "profit": 26832.0
+    },
+    {
+      "name": "ING Office Giurgiului",
+      "profit": 47262.0
+    },
+    {
+      "name": "ING Office Granitului",
+      "profit": 31769.0
+    },
+    {
+      "name": "ING Office Mihalache",
+      "profit": 35932.0
+    },
+    {
+      "name": "ING Office Militari",
+      "profit": 4406.0
+    },
+    {
+      "name": "ING Office Nerva Traian",
+      "profit": 44619.0
+    },
+    {
+      "name": "ING Bank Pantelimon",
+      "profit": 6278.0
+    },
+    {
+      "name": "ING Office Tineretului",
+      "profit": 23335.0
+    },
+    {
+      "name": "ING Office Titulescu",
+      "profit": 5114.0
+    },
+    {
+      "name": "ING Office Unirii",
+      "profit": 37064.0
+    },
+    {
+      "name": "ING Office Vitan-Oltenitei",
+      "profit": 35509.0
+    },
+    {
+      "name": "ING Office Colentina",
+      "profit": 30781.0
+    },
+    {
+      "name": "ING Office Gorjului",
+      "profit": 36424.0
+    },
+    {
+      "name": "ING Office Oltenitei",
+      "profit": 28720.0
+    },
+    {
+      "name": "ING Office Tricodava",
+      "profit": 46988.0
+    },
+    {
+      "name": "ING Bank Victoriei",
+      "profit": 35978.0
+    },
+    {
+      "name": "ING Bank Decebal",
+      "profit": 20372.0
+    },
+    {
+      "name": "ING Bank Opera",
+      "profit": 6980.0
+    },
+    {
+      "name": "ING Office Costin Georgian",
+      "profit": 12814.0
+    },
+    {
+      "name": "ING Office Crangasi",
+      "profit": 27527.0
+    },
+    {
+      "name": "ING Office Expozitiei",
+      "profit": 8717.0
+    },
+    {
+      "name": "ING Office Sebastian",
+      "profit": 27659.0
+    },
+    {
+      "name": "ING Office Splai Centru Vechi",
+      "profit": 33861.0
+    },
+    {
+      "name": "ING Office Park Lake",
+      "profit": 45211.0
+    }
+  ]
+}

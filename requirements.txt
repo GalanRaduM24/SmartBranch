@@ -1,0 +1,21 @@
+# Database
+psycopg2-binary==2.9.11
+sqlalchemy==2.0.44
+
+# Data processing
+pandas==2.3.0
+numpy
+
+# ML
+scikit-learn
+lightgbm
+shap
+
+# MCP Server
+mcp
+
+# Environment
+python-dotenv
+
+# AWS (optional, for Bedrock integration)
+boto3

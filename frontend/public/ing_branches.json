@@ -1,0 +1,222 @@
+[
+  {
+    "name": "ING Office Theodor Pallady",
+    "address": "Bd. Theodor Pallady nr. 2, bl. M2A, parter",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 19:00; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Bank Obregia",
+    "address": "Bd. Al. Obregia nr. 31, bl. I5, parter",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Bucur Obor",
+    "address": "Sos. Mihai Bravu nr. 3, bl. ALMO 3, parter",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Cotroceni Mall",
+    "address": "Bd. Iuliu Maniu nr. 7",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Stefan cel Mare Polona",
+    "address": "Sos. Stefan cel Mare nr. 12, bl. 18",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 18:00; marți: 09:00 - 18:00; miercuri: 09:00 - 18:00; joi: 09:00 - 18:00; vineri: 09:00 - 18:00"
+  },
+  {
+    "name": "ING Office Mosilor",
+    "address": "Calea Mosilor nr. 225, bl. 33-35",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 13:00, 13:30 - 17:30; marți: 09:00 - 13:00, 13:30 - 17:30; miercuri: 09:00 - 13:00, 13:30 - 17:30; joi: 09:00 - 13:00, 13:30 - 17:30; vineri: 09:00 - 13:00, 13:30 - 17:30"
+  },
+  {
+    "name": "ING Office Titan",
+    "address": "Bd. N. Grigorescu nr. 31A, bl. N21, parter",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 18:00; marți: 09:00 - 18:00; miercuri: 09:00 - 18:00; joi: 09:00 - 18:00; vineri: 09:00 - 18:00"
+  },
+  {
+    "name": "ING Office Buzesti",
+    "address": "Str. Buzesti nr. 63-69",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 08:30 - 18:00; marți: 08:30 - 18:00; miercuri: 08:30 - 18:00; joi: 08:30 - 18:00; vineri: 08:30 - 18:00"
+  },
+  {
+    "name": "ING Bank Uverturii",
+    "address": "Bld. Uverturii nr. 49",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office 1 Decembrie",
+    "address": "Bd. 1 Decembrie 1918 nr. 37",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 13:00, 13:30 - 17:30; marți: 09:00 - 13:00, 13:30 - 17:30; miercuri: 09:00 - 13:00, 13:30 - 17:30; joi: 09:00 - 13:00, 13:30 - 17:30; vineri: 09:00 - 13:00, 13:30 - 17:30"
+  },
+  {
+    "name": "ING Office 13 Septembrie",
+    "address": "Calea 13 Septembrie nr. 107-109",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Alba Iulia",
+    "address": "P-ta. Alba Iulia nr. 2, bl. I1, parter",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Bucurestii Noi",
+    "address": "Bld. Bucurestii Noi nr. 70",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Aviatiei",
+    "address": "Sos. Pipera nr. 35, bloc 5B",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Balcescu",
+    "address": "Bd. Nicolae Balcescu nr. 22",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Baneasa",
+    "address": "Sos. Bucuresti-Ploiesti nr. 24-28",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Brancoveanu",
+    "address": "Bd. C-tin Brancoveanu nr. 114, bl. M1/1",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 19:00; marți: 09:00 - 19:00; miercuri: 09:00 - 19:00; joi: 09:00 - 19:00; vineri: 09:00 - 19:00"
+  },
+  {
+    "name": "ING Office Dorobanti",
+    "address": "Calea Dorobanti nr. 135-145",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Dristor",
+    "address": "Str. Dristorului nr. 96, bl. 17, parter",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 18:00; marți: 09:00 - 18:00; miercuri: 09:00 - 18:00; joi: 09:00 - 18:00; vineri: 09:00 - 18:00"
+  },
+  {
+    "name": "ING Office Drumul Taberei",
+    "address": "Drumul Taberei nr. 90, bl. C8",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 18:00; marți: 09:00 - 18:00; miercuri: 09:00 - 18:00; joi: 09:00 - 18:00; vineri: 09:00 - 18:00"
+  },
+  {
+    "name": "ING Office Gara de Nord",
+    "address": "Calea Grivitei nr. 163",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Giurgiului",
+    "address": "Sos. Giurgiului nr. 119, bl. 11, parter",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 13:00, 13:30 - 17:30; marți: 09:00 - 13:00, 13:30 - 17:30; miercuri: 09:00 - 13:00, 13:30 - 17:30; joi: 09:00 - 13:00, 13:30 - 17:30; vineri: 09:00 - 13:00, 13:30 - 17:30"
+  },
+  {
+    "name": "ING Office Granitului",
+    "address": "Sos. Pantelimon nr. 354, bl. 2, parter",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Mihalache",
+    "address": "Bld. Ion Mihalache nr. 104, parter",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Militari",
+    "address": "Bd. Iuliu Maniu nr. 16, bl. 14",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Nerva Traian",
+    "address": "Str. Nerva Traian nr. 5, bl. M65",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 18:00; marți: 09:00 - 18:00; miercuri: 09:00 - 18:00; joi: 09:00 - 18:00; vineri: 09:00 - 18:00"
+  },
+  {
+    "name": "ING Bank Pantelimon",
+    "address": "Sos. Pantelimon nr. 248-250",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Tineretului",
+    "address": "Bd. Gheorghe Sincai nr. 2, bl. 4, parter",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Titulescu",
+    "address": "Sos. N. Titulescu nr. 64, bl. 24A",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Unirii",
+    "address": "Bd. Corneliu Coposu nr. 3, bl. 101",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Vitan-Oltenitei",
+    "address": "Sos. Oltenitei nr. 252, bl. 149, parter",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Colentina",
+    "address": "Sos. Colentina nr. 24, bl. 10",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 18:00; marți: 09:00 - 18:00; miercuri: 09:00 - 18:00; joi: 09:00 - 18:00; vineri: 09:00 - 18:00"
+  },
+  {
+    "name": "ING Office Gorjului",
+    "address": "Bd. Iuliu Maniu nr. 158A, bl. J",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 18:00; marți: 09:00 - 18:00; miercuri: 09:00 - 18:00; joi: 09:00 - 18:00; vineri: 09:00 - 18:00"
+  },
+  {
+    "name": "ING Office Oltenitei",
+    "address": "Sos. Oltenitei nr. 50-52, bl. 7A",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Tricodava",
+    "address": "Str. Brasov nr. 25",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 19:00; marți: 09:00 - 19:00; miercuri: 09:00 - 19:00; joi: 09:00 - 19:00; vineri: 09:00 - 19:00"
+  },
+  {
+    "name": "ING Bank Victoriei",
+    "address": "Calea Victoriei nr. 60-64",
+    "operating_hours": "sâmbătă: 10:00 - 16:00; duminică: 11:00 - 15:00; luni: 09:00 - 18:00; marți: 09:00 - 18:00; miercuri: 09:00 - 18:00; joi: 09:00 - 18:00; vineri: 09:00 - 18:00"
+  },
+  {
+    "name": "ING Bank Decebal",
+    "address": "Bd. Decebal nr. 22, bl. S2B, parter",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Bank Opera",
+    "address": "Str. Costache Negri nr. 1-5",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 18:00; marți: 09:00 - 18:00; miercuri: 09:00 - 18:00; joi: 09:00 - 18:00; vineri: 09:00 - 18:00"
+  },
+  {
+    "name": "ING Office Costin Georgian",
+    "address": "Str. Lucretiu Patrascanu nr. 14",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 18:00; marți: 09:00 - 18:00; miercuri: 09:00 - 18:00; joi: 09:00 - 18:00; vineri: 09:00 - 18:00"
+  },
+  {
+    "name": "ING Office Crangasi",
+    "address": "Calea Crangasi nr. 18",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Expozitiei",
+    "address": "Str. Aviator Popisteanu nr. 54A",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Sebastian",
+    "address": "Calea Ferentari nr. 1, parter",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Splai Centru Vechi",
+    "address": "N/A",
+    "operating_hours": "sâmbătă: Închis; duminică: Închis; luni: 09:00 - 17:30; marți: 09:00 - 17:30; miercuri: 09:00 - 17:30; joi: 09:00 - 17:30; vineri: 09:00 - 17:30"
+  },
+  {
+    "name": "ING Office Park Lake",
+    "address": "Str. Liviu Rebreanu nr. 4",
+    "operating_hours": "sâmbătă: 10:00 - 22:00; duminică: 10:00 - 22:00; luni: 10:00 - 22:00; marți: 10:00 - 22:00; miercuri: 10:00 - 22:00; joi: 10:00 - 22:00; vineri: 10:00 - 22:00"
+  }
+]

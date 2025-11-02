@@ -1,0 +1,36 @@
+{
+  "family": "raiffeisen-mcp-task",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "512",
+  "memory": "1024",
+  "executionRoleArn": "arn:aws:iam::829278436345:role/ecsTaskExecutionRole",
+  "containerDefinitions": [
+    {
+      "name": "mcp-server",
+      "image": "829278436345.dkr.ecr.us-west-2.amazonaws.com/raiffeisen-mcp:latest",
+      "portMappings": [
+        {
+          "containerPort": 8000,
+          "protocol": "tcp"
+        }
+      ],
+      "environment": [
+        {"name": "SUPABASE_DB_HOST", "value": "aws-1-eu-west-1.pooler.supabase.com"},
+        {"name": "SUPABASE_DB_PORT", "value": "5432"},
+        {"name": "SUPABASE_DB_NAME", "value": "postgres"},
+        {"name": "SUPABASE_DB_USER", "value": "postgres.ljetrhxwcklhwivtmwmu"},
+        {"name": "SUPABASE_DB_PASSWORD", "value": "Raiffeisen"}
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/raiffeisen-mcp",
+          "awslogs-region": "us-west-2",
+          "awslogs-stream-prefix": "mcp",
+          "awslogs-create-group": "true"
+        }
+      }
+    }
+  ]
+}

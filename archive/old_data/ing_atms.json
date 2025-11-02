@@ -1,0 +1,510 @@
+{
+  "total": 63,
+  "extracted_at": "2025-11-02T06:05:00.000Z",
+  "atms": [
+    {
+      "name": "Bancomat ING Baneasa Shopping City",
+      "address": "Soseaua Bucuresti - Ploiesti, nr. 42D, incinta Baneasa Shopping City, sector 1, Bucuresti",
+      "latitude": "44.505391",
+      "longitude": "26.081905",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Gara de Nord",
+      "address": "Calea Grivitei, nr. 163, sector 1, Bucuresti",
+      "latitude": "44.468970",
+      "longitude": "26.051688",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Office Cotroceni Mall",
+      "address": "Bulevardul Iuliu Maniu, nr. 7, magazin 303, sector 6, Bucuresti",
+      "latitude": "44.434292",
+      "longitude": "26.052632",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Victoriei",
+      "address": "Calea Victoriei, nr.60-64, sector 1, Bucuresti, Sectorul 3",
+      "latitude": "44.437484",
+      "longitude": "26.097617",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Office Sebastian",
+      "address": "Piata Rahova, nr.293, bl.81A, parter, sector 5, Bucuresti",
+      "latitude": "44.388080",
+      "longitude": "26.071440",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Office Militari",
+      "address": "Bulevardul Iuliu Maniu, nr. 16, bl. 14, sector 6, Bucuresti, Sectorul 6",
+      "latitude": "44.433933",
+      "longitude": "26.009645",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Colentina",
+      "address": "Soseaua Colentina, nr. 24, bl. 10, sector 2, Bucuresti",
+      "latitude": "44.466029",
+      "longitude": "26.137434",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Mega Image Vitan - Bucuresti",
+      "address": "Calea Vitan, nr. 13-19, sector 3, Bucuresti, Sectorul 3",
+      "latitude": "44.422591",
+      "longitude": "26.124049",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Crangasi",
+      "address": "Calea Crangasi, nr. 18, sector 6, Bucuresti, Sectorul 6",
+      "latitude": "44.452520",
+      "longitude": "26.041486",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Mosilor",
+      "address": "Calea Mosilor, nr. 284, bl. 22A, sector 2, Bucuresti, Sectorul 3",
+      "latitude": "44.438323",
+      "longitude": "26.115161",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Theodor Pallady",
+      "address": "Bulevardul Pallady Theodor, nr. 2, bl.M2A, parter, sector 3, Bucuresti, Sectorul 3",
+      "latitude": "44.412471",
+      "longitude": "26.164751",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Dristor",
+      "address": "Strada Dristorului, nr. 96, bl. 17, sector 3, Bucuresti, Sectorul 3",
+      "latitude": "44.423362",
+      "longitude": "26.137720",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Dorobanti",
+      "address": "Calea Dorobantilor, nr. 135-145, sector 1, Bucuresti, Sectorul 1",
+      "latitude": "44.456125",
+      "longitude": "26.096617",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Aviatiei",
+      "address": "Soseaua Pipera, nr. 35, bloc 5B, sector 1, Bucuresti",
+      "latitude": "44.479874",
+      "longitude": "26.100776",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Office Stefan cel Mare Lizeanu",
+      "address": "Soseaua Stefan cel Mare, nr. 56-58, sector 2, Bucuresti, Sectorul 2",
+      "latitude": "44.452198",
+      "longitude": "26.117924",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Mihalache",
+      "address": "Bulevardul Ion Mihalache, nr. 109, bl. 13A, sector 1, Bucuresti, Sectorul 1",
+      "latitude": "44.460700",
+      "longitude": "26.073927",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Office Lacul Tei",
+      "address": "Bulevardul Lacul Tei, nr. 121, sector 2, Bucuresti, Sectorul 2",
+      "latitude": "44.462891",
+      "longitude": "26.121039",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office 13 Septembrie",
+      "address": "Calea 13 Septembrie, nr. 107-109, bl. 103-105, sector 5, Bucuresti",
+      "latitude": "44.424508",
+      "longitude": "26.076687",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Media Pro Aurel Vlaicu - Bucuresti",
+      "address": "Strada Aurel Vlaicu, nr. 62-66, parter, sector 2, Bucuresti",
+      "latitude": "44.447204",
+      "longitude": "26.106035",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Office Stefan cel Mare Polona",
+      "address": "Soseaua Stefan cel Mare, nr.12, bl.18, sector 1, Bucuresti, Sectorul 2",
+      "latitude": "44.452791",
+      "longitude": "26.102337",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Office Vitan-Oltenitei",
+      "address": "Soseaua Oltenitei, nr. 252, bl. 149, parter, sector 4, Bucuresti",
+      "latitude": "44.386545",
+      "longitude": "26.137944",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Gorjului",
+      "address": "Bulevardul Iuliu Maniu, nr. 158A, bl. J, sector 6, Bucuresti, Sectorul 6",
+      "latitude": "44.434186",
+      "longitude": "26.016222",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Oltenitei",
+      "address": "Soseaua Oltenitei, nr. 50-52, bl. 7A, sc. 1, sector 4, Bucuresti",
+      "latitude": "44.381474",
+      "longitude": "26.149247",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Office Nerva Traian",
+      "address": "Bulevardul Nerva Traian, nr. 5, bl. M65, sector 3, Bucuresti",
+      "latitude": "44.423264",
+      "longitude": "26.118848",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Office Iancului",
+      "address": "Strada Mihai Bravu, nr. 107-119, sector 2, Bucuresti",
+      "latitude": "44.439803",
+      "longitude": "26.135024",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Balcescu",
+      "address": "Bulevardul Nicolae Balcescu, nr. 22, sector 1, Bucuresti, Sectorul 1",
+      "latitude": "44.438840",
+      "longitude": "26.100990",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Mega Image Sebastian (Prosper) Bucuresti",
+      "address": "Calea 13 Septembrie, nr. 221-225, parter si subsol, sector 5, Bucuresti",
+      "latitude": "44.420368",
+      "longitude": "26.065296",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Unirii",
+      "address": "Bulevardul Corneliu Coposu, nr. 3, bl. 101, sector 3, Bucuresti, Sectorul 3",
+      "latitude": "44.429914",
+      "longitude": "26.106294",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Bucurestii Noi",
+      "address": "Bulevardul Bucurestii Noi, nr. 64, Bucuresti",
+      "latitude": "44.500751",
+      "longitude": "26.027054",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Giurgiului",
+      "address": "Soseaua Giurgiului, nr. 119, bl. 11, parter, sector 4, Bucuresti",
+      "latitude": "44.388020",
+      "longitude": "26.092675",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Titan",
+      "address": "Bulevardul Nicolae Grigorescu, nr. 31A, bl. N21, parter, sector 3, Bucuresti",
+      "latitude": "44.425400",
+      "longitude": "26.163678",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Stirbei Voda",
+      "address": "Strada Stirbei Voda, nr.103, bl.24A, parter, sector 1, Bucuresti, Sectorul 1",
+      "latitude": "44.439077",
+      "longitude": "26.079868",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office 1 Decembrie",
+      "address": "Bulevardul 1 Decembrie 1918, nr. 37, bl. P105, parter, sector 3, Bucuresti, Sectorul 3",
+      "latitude": "44.415678",
+      "longitude": "26.175421",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Drumul Taberei",
+      "address": "Bulevardul Drumul Taberei, nr. 90, bl. C8, sector 6, Bucuresti",
+      "latitude": "44.420049",
+      "longitude": "26.019761",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Romana",
+      "address": "Bulevardul General Gheorghe Magheru, nr. 32-36, sector 1, Bucuresti, Sectorul 1",
+      "latitude": "44.446709",
+      "longitude": "26.097011",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Office Tricodava",
+      "address": "Strada Brasov, nr. 28, bl. 719, parter, sector 6, Bucuresti, Sectorul 6",
+      "latitude": "44.416539",
+      "longitude": "26.034143",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Kaufland Sebastian Bucuresti",
+      "address": "Strada Sebastian Mihail, nr. 88, sector 5, Bucuresti, Sectorul 5",
+      "latitude": "44.419603",
+      "longitude": "26.067144",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Office Baneasa",
+      "address": "Soseaua Bucuresti - Ploiesti, nr. 24-28, sector 1, Bucuresti",
+      "latitude": "44.492375",
+      "longitude": "26.079721",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Titulescu",
+      "address": "Soseaua Nicolae Titulescu, nr. 64, bl. 24A, sector 1, Bucuresti, Sectorul 1",
+      "latitude": "44.452218",
+      "longitude": "26.070871",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Obregia",
+      "address": "Bulevardul Alexandru Obregia, nr. 31, bl. 5, parter, sector 4, Bucuresti, Sectorul 4",
+      "latitude": "44.381341",
+      "longitude": "26.116423",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Alba Iulia",
+      "address": "Piata Alba Iulia, nr. 2, bl. I1, parter, sector 3, Bucuresti",
+      "latitude": "44.426226",
+      "longitude": "26.129967",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Office Calarasi",
+      "address": "Bulevardul Decebal, nr. 22, bl. S2B, sector 3, Bucuresti, Sectorul 3",
+      "latitude": "44.430659",
+      "longitude": "26.136941",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Kaufland Floreasca Bucuresti",
+      "address": "Strada Barbu Vacarescu, nr. 120-144, sector 2, Bucuresti",
+      "latitude": "44.480827",
+      "longitude": "26.101965",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Cotroceni",
+      "address": "Soseaua Cotroceni, nr. 11, sector 6, Bucuresti, Sectorul 6",
+      "latitude": "44.437781",
+      "longitude": "26.069165",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Pantelimon",
+      "address": "Soseaua Pantelimon, nr. 256, bl. 53, sector 2, Bucuresti",
+      "latitude": "44.442698",
+      "longitude": "26.156275",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Chibrit",
+      "address": "Calea Grivitei, nr. 395, sector 1, Bucuresti, Sectorul 1",
+      "latitude": "44.470446",
+      "longitude": "26.050039",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Buzesti",
+      "address": "Strada Buzesti, nr. 63-69, sector 1, Bucuresti, Sectorul 1",
+      "latitude": "44.450048",
+      "longitude": "26.083347",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Uverturii",
+      "address": "Bulevardul Uverturii, nr. 85, bl. O14, parter, sector 6, Bucuresti, Sectorul 6",
+      "latitude": "44.439704",
+      "longitude": "26.026860",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Tineretului",
+      "address": "Bulevardul Sincai Gheorghe, nr. 2, bl. 4, parter, Sectorul 4, Bucuresti",
+      "latitude": "44.416078",
+      "longitude": "26.109907",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Office Favorit",
+      "address": "Bulevardul Drumul Taberei, nr. 32, sector 6, Bucuresti",
+      "latitude": "44.427876",
+      "longitude": "26.040172",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Granitului",
+      "address": "Soseaua Pantelimon, nr. 354, bl. 2, parter, sector 2, Bucuresti",
+      "latitude": "44.440835",
+      "longitude": "26.178903",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Conect Business Park Pipera - Bucuresti",
+      "address": "Bulevardul Dimitrie Pompeiu, nr. 10A, sector 2, Bucuresti, Sectorul 2",
+      "latitude": "44.481882",
+      "longitude": "26.114259",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Bank Crystal Tower",
+      "address": "Bulevardul Iancu de Hunedoara, nr. 48, parter, sector 1, Bucuresti",
+      "latitude": "44.452661",
+      "longitude": "26.095027",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Office Brancoveanu",
+      "address": "Bulevardul Constantin Brancoveanu, nr. 114, bl. M1/1, sector 4, Bucuresti",
+      "latitude": "44.386250",
+      "longitude": "26.109715",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING real,-Pallady Bucuresti",
+      "address": "Bulevardul Pallady Theodor, nr. 51N, cladire C1, corp B, etaj P, sector 3, Bucuresti, Sectorul 3",
+      "latitude": "44.406309",
+      "longitude": "26.203058",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Spitalul Militar Bucuresti",
+      "address": "Strada Mircea Vulcanescu, nr. 88, sector 1, Bucuresti",
+      "latitude": "44.441470",
+      "longitude": "26.075618",
+      "rating": null,
+      "operating_hours": "24/7"
+    },
+    {
+      "name": "Bancomat ING Bank Unirii",
+      "address": "Bulevardul Unirii, nr. 68, sector 3, Bucuresti",
+      "latitude": "44.426424",
+      "longitude": "26.112217",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Bank Metropolis",
+      "address": "Intrarea Grigore Alexandrescu, nr. 89-97 Corp C, sector 1, Bucuresti, Sectorul 1",
+      "latitude": "44.451631",
+      "longitude": "26.096946",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Bank Opera",
+      "address": "Strada Costache Negri, nr. 1-5, sector 5, Bucuresti",
+      "latitude": "44.432504",
+      "longitude": "26.078582",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Oriflame Bucuresti",
+      "address": "Strada Macelariu Horia, nr. 61-81, sector 1, Bucuresti",
+      "latitude": "44.492390",
+      "longitude": "26.048310",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Bank Soseaua Vitan Barzesti",
+      "address": "Soseaua Vitan Barzesti, nr. 11A (langa IML), sector 4, Bucuresti",
+      "latitude": "44.392214",
+      "longitude": "26.142788",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Bank Tipografilor",
+      "address": "Strada Tipografilor, nr. 11-15, cladire B3-B4, sector 1, Bucuresti, Sectorul 1",
+      "latitude": "44.483826",
+      "longitude": "26.072239",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "Bancomat ING Orange Romania - Bucuresti",
+      "address": "Bulevardul Lascar Catargiu, nr. 51-53, Europa House, intrarea Business Center, sector 1, Bucuresti, Sectorul 1",
+      "latitude": "44.492390",
+      "longitude": "26.048310",
+      "rating": null,
+      "operating_hours": ""
+    }
+  ]
+}

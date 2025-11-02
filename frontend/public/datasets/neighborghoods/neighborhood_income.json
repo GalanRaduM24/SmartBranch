@@ -1,0 +1,367 @@
+{
+  "source": "c:\\Users\\radum\\Desktop\\Raiffeisen\\git_folder\\property_prices.json",
+  "price_to_income_ratio": 8.0,
+  "count": 60,
+  "data": [
+    {
+      "name": "Titan",
+      "average_price": 101216,
+      "implied_annual_income_eur": 12652.0,
+      "implied_monthly_income_eur": 1054.33
+    },
+    {
+      "name": "Dristor",
+      "average_price": 93204,
+      "implied_annual_income_eur": 11650.5,
+      "implied_monthly_income_eur": 970.88
+    },
+    {
+      "name": "Vitan",
+      "average_price": 80000,
+      "implied_annual_income_eur": 10000.0,
+      "implied_monthly_income_eur": 833.33
+    },
+    {
+      "name": "Berceni",
+      "average_price": 83738,
+      "implied_annual_income_eur": 10467.25,
+      "implied_monthly_income_eur": 872.27
+    },
+    {
+      "name": "Tineretului",
+      "average_price": 123250,
+      "implied_annual_income_eur": 15406.25,
+      "implied_monthly_income_eur": 1283.85
+    },
+    {
+      "name": "Ghencea",
+      "average_price": 110210,
+      "implied_annual_income_eur": 13776.25,
+      "implied_monthly_income_eur": 1148.02
+    },
+    {
+      "name": "Drumul Taberei",
+      "average_price": 104995,
+      "implied_annual_income_eur": 13124.38,
+      "implied_monthly_income_eur": 1093.7
+    },
+    {
+      "name": "Militari",
+      "average_price": 86488,
+      "implied_annual_income_eur": 10811.0,
+      "implied_monthly_income_eur": 900.92
+    },
+    {
+      "name": "Crangasi",
+      "average_price": 146000,
+      "implied_annual_income_eur": 18250.0,
+      "implied_monthly_income_eur": 1520.83
+    },
+    {
+      "name": "Cotroceni",
+      "average_price": 225000,
+      "implied_annual_income_eur": 28125.0,
+      "implied_monthly_income_eur": 2343.75
+    },
+    {
+      "name": "Grivita",
+      "average_price": 106000,
+      "implied_annual_income_eur": 13250.0,
+      "implied_monthly_income_eur": 1104.17
+    },
+    {
+      "name": "Bucurestii noi",
+      "average_price": 155000,
+      "implied_annual_income_eur": 19375.0,
+      "implied_monthly_income_eur": 1614.58
+    },
+    {
+      "name": "Baneasa",
+      "average_price": 191265,
+      "implied_annual_income_eur": 23908.12,
+      "implied_monthly_income_eur": 1992.34
+    },
+    {
+      "name": "Floreasca",
+      "average_price": 256117,
+      "implied_annual_income_eur": 32014.62,
+      "implied_monthly_income_eur": 2667.88
+    },
+    {
+      "name": "Tei",
+      "average_price": 165367,
+      "implied_annual_income_eur": 20670.88,
+      "implied_monthly_income_eur": 1722.57
+    },
+    {
+      "name": "Stefan Cel Mare",
+      "average_price": 88999,
+      "implied_annual_income_eur": 11124.88,
+      "implied_monthly_income_eur": 927.07
+    },
+    {
+      "name": "Colentina",
+      "average_price": 109000,
+      "implied_annual_income_eur": 13625.0,
+      "implied_monthly_income_eur": 1135.42
+    },
+    {
+      "name": "Iancului",
+      "average_price": 78000,
+      "implied_annual_income_eur": 9750.0,
+      "implied_monthly_income_eur": 812.5
+    },
+    {
+      "name": "Pantelimon",
+      "average_price": 91500,
+      "implied_annual_income_eur": 11437.5,
+      "implied_monthly_income_eur": 953.12
+    },
+    {
+      "name": "1Mai",
+      "average_price": 115000,
+      "implied_annual_income_eur": 14375.0,
+      "implied_monthly_income_eur": 1197.92
+    },
+    {
+      "name": "Aviatiei",
+      "average_price": 186182,
+      "implied_annual_income_eur": 23272.75,
+      "implied_monthly_income_eur": 1939.4
+    },
+    {
+      "name": "Fundeni",
+      "average_price": 83810,
+      "implied_annual_income_eur": 10476.25,
+      "implied_monthly_income_eur": 873.02
+    },
+    {
+      "name": "Timpuri Noi",
+      "average_price": 140000,
+      "implied_annual_income_eur": 17500.0,
+      "implied_monthly_income_eur": 1458.33
+    },
+    {
+      "name": "Dorobanti",
+      "average_price": 299900,
+      "implied_annual_income_eur": 37487.5,
+      "implied_monthly_income_eur": 3123.96
+    },
+    {
+      "name": "13 Septembrie",
+      "average_price": 119900,
+      "implied_annual_income_eur": 14987.5,
+      "implied_monthly_income_eur": 1248.96
+    },
+    {
+      "name": "Pallady",
+      "average_price": 110496,
+      "implied_annual_income_eur": 13812.0,
+      "implied_monthly_income_eur": 1151.0
+    },
+    {
+      "name": "Baba Novac",
+      "average_price": 88750,
+      "implied_annual_income_eur": 11093.75,
+      "implied_monthly_income_eur": 924.48
+    },
+    {
+      "name": "Victoriei",
+      "average_price": 162000,
+      "implied_annual_income_eur": 20250.0,
+      "implied_monthly_income_eur": 1687.5
+    },
+    {
+      "name": "Chitila",
+      "average_price": 121000,
+      "implied_annual_income_eur": 15125.0,
+      "implied_monthly_income_eur": 1260.42
+    },
+    {
+      "name": "Alexandru Obregia",
+      "average_price": 65000,
+      "implied_annual_income_eur": 8125.0,
+      "implied_monthly_income_eur": 677.08
+    },
+    {
+      "name": "Baicului",
+      "average_price": 192354,
+      "implied_annual_income_eur": 24044.25,
+      "implied_monthly_income_eur": 2003.69
+    },
+    {
+      "name": "Barbu Văcărescu",
+      "average_price": 211273,
+      "implied_annual_income_eur": 26409.12,
+      "implied_monthly_income_eur": 2200.76
+    },
+    {
+      "name": "Calea Călărașilor",
+      "average_price": 80000,
+      "implied_annual_income_eur": 10000.0,
+      "implied_monthly_income_eur": 833.33
+    },
+    {
+      "name": "Eminescu",
+      "average_price": 340300,
+      "implied_annual_income_eur": 42537.5,
+      "implied_monthly_income_eur": 3544.79
+    },
+    {
+      "name": "Industriilor",
+      "average_price": 83400,
+      "implied_annual_income_eur": 10425.0,
+      "implied_monthly_income_eur": 868.75
+    },
+    {
+      "name": "Lacul Morii",
+      "average_price": 144500,
+      "implied_annual_income_eur": 18062.5,
+      "implied_monthly_income_eur": 1505.21
+    },
+    {
+      "name": "Lujerului",
+      "average_price": 113000,
+      "implied_annual_income_eur": 14125.0,
+      "implied_monthly_income_eur": 1177.08
+    },
+    {
+      "name": "Matei Voievod",
+      "average_price": 189000,
+      "implied_annual_income_eur": 23625.0,
+      "implied_monthly_income_eur": 1968.75
+    },
+    {
+      "name": "Metalurgiei",
+      "average_price": 93373,
+      "implied_annual_income_eur": 11671.62,
+      "implied_monthly_income_eur": 972.64
+    },
+    {
+      "name": "Nicolae Grigorescu",
+      "average_price": 130099,
+      "implied_annual_income_eur": 16262.38,
+      "implied_monthly_income_eur": 1355.2
+    },
+    {
+      "name": "Nord",
+      "average_price": 120153,
+      "implied_annual_income_eur": 15019.12,
+      "implied_monthly_income_eur": 1251.59
+    },
+    {
+      "name": "Piața Muncii",
+      "average_price": 115000,
+      "implied_annual_income_eur": 14375.0,
+      "implied_monthly_income_eur": 1197.92
+    },
+    {
+      "name": "Piața Reșița",
+      "average_price": 71250,
+      "implied_annual_income_eur": 8906.25,
+      "implied_monthly_income_eur": 742.19
+    },
+    {
+      "name": "Piața Romană",
+      "average_price": 246000,
+      "implied_annual_income_eur": 30750.0,
+      "implied_monthly_income_eur": 2562.5
+    },
+    {
+      "name": "Piața Unirii",
+      "average_price": 155000,
+      "implied_annual_income_eur": 19375.0,
+      "implied_monthly_income_eur": 1614.58
+    },
+    {
+      "name": "Pipera",
+      "average_price": 187989,
+      "implied_annual_income_eur": 23498.62,
+      "implied_monthly_income_eur": 1958.22
+    },
+    {
+      "name": "Păcii",
+      "average_price": 135000,
+      "implied_annual_income_eur": 16875.0,
+      "implied_monthly_income_eur": 1406.25
+    },
+    {
+      "name": "Sisești",
+      "average_price": 185000,
+      "implied_annual_income_eur": 23125.0,
+      "implied_monthly_income_eur": 1927.08
+    },
+    {
+      "name": "Străulești",
+      "average_price": 151228,
+      "implied_annual_income_eur": 18903.5,
+      "implied_monthly_income_eur": 1575.29
+    },
+    {
+      "name": "Teiul Doamnei",
+      "average_price": 120000,
+      "implied_annual_income_eur": 15000.0,
+      "implied_monthly_income_eur": 1250.0
+    },
+    {
+      "name": "Timișoara",
+      "average_price": 175505,
+      "implied_annual_income_eur": 21938.12,
+      "implied_monthly_income_eur": 1828.18
+    },
+    {
+      "name": "Virtuții",
+      "average_price": 160000,
+      "implied_annual_income_eur": 20000.0,
+      "implied_monthly_income_eur": 1666.67
+    },
+    {
+      "name": "Vitan-Bârzești",
+      "average_price": 80000,
+      "implied_annual_income_eur": 10000.0,
+      "implied_monthly_income_eur": 833.33
+    },
+    {
+      "name": "Decebal",
+      "average_price": 230000,
+      "implied_annual_income_eur": 28750.0,
+      "implied_monthly_income_eur": 2395.83
+    },
+    {
+      "name": "Herăstrău",
+      "average_price": 254550,
+      "implied_annual_income_eur": 31818.75,
+      "implied_monthly_income_eur": 2651.56
+    },
+    {
+      "name": "Prelungirea Ghencea",
+      "average_price": 95000,
+      "implied_annual_income_eur": 11875.0,
+      "implied_monthly_income_eur": 989.58
+    },
+    {
+      "name": "Basarabia",
+      "average_price": 137000,
+      "implied_annual_income_eur": 17125.0,
+      "implied_monthly_income_eur": 1427.08
+    },
+    {
+      "name": "Brâncoveanu",
+      "average_price": 88400,
+      "implied_annual_income_eur": 11050.0,
+      "implied_monthly_income_eur": 920.83
+    },
+    {
+      "name": "Piața Victoriei",
+      "average_price": 140000,
+      "implied_annual_income_eur": 17500.0,
+      "implied_monthly_income_eur": 1458.33
+    },
+    {
+      "name": "1 Decembrie 1918",
+      "average_price": 94717,
+      "implied_annual_income_eur": 11839.62,
+      "implied_monthly_income_eur": 986.64
+    }
+  ]
+}

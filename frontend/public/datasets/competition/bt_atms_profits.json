@@ -1,0 +1,962 @@
+{
+  "source": "c:\\Users\\radum\\Desktop\\Raiffeisen\\git_folder\\bt_atms_bucuresti.json",
+  "count": 239,
+  "data": [
+    {
+      "name": "ATM - Aleea Alexandru Nr. 31 / MAE Parter, BUCURESTI",
+      "profit": 34276.0
+    },
+    {
+      "name": "BT Express+ contactless - B-dul Dinicu Golescu, Nr. 38, BUCURESTI",
+      "profit": 34279.0
+    },
+    {
+      "name": "ATM - Bd-ul Dinicu Golescu Nr. 38, BUCURESTI",
+      "profit": 16796.0
+    },
+    {
+      "name": "ATM - Bd. 1 Decembrie 1918 33a / Centrul Com. Auchan Titan, BUCURESTI",
+      "profit": 21151.0
+    },
+    {
+      "name": "ATM - Bd. Aviatorilor  Nr.44, BUCURESTI",
+      "profit": 31170.0
+    },
+    {
+      "name": "ATM - Bd. Basarabia Nr. 49-51 Sector 2 / Spitalul Judetean Ilfov, BUCURESTI",
+      "profit": 48392.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Basarabia, Nr. 110, Bl. L8, parter, BUCURESTI",
+      "profit": 43447.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Bucurestii Noi Nr.68, BUCURESTI",
+      "profit": 13529.0
+    },
+    {
+      "name": "ATM - Bd. Bucurestii Noi Nr.68, BUCURESTI",
+      "profit": 23247.0
+    },
+    {
+      "name": "ATM - Bd. Carol I Nr. 24 / MINISTERUL AGRICULTURII, BUCURESTI",
+      "profit": 26295.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Carol I Nr.23 Bucuresti, BUCURESTI",
+      "profit": 13305.0
+    },
+    {
+      "name": "ATM - Bd. Carol I Nr.23 Bucuresti, BUCURESTI",
+      "profit": 20844.0
+    },
+    {
+      "name": "ATM - Bd. Constantin Brancoveanu Nr.114, BUCURESTI",
+      "profit": 14728.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Constantin Brancoveanu, Nr. 114, BUCURESTI",
+      "profit": 6051.0
+    },
+    {
+      "name": "ATM - Bd. Constantin Brincoveanu Nr. 20 Sector 4 / Spitalul BudimexMarie Curie, BUCURESTI",
+      "profit": 21611.0
+    },
+    {
+      "name": "ATM - Bd. Corneliu Coposu Nr.3-5, BUCURESTI",
+      "profit": 13538.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Corneliu Coposu, Nr. 3-5, BUCURESTI",
+      "profit": 27752.0
+    },
+    {
+      "name": "ATM - Bd. Decebal Nr. 25-29  Sector 3 / Olympia Tower, intrarea vis-à-vis de benzinarie, BUCURESTI",
+      "profit": 6542.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Decebal, Nr. 25-29, Sector 3, Olympia Tower, BUCURESTI",
+      "profit": 42851.0
+    },
+    {
+      "name": "ATM - Bd. Dimitrie Pompeiu Nr.5 et.6 Sector 2/Idea Bank Hermes Business Campus, BUCURESTI",
+      "profit": 40520.0
+    },
+    {
+      "name": "ATM - Bd. Dinicu Golescu Nr. 38 Et 1 / Ministerul Transporturilor, BUCURESTI",
+      "profit": 12810.0
+    },
+    {
+      "name": "ATM - Bd. Dinicu Golescu Nr. 38 Et 4 / Ministerul Transporturilor, BUCURESTI",
+      "profit": 26233.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. General Ghe. Magheru, Nr. 11, BUCURESTI",
+      "profit": 43090.0
+    },
+    {
+      "name": "ATM - Bd. General Vasile Milea Nr. 4 Sector 6 Bucuresti, BUCURESTI",
+      "profit": 2495.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. General Vasile Milea, Nr. 4, Sector 6, BUCURESTI",
+      "profit": 10038.0
+    },
+    {
+      "name": "ATM - Bd. Gral Ghe.Magheru Nr.11, BUCURESTI",
+      "profit": 32842.0
+    },
+    {
+      "name": "ATM - Bd. I. Maniu Nr.65 Bl. 7p, BUCURESTI",
+      "profit": 27045.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. I. Maniu, Nr. 65, Bl. 7P, BUCURESTI",
+      "profit": 5487.0
+    },
+    {
+      "name": "ATM - Bd. Iancu De Hunedoara Nr. 6, BUCURESTI",
+      "profit": 21329.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Iancu De Hunedoara, Nr. 6, BUCURESTI",
+      "profit": 30100.0
+    },
+    {
+      "name": "ATM - Bd. Ion Mihalache 126 Sector 1 Bucuresti, BUCURESTI",
+      "profit": 2196.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Ion Mihalache 126, Sector 1, BUCURESTI",
+      "profit": 13138.0
+    },
+    {
+      "name": "ATM - Bd. Ion Mihalache Nr.65, BUCURESTI",
+      "profit": 39220.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Ion Mihalache Nr.65, BUCURESTI",
+      "profit": 44541.0
+    },
+    {
+      "name": "ATM - Bd. Iuliu Maniu 546-560 In Zona Galeriilor Comerciale / Centrul Comercial Militari ShoppinAuchan Militari, BUCURESTI",
+      "profit": 18281.0
+    },
+    {
+      "name": "ATM - Bd. Iuliu Maniu Nr 186-188 Bl. E1 Sector 6, BUCURESTI",
+      "profit": 19691.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Iuliu Maniu Nr 186-188 Bl. E1 Sector 6, BUCURESTI",
+      "profit": 36361.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Iuliu Maniu Nr 7 Sector 6, BUCURESTI",
+      "profit": 10205.0
+    },
+    {
+      "name": "ATM - Bd. Iuliu Maniu Nr 7 Sector 6, BUCURESTI",
+      "profit": 1534.0
+    },
+    {
+      "name": "ATM - Bd. Iuliu Maniu Nr. 19 Sector 6 Bucuresti / Centrul Comercial Cora Lujerului, BUCURESTI",
+      "profit": 20840.0
+    },
+    {
+      "name": "ATM - Bd. Iuliu Maniu Nr. 560A / spatiul este in dreapta intrarii in Auchan cod sp. S27B-28, BUCURESTI",
+      "profit": 3463.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Iuliu Maniu Nr. 560A / spatiul este in dreapta intrarii in Auchan cod sp. S27B-28, BUCURESTI",
+      "profit": 43233.0
+    },
+    {
+      "name": "BT Express+ - Bd. Iuliu Maniu, Nr. 6Q / Cladirea de birouri The Light, BUCURESTI",
+      "profit": 45873.0
+    },
+    {
+      "name": "ATM - Bd. Iuliu Maniu, Nr. 6Q / Cladirea de birouri The Light, BUCURESTI",
+      "profit": 31509.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Lacul Tei Nr.109 Sect.2, BUCURESTI",
+      "profit": 2071.0
+    },
+    {
+      "name": "ATM - Bd. Lacul Tei Nr.109 Sect.2, BUCURESTI",
+      "profit": 48989.0
+    },
+    {
+      "name": "ATM - Bd. Libertatii Nr. 12 / Parchetul De Pe Langa Inalta Curte De Casatie Si Justitie, BUCURESTI",
+      "profit": 40650.0
+    },
+    {
+      "name": "ATM - Bd. Libertatii Nr. 14 / Ministerul Telecomunicatilor, BUCURESTI",
+      "profit": 34290.0
+    },
+    {
+      "name": "ATM - Bd. Libertatii Nr. 20, BUCURESTI",
+      "profit": 18941.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Libertatii, Nr. 20, BUCURESTI",
+      "profit": 28767.0
+    },
+    {
+      "name": "ATM - Bd. Lucretiu Patrascanu Nr.18 Bl. Mc18a, BUCURESTI",
+      "profit": 24047.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Lucretiu Patrascanu Nr.18 Bl. Mc18a, BUCURESTI",
+      "profit": 38745.0
+    },
+    {
+      "name": "ATM - Bd. Marasti Nr. 18-20 / Complexul Sportiv National Arcul de Triumf, BUCURESTI",
+      "profit": 7884.0
+    },
+    {
+      "name": "ATM - Bd. Marasti Nr. 2 Sector 1 Bucuresti Groupama Ag.Arcul De Triumf, BUCURESTI",
+      "profit": 35277.0
+    },
+    {
+      "name": "ATM - Bd. Marasti Nr. 59  / Universitatea De Stiinte Agricole (Agronomie), BUCURESTI",
+      "profit": 23731.0
+    },
+    {
+      "name": "ATM - Bd. Marasti Nr. 63 Sector 1 / Spitalul CFR 2, BUCURESTI",
+      "profit": 16275.0
+    },
+    {
+      "name": "ATM - Bd. Nicolae Balcescu Nr. 16, BUCURESTI",
+      "profit": 31453.0
+    },
+    {
+      "name": "ATM - Bd. Nicolae Grigorescu Nr. 29, BUCURESTI",
+      "profit": 18373.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Nicolae Grigorescu, Nr. 29, BUCURESTI",
+      "profit": 44110.0
+    },
+    {
+      "name": "ATM - Bd. Regina Elisabeta Nr.16, BUCURESTI",
+      "profit": 22354.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Regina Elisabeta, Nr. 16, BUCURESTI",
+      "profit": 16641.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Theodor Pallady Nr.1 Bl. 26, BUCURESTI",
+      "profit": 5317.0
+    },
+    {
+      "name": "ATM - Bd. Theodor Pallady Nr.1 Bl. 26, BUCURESTI",
+      "profit": 47793.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Theodor Pallady, Nr. 1, Bl. 26, BUCURESTI",
+      "profit": 44403.0
+    },
+    {
+      "name": "ATM - Bd. Theodor Pallady, Nr. 51, BUCURESTI",
+      "profit": 3401.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Theodor Pallady, Nr. 51, BUCURESTI",
+      "profit": 5803.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Timișoara 26z / Plazza Mall, BUCURESTI",
+      "profit": 4537.0
+    },
+    {
+      "name": "ATM - Bd. Timisoara Nr. 26Z, BUCURESTI",
+      "profit": 27907.0
+    },
+    {
+      "name": "ATM - Bd. Timisoara Nr. 90, BUCURESTI",
+      "profit": 40474.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Timisoara, Nr. 26Z, BUCURESTI",
+      "profit": 26631.0
+    },
+    {
+      "name": "ATM - Bd. Unirii Nr. 59 / sector 3, BUCURESTI",
+      "profit": 2419.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Unirii Nr. 59 / sector 3, BUCURESTI",
+      "profit": 8118.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Unirii Nr.25-27 Bucuresti, BUCURESTI",
+      "profit": 49540.0
+    },
+    {
+      "name": "ATM - Bd. Unirii Nr.25-27 Bucuresti, BUCURESTI",
+      "profit": 7440.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Vasile Milea Nr.4  / Kiosk AFI Cotroceni, BUCURESTI",
+      "profit": 27519.0
+    },
+    {
+      "name": "BT Express+ contactless - Bd. Voluntari Nr. 57 / Com Voluntari, BUCURESTI",
+      "profit": 48420.0
+    },
+    {
+      "name": "BT Express+ contactless - Calea 13 sept nr.108-112 bl.52-54 sect.5, BUCURESTI",
+      "profit": 42006.0
+    },
+    {
+      "name": "ATM - Calea 13 sept nr.108-112 bl.52-54 sect.5, BUCURESTI",
+      "profit": 40088.0
+    },
+    {
+      "name": "ATM - Calea 13 Septembrie Nr. 221- 225 / Prosper Mall, BUCURESTI",
+      "profit": 19218.0
+    },
+    {
+      "name": "ATM - Calea Floreasca Nr. 246B, BUCURESTI",
+      "profit": 22243.0
+    },
+    {
+      "name": "BT Express+ contactless - Calea Floreasca, Nr. 246B, BUCURESTI",
+      "profit": 8680.0
+    },
+    {
+      "name": "ATM - Calea Grivitei Nr.24 / DIICOT, BUCURESTI",
+      "profit": 42943.0
+    },
+    {
+      "name": "ATM - Calea Mosilor Nr.274 Bl.18 Sect2, BUCURESTI",
+      "profit": 26232.0
+    },
+    {
+      "name": "BT Express+ contactless - Calea Mosilor, Nr. 274, Bl. 18, Sector 2, BUCURESTI",
+      "profit": 36055.0
+    },
+    {
+      "name": "ATM - Calea Rahovei Nr.266-268 / ELECTROMAGNETICA, BUCURESTI",
+      "profit": 26633.0
+    },
+    {
+      "name": "ATM - Calea Vacaresti Nr.391, BUCURESTI",
+      "profit": 16682.0
+    },
+    {
+      "name": "BT Express+ contactless - Calea Vacaresti Nr.391, BUCURESTI",
+      "profit": 11775.0
+    },
+    {
+      "name": "BT Express+ contactless - P-ta Alba-iulia Nr. 2, BUCURESTI",
+      "profit": 7898.0
+    },
+    {
+      "name": "ATM - P-ta Alba-iulia Nr. 2, BUCURESTI",
+      "profit": 26608.0
+    },
+    {
+      "name": "ATM - P-ta Garii De Nord Nr. 1 / Gara De Nord, BUCURESTI",
+      "profit": 3528.0
+    },
+    {
+      "name": "ATM - P-ta Garii De Nord Nr. 1 / Regionala CFR, BUCURESTI",
+      "profit": 38587.0
+    },
+    {
+      "name": "ATM - P-ta Presei Libere 3-5 / Turnul De Sud City Gate, BUCURESTI",
+      "profit": 17901.0
+    },
+    {
+      "name": "ATM - Sos. Alexandriei Nr. 152-154 Sector 5 / Cora Alexandriei  zona Serviciul Clienti, BUCURESTI",
+      "profit": 16112.0
+    },
+    {
+      "name": "ATM - Sos. Alexandriei Nr.16 Bl.l4 Sect.5, BUCURESTI",
+      "profit": 12811.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Alexandriei, Nr. 16, Bl. l4, Sector 5, BUCURESTI",
+      "profit": 7697.0
+    },
+    {
+      "name": "ATM - Sos. Berceni Nr. 10 Sector 4 / Spitalul Clinic De Urgenta \"prof.dr. Bagdazar\", BUCURESTI",
+      "profit": 17645.0
+    },
+    {
+      "name": "ATM - Sos. Berceni Nr. 2 / Big Berceni, BUCURESTI",
+      "profit": 24082.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Berceni Nr.35 Bl.104 Sect.4, BUCURESTI",
+      "profit": 11776.0
+    },
+    {
+      "name": "ATM - Sos. Berceni Nr.35 Bl.104 Sect.4, BUCURESTI",
+      "profit": 15949.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Bucuresti Nord Nr.14 / Pipera - Plaza, BUCURESTI",
+      "profit": 8314.0
+    },
+    {
+      "name": "ATM - Sos. Bucuresti Nord Nr.14 / Pipera - Plaza, BUCURESTI",
+      "profit": 20646.0
+    },
+    {
+      "name": "ATM - Sos. Bucuresti Nr. 112 / C.P. 077055 Comuna Ciorogirla- Ilfov, BUCURESTI",
+      "profit": 7229.0
+    },
+    {
+      "name": "ATM - Sos. Bucuresti-ploiesti Nr. 44 A Sector 1 / Baneasa Shopping City, BUCURESTI",
+      "profit": 10201.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Bucuresti-ploiesti Nr.43 Sector 1 Bucuresti / CRB, BUCURESTI",
+      "profit": 30986.0
+    },
+    {
+      "name": "ATM - Sos. Bucuresti-Ploiesti Nr.43 Sector 1 Bucuresti / CRB, BUCURESTI",
+      "profit": 40488.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Bucuresti-Ploiesti, Nr. 44 A , Sector 1, Baneasa Shopping City, BUCURESTI",
+      "profit": 35545.0
+    },
+    {
+      "name": "ATM - Sos. Chitilei Nr.90 Sect 1, BUCURESTI",
+      "profit": 20347.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Chitilei, Nr. 90, Sector 1, BUCURESTI",
+      "profit": 21533.0
+    },
+    {
+      "name": "ATM - Sos. Colentina Nr.53 Bl.59, BUCURESTI",
+      "profit": 19595.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Colentina, Nr. 53, Bl. 59, BUCURESTI",
+      "profit": 22160.0
+    },
+    {
+      "name": "ATM - Sos. Cotroceni Nr. 1 / Administratia Prezidentiala, BUCURESTI",
+      "profit": 29413.0
+    },
+    {
+      "name": "ATM - Sos. De Centura Nr. 50 Stefanestii De Jos 077175 / Ansamblul Rezidential Cosmopolis, BUCURESTI",
+      "profit": 39963.0
+    },
+    {
+      "name": "ATM - Sos. Erou Iancu Nicole Nr.49 / Pipera – Salon Donya, BUCURESTI",
+      "profit": 24733.0
+    },
+    {
+      "name": "ATM - Sos. Fundeni Nr.258 / Spital Fundeni, BUCURESTI",
+      "profit": 16879.0
+    },
+    {
+      "name": "ATM - Sos. Gheorghe Ionescu Sisesti 8A / Enayati Medical Center (ca reper in spatele Mega Image Sisesti/ Romatsa), BUCURESTI",
+      "profit": 29720.0
+    },
+    {
+      "name": "ATM - Sos. Giurgiului Nr.127 Bucuresti, BUCURESTI",
+      "profit": 1262.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Giurgiului Nr.127 Bucuresti, BUCURESTI",
+      "profit": 32483.0
+    },
+    {
+      "name": "ATM - Sos. Kiseleff Nr.32 Sector 1 / Zona Herastrau Intrarea Dinspre Kiseleff Fost Pavilion H/ berarie H, BUCURESTI",
+      "profit": 36879.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Mihai Bravu Nr 305 Bl14A-14B, BUCURESTI",
+      "profit": 35259.0
+    },
+    {
+      "name": "ATM - Sos. Mihai Bravu Nr 305 Bl14A-14B, BUCURESTI",
+      "profit": 39555.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Mihai Bravu Nr. 10 Bl.p22, BUCURESTI",
+      "profit": 40449.0
+    },
+    {
+      "name": "ATM - Sos. Mihai Bravu Nr. 10 Bl.p22, BUCURESTI",
+      "profit": 37025.0
+    },
+    {
+      "name": "ATM - Sos. Mihai Bravu Nr.123-135 Bl.d11 Sect.2, BUCURESTI",
+      "profit": 35758.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Mihai Bravu Nr.290 Bl.4 Sector 3, BUCURESTI",
+      "profit": 35474.0
+    },
+    {
+      "name": "ATM - Sos. Mihai Bravu Nr.290 Bl.4 Sector 3, BUCURESTI",
+      "profit": 39807.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Mihai Bravu, Nr. 123-135, Bl. D11, Sector 2, BUCURESTI",
+      "profit": 44237.0
+    },
+    {
+      "name": "ATM - Sos. Odaii Nr. 20-22 Sector 1 / Academia Nationala De Informatii Mihai Viteazul, BUCURESTI",
+      "profit": 8844.0
+    },
+    {
+      "name": "ATM - Sos. Oltenitei Nr. 50 Bl. 7a, BUCURESTI",
+      "profit": 29706.0
+    },
+    {
+      "name": "ATM - Sos. Oltenitei Nr.162 Bl.3 Parter Sector 4, BUCURESTI",
+      "profit": 4935.0
+    },
+    {
+      "name": "ATM - Sos. Oltenitei Nr.232 Bl.23 Sect 4, BUCURESTI",
+      "profit": 28174.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Oltenitei, Nr. 23, Bl. M1, BUCURESTI",
+      "profit": 36428.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Oltenitei, Nr. 232, Bl. 23, Sector 4, BUCURESTI",
+      "profit": 15559.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Oltenitei, Nr. 50, Bl. 7A, BUCURESTI",
+      "profit": 26643.0
+    },
+    {
+      "name": "ATM - Sos. Panduri Nr.90 sector 5 / Universitatea B– Rectorat, BUCURESTI",
+      "profit": 46781.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Pantelimon Nr. 256 Bl. 53 Bucuresti, BUCURESTI",
+      "profit": 43051.0
+    },
+    {
+      "name": "ATM - Sos. Pantelimon Nr. 256 Bl. 53 Bucuresti, BUCURESTI",
+      "profit": 32739.0
+    },
+    {
+      "name": "ATM - Sos. Pantelimon Nr. 340-342 Sector 2 / Spitalul Sfantul Pantelimon, BUCURESTI",
+      "profit": 26811.0
+    },
+    {
+      "name": "ATM - Sos. Pantelimon Nr.328 bl 5 parter sector 2, BUCURESTI",
+      "profit": 43670.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Pantelimon, Nr. 328, Bl. 5, parter, Sector 2, BUCURESTI",
+      "profit": 36036.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Stefan Cel Mare Nr.16 Bl 22, BUCURESTI",
+      "profit": 35396.0
+    },
+    {
+      "name": "ATM - Sos. Stefan Cel Mare Nr.16 Bl 22, BUCURESTI",
+      "profit": 31939.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Unirii Nr.236 / Moara Corbeanca, BUCURESTI",
+      "profit": 25026.0
+    },
+    {
+      "name": "BT Express+ contactless - Sos. Virtutii Nr.148, BUCURESTI",
+      "profit": 39183.0
+    },
+    {
+      "name": "ATM - Sos. Virtutii Nr.148, BUCURESTI",
+      "profit": 45507.0
+    },
+    {
+      "name": "ATM - Sos. Vitan-Barzesti Nr. 9 / INML, BUCURESTI",
+      "profit": 6791.0
+    },
+    {
+      "name": "ATM - Sos.Giurgiului Nr. 239 Jilava /BT URSU DEPOT CONSTRUCT, BUCURESTI",
+      "profit": 47803.0
+    },
+    {
+      "name": "ATM - Spalaiul Unirii Nr.165 / Cladirea Timpuri Noi Square, sect 3., BUCURESTI",
+      "profit": 30164.0
+    },
+    {
+      "name": "BT Express+ contactless - Spalaiul Unirii, Nr. 165, Cladirea Timpuri Noi Square, Sector 3, BUCURESTI",
+      "profit": 9055.0
+    },
+    {
+      "name": "ATM - Str. 13 Septembrie Nr. 90 / Hotel Mariott, BUCURESTI",
+      "profit": 39175.0
+    },
+    {
+      "name": "ATM - Str. Amzei Nr.7-9, BUCURESTI",
+      "profit": 29724.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Amzei, Nr. 7-9, BUCURESTI",
+      "profit": 3481.0
+    },
+    {
+      "name": "ATM - Str. Apolodor Nr.17 Sect.5 / Ministerul Finantelor, BUCURESTI",
+      "profit": 34379.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Atomistilor Nr. 401E / Magurele, BUCURESTI",
+      "profit": 13381.0
+    },
+    {
+      "name": "ATM - Str. Atomistilor Nr. 401E / Magurele, BUCURESTI",
+      "profit": 25013.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Av Radu Beller Nr.6 Bl.20, BUCURESTI",
+      "profit": 18317.0
+    },
+    {
+      "name": "ATM - Str. Av Radu Beller Nr.6 Bl.20, BUCURESTI",
+      "profit": 7454.0
+    },
+    {
+      "name": "ATM - Str. Brasov Nr. 23a / Magazin Billa, BUCURESTI",
+      "profit": 10150.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Calea 13 Septembrie Nr. 1 Corp B2 / Parlamentul Romaniei, BUCURESTI",
+      "profit": 47125.0
+    },
+    {
+      "name": "ATM - Str. Calea 13 Septembrie Nr. 1 Corp B4 / Parlamentul Romaniei, BUCURESTI",
+      "profit": 39056.0
+    },
+    {
+      "name": "ATM - Str. Calea Bucuresti Nr. 1k Balotesti If In Incinta Therme / Comuna Balotesti-therme 077015 Vis-a-vis De Hornbach Corbeanca, BUCURESTI",
+      "profit": 47847.0
+    },
+    {
+      "name": "ATM - Str. Calea Dorobantilor 102-110 Bl 2 Sect 1, BUCURESTI",
+      "profit": 15108.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Calea Dorobantilor, Nr. 102-110, Bl. 2, Sector 1, BUCURESTI",
+      "profit": 10824.0
+    },
+    {
+      "name": "ATM - Str. Calea Giulesti Nr. 113 / Farmacia Remedia, BUCURESTI",
+      "profit": 8562.0
+    },
+    {
+      "name": "ATM - Str. Calea Grivitei Nr. 347 / Depou CFR, BUCURESTI",
+      "profit": 43541.0
+    },
+    {
+      "name": "ATM - Str. Calea Grivitei Nr.395, BUCURESTI",
+      "profit": 42879.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Calea Grivitei Nr.395, BUCURESTI",
+      "profit": 46926.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Calea Rahovei Nr 322 Bl. 67 Sector 5, BUCURESTI",
+      "profit": 37182.0
+    },
+    {
+      "name": "ATM - Str. Calea Rahovei Nr 322 Bl.67 Sector 5, BUCURESTI",
+      "profit": 16391.0
+    },
+    {
+      "name": "ATM - Str. Calea Stirbei Voda Nr.97-99, BUCURESTI",
+      "profit": 39369.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Calea Stirbei Voda, Nr. 97-99, BUCURESTI",
+      "profit": 32435.0
+    },
+    {
+      "name": "ATM - Str. Calea Vitan Nr. 55-59 Parter, BUCURESTI",
+      "profit": 43863.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Calea Vitan Nr.199 Bl.52 Sector 3, BUCURESTI",
+      "profit": 23643.0
+    },
+    {
+      "name": "ATM - Str. Calea Vitan Nr.199 Bl.52 Sector 3, BUCURESTI",
+      "profit": 5480.0
+    },
+    {
+      "name": "ATM - Str. Calea Vitan Nr.6-6A, BUCURESTI",
+      "profit": 49513.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Calea Vitan, Nr. 236, Sector 3, BUCURESTI",
+      "profit": 27156.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Calea Vitan, Nr. 55-59, Parter, BUCURESTI",
+      "profit": 14181.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Calea Vitan, Nr. 6-6A, BUCURESTI",
+      "profit": 35350.0
+    },
+    {
+      "name": "ATM - Str. Calea Vitan. Nr. 236 Sector 3, BUCURESTI",
+      "profit": 32677.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Cap. Aviator Serbanescu, Nr. 26, BUCURESTI",
+      "profit": 43083.0
+    },
+    {
+      "name": "ATM - Str. Cap.av Serbanescu Nr.26, BUCURESTI",
+      "profit": 47960.0
+    },
+    {
+      "name": "ATM - Str. Cavafii Vechi Nr. 15 Sector 3  / Sediul Radet, BUCURESTI",
+      "profit": 26356.0
+    },
+    {
+      "name": "ATM - Str. Dem I. Dobrescu Nr. 2 / MINISTERUL MUNCII, BUCURESTI",
+      "profit": 48273.0
+    },
+    {
+      "name": "ATM - Str. Dimitrie Gerota Nr.13 / Directia Generala A Finantelor Publice, BUCURESTI",
+      "profit": 42139.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Dimitrie Pompeiu Nr. 6A, BUCURESTI",
+      "profit": 26637.0
+    },
+    {
+      "name": "ATM - Str. Dimitrie Pompeiu Nr. 6A, BUCURESTI",
+      "profit": 30746.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Doamnei Nr.8 Et. 2 / BNR, BUCURESTI",
+      "profit": 31210.0
+    },
+    {
+      "name": "ATM - Str. Doamnei Nr.8 Et. 3 / BNR, BUCURESTI",
+      "profit": 39222.0
+    },
+    {
+      "name": "ATM - Str. Dr.Lister /  Intrarea Arenele BNR, BUCURESTI",
+      "profit": 45721.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Dr.taberei Nr.96 Sector 6, BUCURESTI",
+      "profit": 6274.0
+    },
+    {
+      "name": "ATM - Str. Dr.taberei Nr.96 Sector 6, BUCURESTI",
+      "profit": 35378.0
+    },
+    {
+      "name": "ATM - Str. Drumul Intre Tarlale Nr.42 / ICME ECAB, BUCURESTI",
+      "profit": 26576.0
+    },
+    {
+      "name": "ATM - Str. Drumul Taberei Nr 32 Sec  6, BUCURESTI",
+      "profit": 23804.0
+    },
+    {
+      "name": "ATM - Str. Drumul Taberei Nr. 42 Bl. T. 6 / Complex T6 Amanet, BUCURESTI",
+      "profit": 32050.0
+    },
+    {
+      "name": "ATM - Str. Drumul Taberei Nr. 82, BUCURESTI",
+      "profit": 46636.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Drumul Taberei, Nr. 32, Sector  6, BUCURESTI",
+      "profit": 2203.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Drumul Taberei, Nr. 82, BUCURESTI",
+      "profit": 41257.0
+    },
+    {
+      "name": "ATM - Str. Episcopiei Nr. 1-3 Sector 1 / Hotel Hilton, BUCURESTI",
+      "profit": 35081.0
+    },
+    {
+      "name": "ATM - Str. Garii De Nord Nr. 1 Sector 1 / Sc Informatica Feroviara, BUCURESTI",
+      "profit": 19865.0
+    },
+    {
+      "name": "ATM - Str. General Henri Mathias Berthelot Nr. 60-64 Sector 1 Bucuresti / In Incinta Srr, BUCURESTI",
+      "profit": 28921.0
+    },
+    {
+      "name": "ATM - Str. Ion Ghica Nr. 5 Sector 3 / Sediul Osim, BUCURESTI",
+      "profit": 18508.0
+    },
+    {
+      "name": "ATM - Str. Ion I.C.Bratianu Nr 34 Sector 3, BUCURESTI",
+      "profit": 3331.0
+    },
+    {
+      "name": "ATM - Str. Ion Ionescu De La Brad Nr.10 / RA ROMATSA SA, BUCURESTI",
+      "profit": 4064.0
+    },
+    {
+      "name": "ATM - Str. Lanariei Nr.5 /Gh Sincai Sector 4, BUCURESTI",
+      "profit": 46029.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Lanariei, Nr. 5 /Gh Sincai, Sector 4, BUCURESTI",
+      "profit": 2851.0
+    },
+    {
+      "name": "BT Express+ - Str. Lipscani 102 Bucuresti, BUCURESTI",
+      "profit": 1281.0
+    },
+    {
+      "name": "ATM - Str. Lipscani 102 Bucuresti, BUCURESTI",
+      "profit": 37975.0
+    },
+    {
+      "name": "ATM - Str. Lipscani Nr. 16 / BNR-SMB, BUCURESTI",
+      "profit": 41367.0
+    },
+    {
+      "name": "ATM - Str. Liviu Rebreanu 4, BUCURESTI",
+      "profit": 7253.0
+    },
+    {
+      "name": "ATM - Str. Liviu Rebreanu Nr. 6a Sectorul 3 / Centrul Comercial Galeriile Titan, BUCURESTI",
+      "profit": 48127.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Liviu Rebreanu, Nr. 4, BUCURESTI",
+      "profit": 29628.0
+    },
+    {
+      "name": "ATM - Str. Lucretiu Patrascanu Nr.10 / ANAF, BUCURESTI",
+      "profit": 41387.0
+    },
+    {
+      "name": "ATM - Str. Maica Domnului Nr. 48a / Sc Severin SRL, BUCURESTI",
+      "profit": 13610.0
+    },
+    {
+      "name": "ATM - Str. Margeanului Nr.26 Bl. M23A Sector 5, BUCURESTI",
+      "profit": 42647.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Margeanului, Nr. 26, Bl. M23A, Sector 5, BUCURESTI",
+      "profit": 44677.0
+    },
+    {
+      "name": "ATM - Str. Mihai Eminescu Nr. 226 / Serviciul Ambulanta  la intrare, BUCURESTI",
+      "profit": 18253.0
+    },
+    {
+      "name": "ATM - Str. Mihai Eminescu Nr.45 / Groupama, BUCURESTI",
+      "profit": 13851.0
+    },
+    {
+      "name": "ATM - Str. Mihai Voda Nr. 17 / MI - Casa De Cultura, BUCURESTI",
+      "profit": 37268.0
+    },
+    {
+      "name": "ATM - Str. Negru Voda Nr. 3 / BNR, BUCURESTI",
+      "profit": 46288.0
+    },
+    {
+      "name": "ATM - Str. Nicolae G. Caramfil 85a / Ponderas Academic Hospital, BUCURESTI",
+      "profit": 25790.0
+    },
+    {
+      "name": "ATM - Str. Piata Unirii Nr.37 Sectorul 3 / Tribunalul Bucuresti:, BUCURESTI",
+      "profit": 32357.0
+    },
+    {
+      "name": "ATM - Str. Piata Victoriei Nr.1 / Jud Ilfov Guvernul Romaniei, BUCURESTI",
+      "profit": 35572.0
+    },
+    {
+      "name": "ATM - Str. Pierre De Coubertin Nr.3-5, BUCURESTI",
+      "profit": 29894.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Pierre De Coubertin, Nr. 3-5, BUCURESTI",
+      "profit": 6109.0
+    },
+    {
+      "name": "ATM - Str. Popesti Vest Nr.1 / Popesti Leordeni Raffaello Shoes Factory, BUCURESTI",
+      "profit": 20015.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Prelungirea Ghencea Nr 126-132, BUCURESTI",
+      "profit": 3303.0
+    },
+    {
+      "name": "ATM - Str. Prelungirea Ghencea Nr 126-132, BUCURESTI",
+      "profit": 23522.0
+    },
+    {
+      "name": "ATM - Str. Smardan Nr. 30 Sector 3 Bucuresti / Centrul Vechi, BUCURESTI",
+      "profit": 1264.0
+    },
+    {
+      "name": "ATM - Str. Splaiul Independentei 169 Sector 5 / Spitalul Municipal, BUCURESTI",
+      "profit": 24794.0
+    },
+    {
+      "name": "ATM - Str. Splaiul Independentei Nr. 319 Sect. 6., BUCURESTI",
+      "profit": 19953.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Splaiul Independentei Nr. 323 A Bucuresti Sediu STS, BUCURESTI",
+      "profit": 28421.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Splaiul Independentei, Nr. 319, Sector 6, BUCURESTI",
+      "profit": 48327.0
+    },
+    {
+      "name": "ATM - Str. Stirbei Voda Nr. 79-81 / Parchetul National Anticoruptie, BUCURESTI",
+      "profit": 11199.0
+    },
+    {
+      "name": "ATM - Str. Straduintei Nr.1  Sector 4 Bucuresti /  Sc Iacob Trans, BUCURESTI",
+      "profit": 48638.0
+    },
+    {
+      "name": "ATM - Str. Vasile Serbanica Nr. 12 / Federatia Romana De Fotbal, BUCURESTI",
+      "profit": 10798.0
+    },
+    {
+      "name": "ATM - Str. Zarii Nr.13 Bl C1, BUCURESTI",
+      "profit": 18041.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Zarii, Nr. 13, Bl. C1, BUCURESTI",
+      "profit": 17420.0
+    },
+    {
+      "name": "ATM - Str. Ziduri Mosi 23, BUCURESTI",
+      "profit": 10412.0
+    },
+    {
+      "name": "BT Express+ contactless - Str. Ziduri Mosi, Nr. 23, BUCURESTI",
+      "profit": 8996.0
+    },
+    {
+      "name": "ATM - Strada Independentei Nr. 110 / Tartasesti, BUCURESTI",
+      "profit": 29257.0
+    }
+  ]
+}

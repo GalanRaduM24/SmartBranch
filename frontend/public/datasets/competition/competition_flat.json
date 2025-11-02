@@ -1,0 +1,2193 @@
+[
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Bucuresti Plaza Mall",
+    "address": "B-dul Timisoara, Nr. 26, Sector 6, BUCURESTI",
+    "latitude": 44.428641,
+    "longitude": 26.035103
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Bucuresti AFI Cotroceni Mall",
+    "address": "B-dul Vasile Milea, Nr. 4, Sector 6, BUCURESTI",
+    "latitude": 44.43074,
+    "longitude": 26.051912
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Bucuresti Park Lake Mall",
+    "address": "B-dul. Liviu Rebreanu, Nr. 4, Sector 3, BUCURESTI",
+    "latitude": 44.421381,
+    "longitude": 26.150455
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Bucuresti Militari Shopping Mall",
+    "address": "Bd. Iuliu Maniu, Nr. 536-560 si 560 B, Sector 6, BUCURESTI",
+    "latitude": 44.44024,
+    "longitude": 25.9831
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Mega Mall",
+    "address": "Bd. Pierre De Coubertin, Nr 3-5, Sector 2, BUCURESTI",
+    "latitude": 44.44188,
+    "longitude": 26.15212
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Auchan Pallady Mall",
+    "address": "Bd. Theodor Pallady, Nr. 51, Sector 3, BUCURESTI",
+    "latitude": 44.4082830946424,
+    "longitude": 26.2031296839483
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Sun Plaza Mall",
+    "address": "Calea Vacaresti, Nr. 391, BUCURESTI",
+    "latitude": 44.395385,
+    "longitude": 26.116302
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Auchan Vitan Mall",
+    "address": "Calea Vitan, Nr. 236, Sector 3, BUCURESTI",
+    "latitude": 44.407975,
+    "longitude": 26.140285
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Bucuresti Mall",
+    "address": "Calea Vitan, nr. 55-59, sector 3, BUCURESTI",
+    "latitude": 44.419732,
+    "longitude": 26.126733
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Bucuresti Baneasa Mall",
+    "address": "Sos. Bucuresti Ploiesti, Nr. 44 A, Sector 1, BUCURESTI",
+    "latitude": 44.509593,
+    "longitude": 26.088742
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Colosseum Mall",
+    "address": "Sos. Chitilei, Nr. 284, Sector 1, BUCURESTI",
+    "latitude": 44.49181333,
+    "longitude": 26.0141394
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Bucuresti Promenada Mall",
+    "address": "Str. Calea Floreasca, Nr. 246B, Sector 1, BUCURESTI",
+    "latitude": 44.478596,
+    "longitude": 26.10269
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Veranda Mall",
+    "address": "Str. Ziduri Mosi, Nr. 23, Sector 2, BUCURESTI",
+    "latitude": 44.451606,
+    "longitude": 26.130828
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Basarabia",
+    "address": "B-dul Basarabia, Nr. 110, Bl. L8, Sector 2, BUCURESTI",
+    "latitude": 44.433662,
+    "longitude": 26.156039
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Rosetti",
+    "address": "B-dul Carol I, Nr. 23, Sector 3, BUCURESTI",
+    "latitude": 44.43622,
+    "longitude": 26.105482
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Dimitrie Pompeiu",
+    "address": "B-dul Dimitrie Pompeiu, Nr. 6A, Parter, Sector 2, BUCURESTI",
+    "latitude": 44.4801338,
+    "longitude": 26.1136844
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Victoria",
+    "address": "B-dul Iancu De Hunedoara, Nr. 6, Bl. H4, Sector 1, BUCURESTI",
+    "latitude": 44.452031,
+    "longitude": 26.088945
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Domenii",
+    "address": "B-dul Ion Mihalache, Nr. 126 , Sector 1, BUCURESTI",
+    "latitude": 44.464675,
+    "longitude": 26.069656
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia 1 Mai",
+    "address": "B-dul Ion Mihalache, Nr. 65, Sector 1, BUCURESTI",
+    "latitude": 44.45836,
+    "longitude": 26.077199
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Lujerului",
+    "address": "B-dul Iuliu Maniu, Nr. 14, Bl. 13, Sector 6, BUCURESTI",
+    "latitude": 44.43454522913085,
+    "longitude": 26.038987728831266
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Libertatii",
+    "address": "B-dul Libertatii, Nr. 18, Bl. 103-104, Tronson I si III, Sector 5, BUCURESTI",
+    "latitude": 44.430985,
+    "longitude": 26.091578
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Berceni",
+    "address": "Bd. Alexandru Obregia, Nr. 35, Bl. 35, Sector 4, BUCURESTI",
+    "latitude": 44.378584,
+    "longitude": 26.11899
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Bucurestii Noi",
+    "address": "Bd. Bucurestii Noi, Nr. 68, Sector 1, BUCURESTI",
+    "latitude": 44.486129,
+    "longitude": 26.038741
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Brancoveanu",
+    "address": "Bd. Constantin Brancoveanu, Nr. 114, Bl. 1/1, Sector 4, BUCURESTI",
+    "latitude": 44.387463,
+    "longitude": 26.10976
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Coposu",
+    "address": "Bd. Corneliu Coposu, Nr. 3-5, Bl. 101, Sector 3, BUCURESTI",
+    "latitude": 44.429993,
+    "longitude": 26.106177
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Decebal",
+    "address": "Bd. Decebal, Nr. 25-29, Piata Muncii, Sector 3, BUCURESTI",
+    "latitude": 44.431401,
+    "longitude": 26.137266
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Ghencea",
+    "address": "Bd. Ghencea, Nr. 126-132, Sector 6, BUCURESTI",
+    "latitude": 44.415442,
+    "longitude": 26.040668
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Piata Romana",
+    "address": "Bd. Gheorghe Magheru, Nr. 11, Parter, Sector 1, BUCURESTI",
+    "latitude": 44.444178,
+    "longitude": 26.097917
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Apusului",
+    "address": "Bd. Iuliu Maniu, Nr. 190, Bl. C1, Parter, Spatiul Comercial Nr. 1, Sector 6, BUCURESTI",
+    "latitude": 44.434128,
+    "longitude": 26.009933
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Gorjului",
+    "address": "Bd. Iuliu Maniu, Nr. 65, Sector 6, BUCURESTI",
+    "latitude": 44.433849,
+    "longitude": 26.020819
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Lacul Tei",
+    "address": "Bd. Lacul Tei, Nr. 109, Bl. 13, Sector 2, BUCURESTI",
+    "latitude": 44.461781,
+    "longitude": 26.118594
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Patrascanu",
+    "address": "Bd. Lucretiu Patrascanu, Nr. 19, Bl. MC18, Parter, Sector 3, BUCURESTI",
+    "latitude": 44.43636,
+    "longitude": 26.168214
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Titan",
+    "address": "Bd. Nicolae Grigorescu, Nr. 31, Bl. N22,  Sector 3, BUCURESTI",
+    "latitude": 44.426473,
+    "longitude": 26.16336
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Universitate",
+    "address": "Bd. Regina Elisabeta, Nr. 16, Sector 3, BUCURESTI",
+    "latitude": 44.435126,
+    "longitude": 26.099414
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Theodor Pallady",
+    "address": "Bd. Theodor Pallady, Nr. 1, Bl. 26, Sector 3, BUCURESTI",
+    "latitude": 44.413214,
+    "longitude": 26.165014
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Centrul Civic",
+    "address": "Bd. Unirii, Nr. 25-27, Bl. 14-15, Sector 4, BUCURESTI",
+    "latitude": 44.427425,
+    "longitude": 26.100763
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Unirii Bucuresti",
+    "address": "Bd. Unirii, nr. 59, BUCURESTI",
+    "latitude": 44.42623,
+    "longitude": 26.119834
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Sucursala Bucuresti Vest",
+    "address": "BDUL IULIU MANIU, NR. 6Q,  SECTOR 6, BUCURESTI",
+    "latitude": 44.434915,
+    "longitude": 26.050207
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Marriott",
+    "address": "Calea 13 Septembrie, Nr. 108-112, Bl. 52-54, Sector 5, BUCURESTI",
+    "latitude": 44.424228,
+    "longitude": 26.074311
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Perla Bucuresti",
+    "address": "Calea Dorobantilor, Nr. 102-110, Bl. 2, Sector 1, BUCURESTI",
+    "latitude": 44.454642,
+    "longitude": 26.098221
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Piata Chibrit",
+    "address": "Calea Grivitei, Nr. 395, Sector 1, BUCURESTI",
+    "latitude": 44.470493,
+    "longitude": 26.050163
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Mosilor",
+    "address": "Calea Mosilor, Nr. 274, Bl. 18, Sector 2, BUCURESTI",
+    "latitude": 44.441887,
+    "longitude": 26.118365
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Sebastian",
+    "address": "Calea Rahovei, Nr. 322, Bl. 67, Sector 5, BUCURESTI",
+    "latitude": 44.412883,
+    "longitude": 26.072789
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Stup",
+    "address": "Calea Serban Voda, Nr. 206, BUCURESTI",
+    "latitude": 44.414142,
+    "longitude": 26.103152
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Stirbei Voda",
+    "address": "Calea Stirbei Voda, Nr. 97-99, Bl. 25C-25D, Sector 1, BUCURESTI",
+    "latitude": 44.439718,
+    "longitude": 26.080782
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Drumul Taberei",
+    "address": "Drumul Taberei, Nr. 32, Sector 6, BUCURESTI",
+    "latitude": 44.42385,
+    "longitude": 26.04236
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Valea Argesului",
+    "address": "Drumul Taberei, Nr. 96, Bl. 521, Sector 6, BUCURESTI",
+    "latitude": 44.417583,
+    "longitude": 26.020326
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Sucursala Bucuresti Est",
+    "address": "Piata Alba Iulia, Nr. 2, Bl. I1, Sector 3, BUCURESTI",
+    "latitude": 44.426344,
+    "longitude": 26.129842
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Amzei",
+    "address": "Piata Amzei, Nr. 10-22, Sector 1, BUCURESTI",
+    "latitude": 44.44348,
+    "longitude": 26.09501
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Rahova",
+    "address": "Sos. Alexandriei, Nr. 16, Bl. L4, Sector 5, BUCURESTI",
+    "latitude": 44.405157,
+    "longitude": 26.061505
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Bagdasar",
+    "address": "Sos. Berceni, Nr. 35, Bl. 104, Sector 4, BUCURESTI",
+    "latitude": 44.384463,
+    "longitude": 26.130687
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Sucursala Bucuresti Nord",
+    "address": "Sos. Bucuresti Ploiesti, Nr. 43, Sector 1, BUCURESTI",
+    "latitude": 44.495352,
+    "longitude": 26.078591
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Doamna Ghica",
+    "address": "Sos. Colentina, Nr. 53, Bl. 59, Sector 2, BUCURESTI",
+    "latitude": 44.461634,
+    "longitude": 26.132436
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Calea Giurgiului",
+    "address": "Sos. Giurgiului, Nr. 127, Bl. 2B, Sector 4, BUCURESTI",
+    "latitude": 44.383173,
+    "longitude": 26.092345
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Bucur Obor",
+    "address": "Sos. Mihai Bravu, Nr. 10, Bl. P22, Sector 2, BUCURESTI",
+    "latitude": 44.446868,
+    "longitude": 26.125851
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Iancului",
+    "address": "Sos. Mihai Bravu, Nr. 139-145, Bl. D10, Sector 2, BUCURESTI",
+    "latitude": 44.438181,
+    "longitude": 26.136368
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Mihai Bravu",
+    "address": "Sos. Mihai Bravu, Nr. 290, Bl. 4, Sector 3, BUCURESTI",
+    "latitude": 44.427815,
+    "longitude": 26.138057
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Dristor",
+    "address": "Sos. Mihai Bravu, Nr. 305, Bl. 14A-14B, BUCURESTI",
+    "latitude": 44.420542,
+    "longitude": 26.137088
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Vitan",
+    "address": "Șos. Mihai Bravu, nr. 452-460, sector 3, BUCURESTI",
+    "latitude": 44.415453,
+    "longitude": 26.132959
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Soseaua Oltenitei",
+    "address": "Sos. Oltenitei, Nr. 232, Bl. 23, Sector 4, BUCURESTI",
+    "latitude": 44.390665,
+    "longitude": 26.128329
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Oraselul Copiilor",
+    "address": "Sos. Oltenitei, Nr. 50, Bl. 7A, Sector 4, BUCURESTI",
+    "latitude": 44.399267,
+    "longitude": 26.106403
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Pantelimon",
+    "address": "Sos. Pantelimon, Nr. 256, Bl. 53, Sector 2, BUCURESTI",
+    "latitude": 44.442097,
+    "longitude": 26.156968
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Morarilor",
+    "address": "Sos. Pantelimon, Nr. 328, Bl. 5, Sector 2, BUCURESTI",
+    "latitude": 44.44189,
+    "longitude": 26.170862
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Stefan Cel Mare",
+    "address": "Sos. Stefan Cel Mare, Nr. 16, Bl. 22, Parter, Sector 2, BUCURESTI",
+    "latitude": 44.452795,
+    "longitude": 26.103879
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Crangasi",
+    "address": "Sos. Virtutii, Nr. 148, Sector 6, BUCURESTI",
+    "latitude": 44.451034,
+    "longitude": 26.045714
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Sema Parc",
+    "address": "Splaiul Independentei, Nr. 319, Sector 6, BUCURESTI",
+    "latitude": 44.445161,
+    "longitude": 26.046263
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Timpuri Noi",
+    "address": "Splaiul Unirii, Nr. 165, Sector 3, BUCURESTI",
+    "latitude": 44.417195,
+    "longitude": 26.114196
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Dorobanti",
+    "address": "Str. Av. Radu Beller, Nr. 6, Bl. 20, Sector 1, BUCURESTI",
+    "latitude": 44.461472,
+    "longitude": 26.09482
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Aviatiei",
+    "address": "Str. Cap. Av. Serbanescu, Nr.26, Bl. 17B, Sector 1, BUCURESTI",
+    "latitude": 44.484572,
+    "longitude": 26.097069
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Gara De Nord",
+    "address": "Str. Dinicu Golescu, Nr. 38, Parter, Aripa Grivita, Sector 1, BUCURESTI",
+    "latitude": 44.444501,
+    "longitude": 26.078029
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Valea Ialomitei",
+    "address": "Str. Drumul Taberei, Nr. 82, Bl. C16, Parter, Sector 6, BUCURESTI",
+    "latitude": 44.421563,
+    "longitude": 26.020363
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Tineretului",
+    "address": "Str. Lanariei, Nr. 5, Sector 4, BUCURESTI",
+    "latitude": 44.415461,
+    "longitude": 26.106549
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Lipscani",
+    "address": "Str. Lipscani, Nr. 102, Sector 3, BUCURESTI",
+    "latitude": 44.432195,
+    "longitude": 26.105179
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Margeanului",
+    "address": "Str. Margeanului, Nr. 26, Bl. M23A, Sector 5, BUCURESTI",
+    "latitude": 44.409485,
+    "longitude": 26.059562
+  },
+  {
+    "bank_name": "Transilavania",
+    "name": "Agentia Divizia pentru Medici Bucuresti",
+    "address": "Str. Zarii, Nr. 13, Parter, Sector 5, BUCURESTI",
+    "latitude": 44.437589,
+    "longitude": 26.069033
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Unirea Center",
+    "address": "Bulevardul Unirii nr. 25-27 bl. 14-15 parter, 30119 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Unirea",
+    "address": "Bulevardul Unirii nr.43-45 bl.E2-E3, 30824 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Izvor",
+    "address": "Bulevardul Libertatii nr.22 bl.102, 050707 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Universitate",
+    "address": "Calea Victoriei nr. 46, 30016 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Libertatii",
+    "address": "Bulevardul Libertatii nr.1 bl.A1-A2, 40127 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Nerva Traian",
+    "address": "Strada Nerva Traian nr. 13 bl. M69, 31042 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Gheorghe Sincai",
+    "address": "Bulevardul Gh. Sincai nr.6 bl. 2 parter, 40316 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Unic",
+    "address": "Bulevardul Nicolae Balcescu nr.27-33, 10054 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Serban Voda",
+    "address": "Calea Serban Voda nr.209, 40215 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Romana",
+    "address": "Bulevardul Gh. Magheru nr.43 si Strada Mendeleev nr.46 - 48, 10326 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Plevnei",
+    "address": "Strada Stirbei Voda, nr. 95 bl 25B, 10236 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Sector 5",
+    "address": "Bulevardul Tudor Vladimirescu nr.57 bl. T4, 50882 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Mosilor",
+    "address": "Calea Mosilor nr.290 bl.36, 20896 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Dristor",
+    "address": "Soseaua Mihai Bravu nr.305 bl.14A(14a -14b), 30307 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Sebastian",
+    "address": "Calea Rahovei nr.322 bl. 67 sc.1 parter, 50904 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Sector 3",
+    "address": "Soseaua Mihai Bravu nr.196 bl.200, 30967 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Mihai Bravu",
+    "address": "Soseaua Mihai Bravu nr.172 bl.230, 21341 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Sector 1",
+    "address": "Calea Victoriei nr.155 bl.D1 sector 1, 10073 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Stefan cel Mare",
+    "address": "Soseaua St.cel Mare nr.60 bl.41 parter, 20152 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Dorobanti",
+    "address": "Calea Dorobanti nr.111-117, 10562 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Piata Victoriei",
+    "address": "Soseaua Nicolae Titulescu nr. 4 - 8 sector 1, 11141 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Constantin Brancoveanu",
+    "address": "Strada Alunisului nr.3 bl. 12 C parter sector 4, 40741 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Bobocica",
+    "address": "Strada Calea Vitan nr.233 bl. 1A parter Sector 3, 31294 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Sector 2",
+    "address": "Strada Ziduri Mosi nr.23, sector 2, Bucuresti, 21586 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Grivita",
+    "address": "Calea Grivitei nr.160 bl.42, 10746 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Park Lake",
+    "address": "Bulevardul Liviu Rebreanu nr 4, 31783 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Toporasi",
+    "address": "Soseaua Giurgiului nr. 90, 40673 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR The Bridge",
+    "address": "Soseaua Orhideelor, nr.15D, 60071 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Lacul Tei",
+    "address": "Bulevardul Lacul Tei nr.119 bl.5A1 parter, 20381 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Politehnica",
+    "address": "Splaiul Independentei nr.313, 60042 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Rahova",
+    "address": "Soseaua Alexandriei nr.11 bl.C11 parter, 51527 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Dr. Obregia",
+    "address": "Strada Dr.Al.Obregia nr.2B bl.2B parter, 41733 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Ion Mihalache",
+    "address": "Bulevardul Ion Mihalache nr.106 bl.84, 11202 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Sector 6",
+    "address": "Bulevardul Doina Cornea, nr. 4E, sector 6, cladirea AFI Park 1, 61328 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Colentina",
+    "address": "Soseaua Colentina nr.26, 21181 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Drumul Taberei 34",
+    "address": "Strada Drumul Taberei nr. 32 parter, 61387 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Oltenitei",
+    "address": "Soseaua Oltenitei nr.240 bl.48, 41331 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Balta Alba",
+    "address": "Strada Nicolae Grigorescu nr.31A bloc N21, 30438 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Private Banking Bucuresti",
+    "address": "Bulevardul Aviatorilor nr.92, 11867 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Crangasi",
+    "address": "Calea Crangasi nr.10 bl.19A parter, 60336 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Giurgiului",
+    "address": "Soseaua Giurgiului nr.131 bl.1 parter, 40665 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Mall Plaza",
+    "address": "Bulevardul Timisoara nr.26, 61331 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Lujerului",
+    "address": "Bulevardul Iuliu Maniu nr.18-20 bl.15 A+B, 61106 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Ghencea",
+    "address": "Strada Brasov nr. 25 sector 6, 61699 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Th. Pallady",
+    "address": "Bulevardul Th. Pallady nr.7-9 bl.R5, 32258 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Berceni",
+    "address": "Strada Ion Iriceanu nr.20-22 bl.131-132, 42075 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Pantelimon",
+    "address": "Soseaua Pantelimon nr.291 bl 9 parter, 21616 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Iris Titan",
+    "address": "Bulevardul 1 Decembrie 1918, nr. 33A, 32455 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR WTC",
+    "address": "Piata Montreal nr.10, 11469 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Pipera",
+    "address": "Strada Dimitrie Pompei nr.6 C, 20337 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Pantelimon II",
+    "address": "Soseaua Pantelimon nr.357 bl B1 parter, 21624 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Drumul Taberei",
+    "address": "Strada Drumul Taberei nr. 82, 61403 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Piata Chibrit",
+    "address": "Calea Grivitei nr.397, 10722 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Vergului (Cora)",
+    "address": "Soseaua Vergului nr.18, 22448 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Titan",
+    "address": "Bulevardul Basarabiei nr.256, 30352 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Popesti Leordeni",
+    "address": "Soseaua Oltenitei nr.66 parter, jud. Ilfov, 77160 Popesti Leordeni",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Iuliu Maniu",
+    "address": "Bulevardul Iuliu Maniu nr.190 - 192 bloc C1 parter, 61124 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Ikea Pallady",
+    "address": "Bulevardul Th. Pallady, nr 57, 32258 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Ikea Baneasa",
+    "address": "Soseaua Bucuresti – Ploiesti, nr. 42A, 13696 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Baneasa",
+    "address": "Soseaua Bucuresti - Ploiesti, nr. 44 A, 13696 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Voluntari",
+    "address": "Soseaua Bucuresti Afumati nr.52, jud. Ilfov, 77190 Voluntari",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Bucurestii Noi",
+    "address": "Bulevardul Bucurestii Noi nr.170, 12369 Bucuresti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Bragadiru",
+    "address": "Soseaua Alexandriei, Bl. D3 - 2, parter, jud. Ilfov, 77025 Bragadiru",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Otopeni",
+    "address": "Calea Bucuresti nr.82 bl.B2-2 parter, jud. Ilfov, 75100 Otopeni",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Buftea",
+    "address": "Bulevardul Mihai Eminescu nr. 18 - 22 bl. R6 parter, jud. Ilfov, 70000 Buftea",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Bolintin Vale",
+    "address": "Strada Republicii Bl.B5 Sc.A parter, 85100 Bolintin Vale",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Videle",
+    "address": "Soseaua Giurgiului nr. 24, 145300 Videle",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Titu",
+    "address": "Strada I.C.Visarion nr.8, 135500 Titu",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Urziceni",
+    "address": "Calea Bucuresti nr. 42, 925300 Urziceni",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Ploiesti Sud",
+    "address": "Strada Mihai Eminescu nr. 28 A, 100329 Ploiesti",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Theodor Pallady",
+    "address": "Bd. Theodor Pallady nr. 2, bl. M2A, parter",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank Obregia",
+    "address": "Bd. Al. Obregia nr. 31, bl. I5, parter",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Bucur Obor",
+    "address": "Sos. Mihai Bravu nr. 3, bl. ALMO 3, parter",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Cotroceni Mall",
+    "address": "Bd. Iuliu Maniu nr. 7",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Stefan cel Mare Polona",
+    "address": "Sos. Stefan cel Mare nr. 12, bl. 18",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Mosilor",
+    "address": "Calea Mosilor nr. 225, bl. 33-35",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Titan",
+    "address": "Bd. N. Grigorescu nr. 31A, bl. N21, parter",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Buzesti",
+    "address": "Str. Buzesti nr. 63-69",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank Uverturii",
+    "address": "Bld. Uverturii nr. 49",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office 1 Decembrie",
+    "address": "Bd. 1 Decembrie 1918 nr. 37",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office 13 Septembrie",
+    "address": "Calea 13 Septembrie nr. 107-109",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Alba Iulia",
+    "address": "P-ta. Alba Iulia nr. 2, bl. I1, parter",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Bucurestii Noi",
+    "address": "Bld. Bucurestii Noi nr. 70",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Aviatiei",
+    "address": "Sos. Pipera nr. 35, bloc 5B",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Balcescu",
+    "address": "Bd. Nicolae Balcescu nr. 22",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Baneasa",
+    "address": "Sos. Bucuresti-Ploiesti nr. 24-28",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Brancoveanu",
+    "address": "Bd. C-tin Brancoveanu nr. 114, bl. M1/1",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Dorobanti",
+    "address": "Calea Dorobanti nr. 135-145",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Dristor",
+    "address": "Str. Dristorului nr. 96, bl. 17, parter",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Drumul Taberei",
+    "address": "Drumul Taberei nr. 90, bl. C8",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Gara de Nord",
+    "address": "Calea Grivitei nr. 163",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Giurgiului",
+    "address": "Sos. Giurgiului nr. 119, bl. 11, parter",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Granitului",
+    "address": "Sos. Pantelimon nr. 354, bl. 2, parter",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Mihalache",
+    "address": "Bld. Ion Mihalache nr. 104, parter",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Militari",
+    "address": "Bd. Iuliu Maniu nr. 16, bl. 14",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Nerva Traian",
+    "address": "Str. Nerva Traian nr. 5, bl. M65",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank Pantelimon",
+    "address": "Sos. Pantelimon nr. 248-250",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Tineretului",
+    "address": "Bd. Gheorghe Sincai nr. 2, bl. 4, parter",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Titulescu",
+    "address": "Sos. N. Titulescu nr. 64, bl. 24A",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Unirii",
+    "address": "Bd. Corneliu Coposu nr. 3, bl. 101",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Vitan-Oltenitei",
+    "address": "Sos. Oltenitei nr. 252, bl. 149, parter",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Colentina",
+    "address": "Sos. Colentina nr. 24, bl. 10",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Gorjului",
+    "address": "Bd. Iuliu Maniu nr. 158A, bl. J",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Oltenitei",
+    "address": "Sos. Oltenitei nr. 50-52, bl. 7A",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Tricodava",
+    "address": "Str. Brasov nr. 25",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank Victoriei",
+    "address": "Calea Victoriei nr. 60-64",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank Decebal",
+    "address": "Bd. Decebal nr. 22, bl. S2B, parter",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank Opera",
+    "address": "Str. Costache Negri nr. 1-5",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Costin Georgian",
+    "address": "Str. Lucretiu Patrascanu nr. 14",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Crangasi",
+    "address": "Calea Crangasi nr. 18",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Expozitiei",
+    "address": "Str. Aviator Popisteanu nr. 54A",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Sebastian",
+    "address": "Calea Ferentari nr. 1, parter",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Splai Centru Vechi",
+    "address": "N/A",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Office Park Lake",
+    "address": "Str. Liviu Rebreanu nr. 4",
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Unirea Center",
+    "address": "Bulevardul Unirii nr. 25-27 bl. 14-15 parter, 30119 Bucuresti",
+    "latitude": 44.427465,
+    "longitude": 26.095757
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Unirea",
+    "address": "Bulevardul Unirii nr.43-45 bl.E2-E3, 30824 Bucuresti",
+    "latitude": 44.427064,
+    "longitude": 26.112312
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Izvor",
+    "address": "Bulevardul Libertatii nr.22 bl.102, 050707 Bucuresti",
+    "latitude": 44.431105,
+    "longitude": 26.091571
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Universitate",
+    "address": "Calea Victoriei nr. 46, 30016 Bucuresti",
+    "latitude": 44.435979,
+    "longitude": 26.097872
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Libertatii",
+    "address": "Bulevardul Libertatii nr.1 bl.A1-A2, 40127 Bucuresti",
+    "latitude": 44.431105,
+    "longitude": 26.091571
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Nerva Traian",
+    "address": "Strada Nerva Traian nr. 13 bl. M69, 31042 Bucuresti",
+    "latitude": 44.421051,
+    "longitude": 26.116808
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Gheorghe Sincai",
+    "address": "Bulevardul Gh. Sincai nr.6 bl. 2 parter, 40316 Bucuresti",
+    "latitude": 44.415035,
+    "longitude": 26.10679
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Unic",
+    "address": "Bulevardul Nicolae Balcescu nr.27-33, 10054 Bucuresti",
+    "latitude": 44.439425,
+    "longitude": 26.10001
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Serban Voda",
+    "address": "Calea Serban Voda nr.209, 40215 Bucuresti",
+    "latitude": 44.409202,
+    "longitude": 26.098101
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Romana",
+    "address": "Bulevardul Gh. Magheru nr.43 si Strada Mendeleev nr.46 - 48, 10326 Bucuresti",
+    "latitude": 44.451469,
+    "longitude": 26.086271
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Plevnei",
+    "address": "Strada Stirbei Voda, nr. 95 bl 25B, 10236 Bucuresti",
+    "latitude": 44.439945,
+    "longitude": 26.081387
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Sector 5",
+    "address": "Bulevardul Tudor Vladimirescu nr.57 bl. T4, 50882 Bucuresti",
+    "latitude": 44.422722,
+    "longitude": 26.073184
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Mosilor",
+    "address": "Calea Mosilor nr.290 bl.36, 20896 Bucuresti",
+    "latitude": 44.444686,
+    "longitude": 26.120715
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Dristor",
+    "address": "Soseaua Mihai Bravu nr.305 bl.14A(14a -14b), 30307 Bucuresti",
+    "latitude": 44.420782,
+    "longitude": 26.137082
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Sebastian",
+    "address": "Calea Rahovei nr.322 bl. 67 sc.1 parter, 50904 Bucuresti",
+    "latitude": 44.413187,
+    "longitude": 26.072655
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Sector 3",
+    "address": "Soseaua Mihai Bravu nr.196 bl.200, 30967 Bucuresti",
+    "latitude": 44.434546,
+    "longitude": 26.101098
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Mihai Bravu",
+    "address": "Soseaua Mihai Bravu nr.172 bl.230, 21341 Bucuresti",
+    "latitude": 44.437101,
+    "longitude": 26.136169
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Sector 1",
+    "address": "Calea Victoriei nr.155 bl.D1 sector 1, 10073 Bucuresti",
+    "latitude": 44.463345,
+    "longitude": 26.087443
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Stefan cel Mare",
+    "address": "Soseaua St.cel Mare nr.60 bl.41 parter, 20152 Bucuresti",
+    "latitude": 44.451972,
+    "longitude": 26.11892
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Dorobanti",
+    "address": "Calea Dorobanti nr.111-117, 10562 Bucuresti",
+    "latitude": 44.447926,
+    "longitude": 26.099122
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Piata Victoriei",
+    "address": "Soseaua Nicolae Titulescu nr. 4 - 8 sector 1, 11141 Bucuresti",
+    "latitude": 44.452004,
+    "longitude": 26.077079
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Constantin Brancoveanu",
+    "address": "Strada Alunisului nr.3 bl. 12 C parter sector 4, 40741 Bucuresti",
+    "latitude": 44.397042,
+    "longitude": 26.107833
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Bobocica",
+    "address": "Strada Calea Vitan nr.233 bl. 1A parter Sector 3, 31294 Bucuresti",
+    "latitude": 44.409991,
+    "longitude": 26.1374
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Sector 2",
+    "address": "Strada Ziduri Mosi nr.23, sector 2, Bucuresti, 21586 Bucuresti",
+    "latitude": 44.453339,
+    "longitude": 26.127755
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Grivita",
+    "address": "Calea Grivitei nr.160 bl.42, 10746 Bucuresti",
+    "latitude": 44.452405,
+    "longitude": 26.08136
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Park Lake",
+    "address": "Bulevardul Liviu Rebreanu nr 4, 31783 Bucuresti",
+    "latitude": 44.421176,
+    "longitude": 26.148953
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Toporasi",
+    "address": "Soseaua Giurgiului nr. 90, 40673 Bucuresti",
+    "latitude": 44.397673,
+    "longitude": 26.096123
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR The Bridge",
+    "address": "Soseaua Orhideelor, nr.15D, 60071 Bucuresti",
+    "latitude": 44.445822,
+    "longitude": 26.059945
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Lacul Tei",
+    "address": "Bulevardul Lacul Tei nr.119 bl.5A1 parter, 20381 Bucuresti",
+    "latitude": 44.462508,
+    "longitude": 26.120181
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Politehnica",
+    "address": "Splaiul Independentei nr.313, 60042 Bucuresti",
+    "latitude": 44.444126,
+    "longitude": 26.053845
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Rahova",
+    "address": "Soseaua Alexandriei nr.11 bl.C11 parter, 51527 Bucuresti",
+    "latitude": 44.413187,
+    "longitude": 26.072655
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Dr. Obregia",
+    "address": "Strada Dr.Al.Obregia nr.2B bl.2B parter, 41733 Bucuresti",
+    "latitude": 44.388788,
+    "longitude": 26.117735
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Ion Mihalache",
+    "address": "Bulevardul Ion Mihalache nr.106 bl.84, 11202 Bucuresti",
+    "latitude": 44.462265,
+    "longitude": 26.073072
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Sector 6",
+    "address": "Bulevardul Doina Cornea, nr. 4E, sector 6, cladirea AFI Park 1, 61328 Bucuresti",
+    "latitude": 44.417081,
+    "longitude": 26.034965
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Colentina",
+    "address": "Soseaua Colentina nr.26, 21181 Bucuresti",
+    "latitude": 44.469159,
+    "longitude": 26.14389
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Drumul Taberei 34",
+    "address": "Strada Drumul Taberei nr. 32 parter, 61387 Bucuresti",
+    "latitude": 44.423448,
+    "longitude": 26.042346
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Oltenitei",
+    "address": "Soseaua Oltenitei nr.240 bl.48, 41331 Bucuresti",
+    "latitude": 44.388882,
+    "longitude": 26.132119
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Balta Alba",
+    "address": "Strada Nicolae Grigorescu nr.31A bloc N21, 30438 Bucuresti",
+    "latitude": 44.423208,
+    "longitude": 26.177026
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Private Banking Bucuresti",
+    "address": "Bulevardul Aviatorilor nr.92, 11867 Bucuresti",
+    "latitude": 44.455704,
+    "longitude": 26.086063
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Crangasi",
+    "address": "Calea Crangasi nr.10 bl.19A parter, 60336 Bucuresti",
+    "latitude": 44.454097,
+    "longitude": 26.053425
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Giurgiului",
+    "address": "Soseaua Giurgiului nr.131 bl.1 parter, 40665 Bucuresti",
+    "latitude": 44.393628,
+    "longitude": 26.093638
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Mall Plaza",
+    "address": "Bulevardul Timisoara nr.26, 61331 Bucuresti",
+    "latitude": 44.427876,
+    "longitude": 26.040172
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Lujerului",
+    "address": "Bulevardul Iuliu Maniu nr.18-20 bl.15 A+B, 61106 Bucuresti",
+    "latitude": 44.434358,
+    "longitude": 26.037028
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Ghencea",
+    "address": "Strada Brasov nr. 25 sector 6, 61699 Bucuresti",
+    "latitude": 44.415261,
+    "longitude": 26.034965
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Th. Pallady",
+    "address": "Bulevardul Th. Pallady nr.7-9 bl.R5, 32258 Bucuresti",
+    "latitude": 44.412149,
+    "longitude": 26.169381
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Berceni",
+    "address": "Strada Ion Iriceanu nr.20-22 bl.131-132, 42075 Bucuresti",
+    "latitude": 44.388269,
+    "longitude": 26.11749
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Pantelimon",
+    "address": "Soseaua Pantelimon nr.291 bl 9 parter, 21616 Bucuresti",
+    "latitude": 44.433764,
+    "longitude": 26.185306
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Iris Titan",
+    "address": "Bulevardul 1 Decembrie 1918, nr. 33A, 32455 Bucuresti",
+    "latitude": 44.421261,
+    "longitude": 26.175466
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR WTC",
+    "address": "Piata Montreal nr.10, 11469 Bucuresti",
+    "latitude": 44.475196,
+    "longitude": 26.070668
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Pipera",
+    "address": "Strada Dimitrie Pompei nr.6 C, 20337 Bucuresti",
+    "latitude": 44.481111,
+    "longitude": 26.118647
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Pantelimon II",
+    "address": "Soseaua Pantelimon nr.357 bl B1 parter, 21624 Bucuresti",
+    "latitude": 44.441185,
+    "longitude": 26.180907
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Drumul Taberei",
+    "address": "Strada Drumul Taberei nr. 82, 61403 Bucuresti",
+    "latitude": 44.417081,
+    "longitude": 26.034965
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Piata Chibrit",
+    "address": "Calea Grivitei nr.397, 10722 Bucuresti",
+    "latitude": 44.471691,
+    "longitude": 26.049027
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Vergului (Cora)",
+    "address": "Soseaua Vergului nr.18, 22448 Bucuresti",
+    "latitude": 44.438191,
+    "longitude": 26.175082
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Titan",
+    "address": "Bulevardul Basarabiei nr.256, 30352 Bucuresti",
+    "latitude": 44.423208,
+    "longitude": 26.177026
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Popesti Leordeni",
+    "address": "Soseaua Oltenitei nr.66 parter, jud. Ilfov, 77160 Popesti Leordeni",
+    "latitude": 44.379669,
+    "longitude": 26.16922
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Iuliu Maniu",
+    "address": "Bulevardul Iuliu Maniu nr.190 - 192 bloc C1 parter, 61124 Bucuresti",
+    "latitude": 44.433753,
+    "longitude": 26.01897
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Ikea Pallady",
+    "address": "Bulevardul Th. Pallady, nr 57, 32258 Bucuresti",
+    "latitude": 44.405968,
+    "longitude": 26.205829
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Ikea Baneasa",
+    "address": "Soseaua Bucuresti – Ploiesti, nr. 42A, 13696 Bucuresti",
+    "latitude": 44.505123,
+    "longitude": 26.081856
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Baneasa",
+    "address": "Soseaua Bucuresti - Ploiesti, nr. 44 A, 13696 Bucuresti",
+    "latitude": 44.473609,
+    "longitude": 26.063383
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Voluntari",
+    "address": "Soseaua Bucuresti Afumati nr.52, jud. Ilfov, 77190 Voluntari",
+    "latitude": 44.486331,
+    "longitude": 26.180281
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Bucurestii Noi",
+    "address": "Bulevardul Bucurestii Noi nr.170, 12369 Bucuresti",
+    "latitude": 44.496921,
+    "longitude": 26.03032
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Bragadiru",
+    "address": "Soseaua Alexandriei, Bl. D3 - 2, parter, jud. Ilfov, 77025 Bragadiru",
+    "latitude": 44.369239,
+    "longitude": 25.973763
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Otopeni",
+    "address": "Calea Bucuresti nr.82 bl.B2-2 parter, jud. Ilfov, 75100 Otopeni",
+    "latitude": 44.549344,
+    "longitude": 26.069287
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Buftea",
+    "address": "Bulevardul Mihai Eminescu nr. 18 - 22 bl. R6 parter, jud. Ilfov, 70000 Buftea",
+    "latitude": 44.561033,
+    "longitude": 25.948039
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Bolintin Vale",
+    "address": "Strada Republicii Bl.B5 Sc.A parter, 85100 Bolintin Vale",
+    "latitude": 44.446232,
+    "longitude": 25.760103
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Videle",
+    "address": "Soseaua Giurgiului nr. 24, 145300 Videle",
+    "latitude": 44.272073,
+    "longitude": 25.52413
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Titu",
+    "address": "Strada I.C.Visarion nr.8, 135500 Titu",
+    "latitude": 44.660649,
+    "longitude": 25.569429
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Urziceni",
+    "address": "Calea Bucuresti nr. 42, 925300 Urziceni",
+    "latitude": 44.712692,
+    "longitude": 26.637965
+  },
+  {
+    "bank_name": "BCR",
+    "name": "BCR Ploiesti Sud",
+    "address": "Strada Mihai Eminescu nr. 28 A, 100329 Ploiesti",
+    "latitude": 44.926796,
+    "longitude": 26.028357
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Crangasi",
+    "address": "Calea Crangasi, nr. 18, Sectorul 6, Bucuresti",
+    "latitude": 44.453733,
+    "longitude": 26.050165
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - 13 Septembrie",
+    "address": "Calea 13 Septembrie, nr. 107-109, bl. 103-105, Bucuresti",
+    "latitude": 44.424326,
+    "longitude": 26.076322
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Dorobanti",
+    "address": "Calea Dorobantilor, nr. 135-145, Sectorul 1, Bucuresti",
+    "latitude": 44.456527,
+    "longitude": 26.096553
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Titan",
+    "address": "Bulevardul Nicolae Grigorescu, nr. 31 A, bl. N 21, Bucuresti",
+    "latitude": 44.425704,
+    "longitude": 26.163591
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Cotroceni Mall",
+    "address": "Bulevardul Iuliu Maniu, nr. 7, Sectorul 6, Bucuresti",
+    "latitude": 44.434121,
+    "longitude": 26.019485
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Iancului",
+    "address": "Strada Mihai Bravu, nr. 107-119, Bucuresti",
+    "latitude": 44.439803,
+    "longitude": 26.135024
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Gara de Nord",
+    "address": "Calea Grivitei, nr. 163, Sectorul 1, Bucuresti",
+    "latitude": 44.446725,
+    "longitude": 26.077499
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Bucurestii Noi",
+    "address": "Bulevardul Bucurestii Noi, nr. 64, Bucuresti",
+    "latitude": 44.486764,
+    "longitude": 26.038198
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Gorjului",
+    "address": "Bulevardul Iuliu Maniu, nr. 158 A, bl. J, Sectorul 6, Bucuresti",
+    "latitude": 44.434886,
+    "longitude": 26.016176
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Stefan cel Mare",
+    "address": "Soseaua Stefan cel Mare, nr. 56-58, Sectorul 2, Bucuresti",
+    "latitude": 44.452765,
+    "longitude": 26.102137
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Mosilor",
+    "address": "Calea Mosilor, nr. 284, bl. 22 A, Sectorul 3, Bucuresti",
+    "latitude": 44.444584,
+    "longitude": 26.119868
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Nerva Traian",
+    "address": "Bulevardul Nerva Traian, nr. 5, bl. M 65, Bucuresti",
+    "latitude": 44.423107,
+    "longitude": 26.118524
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Dristor",
+    "address": "Strada Dristorului, nr. 96, bl. 17, Sectorul 3, Bucuresti",
+    "latitude": 44.423227,
+    "longitude": 26.137496
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Unirii",
+    "address": "Bulevardul Corneliu Coposu, nr. 3, bl. 101, Sectorul 3, Bucuresti",
+    "latitude": 44.429914,
+    "longitude": 26.106294
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Giurgiului",
+    "address": "Soseaua Giurgiului, nr. 119, bl. 11, Bucuresti",
+    "latitude": 44.388748,
+    "longitude": 26.092955
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Romana",
+    "address": "Bulevardul General Gheorghe Magheru, nr. 32-36, Sectorul 1, Bucuresti",
+    "latitude": 44.437395,
+    "longitude": 26.097801
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Cotroceni",
+    "address": "Soseaua Cotroceni, nr. 11, Sectorul 6, Bucuresti",
+    "latitude": 44.437503,
+    "longitude": 26.069011
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Drumul Taberei",
+    "address": "Drumul Taberei, nr. 90, bl. C 8, Bucuresti",
+    "latitude": 44.417472,
+    "longitude": 26.035378
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Aviatiei",
+    "address": "Soseaua Pipera, nr. 35, Bucuresti",
+    "latitude": 44.479941,
+    "longitude": 26.100818
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Buzesti",
+    "address": "Strada Buzesti, nr. 63-69, Sectorul 1, Bucuresti",
+    "latitude": 44.449925,
+    "longitude": 26.083159
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Obregia",
+    "address": "Bulevardul Alexandru Obregia, nr. 31, bl. 5, Sectorul 4, Bucuresti",
+    "latitude": 44.381817,
+    "longitude": 26.115971
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Lacul Tei",
+    "address": "Bulevardul Lacul Tei, nr. 121, Sectorul 2, Bucuresti",
+    "latitude": 44.462891,
+    "longitude": 26.121039
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Balcescu",
+    "address": "Bulevardul Nicolae Balcescu, nr. 22, Sectorul 1, Bucuresti",
+    "latitude": 44.43884,
+    "longitude": 26.10099
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Mihalache",
+    "address": "Bulevardul Ion Mihalache, nr. 109, bl. 13 A, Sectorul 1, Bucuresti",
+    "latitude": 44.46186,
+    "longitude": 26.073344
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Titulescu",
+    "address": "Soseaua Nicolae Titulescu, nr. 64, bl. 24 A, Sectorul 1, Bucuresti",
+    "latitude": 44.452967,
+    "longitude": 26.07456
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Tricodava",
+    "address": "Strada Brasov, nr. 28, bl. 719, Sectorul 6, Bucuresti",
+    "latitude": 44.416539,
+    "longitude": 26.034143
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Obor",
+    "address": "Strada Mihai Bravu, nr. 7, Bucuresti",
+    "latitude": 44.446648,
+    "longitude": 26.125638
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Stirbei Voda",
+    "address": "Strada Stirbei Voda, nr. 103, bl. 24 A, Sectorul 1, Bucuresti",
+    "latitude": 44.439016,
+    "longitude": 26.07992
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Theodor Pallady",
+    "address": "Bulevardul Pallady Theodor, nr. 2, bl. M 2 A, Sectorul 3, Bucuresti",
+    "latitude": 44.412688,
+    "longitude": 26.164851
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Pantelimon",
+    "address": "Soseaua Pantelimon, nr. 256, bl. 53, Bucuresti",
+    "latitude": 44.442941,
+    "longitude": 26.154644
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Oltenitei",
+    "address": "Soseaua Oltenitei, nr. 50-52, bl. 7 A, sc. 1, Bucuresti",
+    "latitude": 44.386133,
+    "longitude": 26.138352
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Alba Iulia",
+    "address": "Piata Alba Iulia, nr. 2, bl. I 1, Bucuresti",
+    "latitude": 44.426135,
+    "longitude": 26.13008
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Colentina",
+    "address": "Soseaua Colentina, nr. 24, bl. 10, Bucuresti",
+    "latitude": 44.469159,
+    "longitude": 26.14389
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Calarasi",
+    "address": "Bulevardul Decebal, nr. 22, bl. S 2 B, Sectorul 3, Bucuresti",
+    "latitude": 44.198748,
+    "longitude": 27.319576
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Oltenitei",
+    "address": "Soseaua Oltenitei, nr. 252, bl. 149, Bucuresti",
+    "latitude": 44.386133,
+    "longitude": 26.138352
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Chibrit",
+    "address": "Calea Grivitei, nr. 395, Sectorul 1, Bucuresti",
+    "latitude": 44.470446,
+    "longitude": 26.050039
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Victoriei",
+    "address": "Calea Victoriei, nr. 60-64, Sectorul 3, Bucuresti",
+    "latitude": 44.437395,
+    "longitude": 26.097801
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Baneasa",
+    "address": "Soseaua Bucuresti - Ploiesti, nr. 24-28, Bucuresti",
+    "latitude": 44.492452,
+    "longitude": 26.079635
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Favorit",
+    "address": "Drumul Taberei, nr. 32, Bucuresti",
+    "latitude": 44.41981,
+    "longitude": 26.028383
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Sebastian",
+    "address": "Strada Prahova, nr. 293, bl. 81 A, Bucuresti",
+    "latitude": 44.419392,
+    "longitude": 26.067313
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Granitului",
+    "address": "Soseaua Pantelimon, nr. 354, bl. 2, Bucuresti",
+    "latitude": 44.440835,
+    "longitude": 26.178903
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Brancoveanu",
+    "address": "Bulevardul Constantin Brancoveanu, nr. 114, bl. M 1/1, Bucuresti",
+    "latitude": 44.428687,
+    "longitude": 26.100438
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Militari",
+    "address": "Bulevardul Iuliu Maniu, nr. 16, bl. 14, Sectorul 6, Bucuresti",
+    "latitude": 44.434121,
+    "longitude": 26.019485
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Metropolis",
+    "address": "Strada Grigore Alexandrescu, nr. 89-97, Corp C, Sectorul 1, Bucuresti",
+    "latitude": 44.452015,
+    "longitude": 26.096954
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Crystal Tower",
+    "address": "Bulevardul Iancu de Hunedoara, nr. 48, Bucuresti",
+    "latitude": 44.452402,
+    "longitude": 26.088521
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Opera",
+    "address": "Strada Costache Negri, nr. 1-5, Bucuresti",
+    "latitude": 44.432504,
+    "longitude": 26.078582
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Tineretului",
+    "address": "Bulevardul Gheorghe Sincai, nr. 2, bl. 4, Sectorul 4, Bucuresti",
+    "latitude": 44.414446,
+    "longitude": 26.105958
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Unirii",
+    "address": "Bulevardul Unirii, nr. 68, Bucuresti",
+    "latitude": 44.427141,
+    "longitude": 26.096401
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - 1 Decembrie",
+    "address": "Bulevardul 1 Decembrie 1918, nr. 37, bl. P 105, Sectorul 3, Bucuresti",
+    "latitude": 44.415852,
+    "longitude": 26.175825
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Uverturii",
+    "address": "Bulevardul Uverturii, nr. 85, bl. O 14, Sectorul 6, Bucuresti",
+    "latitude": 44.436845,
+    "longitude": 26.033097
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Stefan cel Mare",
+    "address": "Soseaua Stefan cel Mare, nr. 12, bl. 18, Sectorul 2, Bucuresti",
+    "latitude": 44.452765,
+    "longitude": 26.102137
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Tipografilor",
+    "address": "Strada Tipografilor, nr. 11-15, Sectorul 1, Bucuresti",
+    "latitude": 44.483826,
+    "longitude": 26.072239
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Uverturii",
+    "address": "Bulevardul Uverturii, nr. 49, Sectorul 6, Bucuresti",
+    "latitude": 44.436845,
+    "longitude": 26.033097
+  },
+  {
+    "bank_name": "ING",
+    "name": "ING Bank - Oltenitei",
+    "address": "Soseaua Oltenitei, nr. 31, Bucuresti",
+    "latitude": 44.386133,
+    "longitude": 26.138352
+  }
+]

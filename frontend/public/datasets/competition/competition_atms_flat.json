@@ -1,0 +1,2305 @@
+[
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Aleea Alexandru Nr. 31 / MAE Parter, BUCURESTI",
+    "latitude": 44.45754,
+    "longitude": 26.089469
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "B-dul Dinicu Golescu, Nr. 38, BUCURESTI",
+    "latitude": 44.444724,
+    "longitude": 26.078061
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd-ul Dinicu Golescu Nr. 38, BUCURESTI",
+    "latitude": 44.444724,
+    "longitude": 26.078061
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. 1 Decembrie 1918 33a / Centrul Com. Auchan Titan, BUCURESTI",
+    "latitude": 44.420495,
+    "longitude": 26.179804
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Aviatorilor  Nr.44, BUCURESTI",
+    "latitude": 44.461626,
+    "longitude": 26.086808
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Basarabia Nr. 49-51 Sector 2 / Spitalul Judetean Ilfov, BUCURESTI",
+    "latitude": 44.43464,
+    "longitude": 26.157224
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Basarabia, Nr. 110, Bl. L8, parter, BUCURESTI",
+    "latitude": 44.433677,
+    "longitude": 26.156085
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Bucurestii Noi Nr.68, BUCURESTI",
+    "latitude": 44.486131,
+    "longitude": 26.038745
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Bucurestii Noi Nr.68, BUCURESTI",
+    "latitude": 44.486131,
+    "longitude": 26.038745
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Carol I Nr. 24 / MINISTERUL AGRICULTURII, BUCURESTI",
+    "latitude": 44.435418,
+    "longitude": 26.104268
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Carol I Nr.23 Bucuresti, BUCURESTI",
+    "latitude": 44.436166,
+    "longitude": 26.105683
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Carol I Nr.23 Bucuresti, BUCURESTI",
+    "latitude": 44.436166,
+    "longitude": 26.105683
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Constantin Brancoveanu Nr.114, BUCURESTI",
+    "latitude": 44.387214,
+    "longitude": 26.109655
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Constantin Brancoveanu, Nr. 114, BUCURESTI",
+    "latitude": 44.387214,
+    "longitude": 26.109655
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Constantin Brincoveanu Nr. 20 Sector 4 / Spitalul BudimexMarie Curie, BUCURESTI",
+    "latitude": 44.390082,
+    "longitude": 26.109246
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Corneliu Coposu Nr.3-5, BUCURESTI",
+    "latitude": 44.429888,
+    "longitude": 26.106386
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Corneliu Coposu, Nr. 3-5, BUCURESTI",
+    "latitude": 44.429888,
+    "longitude": 26.106386
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Decebal Nr. 25-29  Sector 3 / Olympia Tower, intrarea vis-à-vis de benzinarie, BUCURESTI",
+    "latitude": 44.431354,
+    "longitude": 26.135411
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Decebal, Nr. 25-29, Sector 3, Olympia Tower, BUCURESTI",
+    "latitude": 44.431354,
+    "longitude": 26.135411
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Dimitrie Pompeiu Nr.5 et.6 Sector 2/Idea Bank Hermes Business Campus, BUCURESTI",
+    "latitude": 44.481064,
+    "longitude": 26.110822
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Dinicu Golescu Nr. 38 Et 1 / Ministerul Transporturilor, BUCURESTI",
+    "latitude": 44.444041,
+    "longitude": 26.077223
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Dinicu Golescu Nr. 38 Et 4 / Ministerul Transporturilor, BUCURESTI",
+    "latitude": 44.444041,
+    "longitude": 26.077223
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. General Ghe. Magheru, Nr. 11, BUCURESTI",
+    "latitude": 44.444158,
+    "longitude": 26.097364
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. General Vasile Milea Nr. 4 Sector 6 Bucuresti, BUCURESTI",
+    "latitude": 44.430844,
+    "longitude": 26.051582
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. General Vasile Milea, Nr. 4, Sector 6, BUCURESTI",
+    "latitude": 44.430844,
+    "longitude": 26.051582
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Gral Ghe.Magheru Nr.11, BUCURESTI",
+    "latitude": 44.444158,
+    "longitude": 26.097364
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. I. Maniu Nr.65 Bl. 7p, BUCURESTI",
+    "latitude": 44.433805,
+    "longitude": 26.020904
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. I. Maniu Nr.65 Bl. 7p, BUCURESTI",
+    "latitude": 44.433805,
+    "longitude": 26.020904
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. I. Maniu, Nr. 65, Bl. 7P, BUCURESTI",
+    "latitude": 44.433805,
+    "longitude": 26.020904
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Iancu De Hunedoara Nr. 6, BUCURESTI",
+    "latitude": 44.452124,
+    "longitude": 26.088538
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Iancu De Hunedoara, Nr. 6, BUCURESTI",
+    "latitude": 44.452149,
+    "longitude": 26.088982
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Ion Mihalache 126 Sector 1 Bucuresti, BUCURESTI",
+    "latitude": 44.46496,
+    "longitude": 26.069549
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Ion Mihalache 126, Sector 1, BUCURESTI",
+    "latitude": 44.464147,
+    "longitude": 26.070603
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Ion Mihalache Nr.65, BUCURESTI",
+    "latitude": 44.458986,
+    "longitude": 26.077215
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Ion Mihalache Nr.65, BUCURESTI",
+    "latitude": 44.458558,
+    "longitude": 26.077141
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Iuliu Maniu 546-560 In Zona Galeriilor Comerciale / Centrul Comercial Militari ShoppinAuchan Militari, BUCURESTI",
+    "latitude": 44.440126,
+    "longitude": 25.981186
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Iuliu Maniu Nr 186-188 Bl. E1 Sector 6, BUCURESTI",
+    "latitude": 44.434296,
+    "longitude": 26.009473
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Iuliu Maniu Nr 186-188 Bl. E1 Sector 6, BUCURESTI",
+    "latitude": 44.434296,
+    "longitude": 26.009473
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Iuliu Maniu Nr 7 Sector 6, BUCURESTI",
+    "latitude": 44.434309,
+    "longitude": 26.05374
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Iuliu Maniu Nr 7 Sector 6, BUCURESTI",
+    "latitude": 44.434309,
+    "longitude": 26.05374
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Iuliu Maniu Nr. 19 Sector 6 Bucuresti / Centrul Comercial Cora Lujerului, BUCURESTI",
+    "latitude": 44.432868,
+    "longitude": 26.036899
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Iuliu Maniu Nr. 560A / spatiul este in dreapta intrarii in Auchan cod sp. S27B-28, BUCURESTI",
+    "latitude": 44.536121,
+    "longitude": 26.058339
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Iuliu Maniu Nr. 560A / spatiul este in dreapta intrarii in Auchan cod sp. S27B-28, BUCURESTI",
+    "latitude": 44.433612,
+    "longitude": 26.153374
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Iuliu Maniu Nr. 560A / spatiul este in dreapta intrarii in Auchan cod sp. S27B-28, BUCURESTI",
+    "latitude": 44.435752,
+    "longitude": 25.981309
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Iuliu Maniu Nr. 560A / spatiul este in dreapta intrarii in Auchan cod sp. S27B-28, BUCURESTI",
+    "latitude": 44.435752,
+    "longitude": 25.981309
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+",
+    "address": "Bd. Iuliu Maniu, Nr. 6Q / Cladirea de birouri The Light, BUCURESTI",
+    "latitude": 44.434745,
+    "longitude": 26.048911
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Iuliu Maniu, Nr. 6Q / Cladirea de birouri The Light, BUCURESTI",
+    "latitude": 44.434745,
+    "longitude": 26.048911
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Lacul Tei Nr.109 Sect.2, BUCURESTI",
+    "latitude": 44.461798,
+    "longitude": 26.118597
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Lacul Tei Nr.109 Sect.2, BUCURESTI",
+    "latitude": 44.461798,
+    "longitude": 26.118597
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Libertatii Nr. 12 / Parchetul De Pe Langa Inalta Curte De Casatie Si Justitie, BUCURESTI",
+    "latitude": 44.42635,
+    "longitude": 26.092042
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Libertatii Nr. 14 / Ministerul Telecomunicatilor, BUCURESTI",
+    "latitude": 44.426982,
+    "longitude": 26.092659
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Libertatii Nr. 20, BUCURESTI",
+    "latitude": 44.431418,
+    "longitude": 26.091711
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Libertatii, Nr. 20, BUCURESTI",
+    "latitude": 44.431418,
+    "longitude": 26.091711
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Lucretiu Patrascanu Nr.18 Bl. Mc18a, BUCURESTI",
+    "latitude": 44.436409,
+    "longitude": 26.168211
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Lucretiu Patrascanu Nr.18 Bl. Mc18a, BUCURESTI",
+    "latitude": 44.436409,
+    "longitude": 26.168211
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Marasti Nr. 18-20 / Complexul Sportiv National Arcul de Triumf, BUCURESTI",
+    "latitude": 44.468768,
+    "longitude": 26.072426
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Marasti Nr. 2 Sector 1 Bucuresti Groupama Ag.Arcul De Triumf, BUCURESTI",
+    "latitude": 44.465606,
+    "longitude": 26.075686
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Marasti Nr. 59  / Universitatea De Stiinte Agricole (Agronomie), BUCURESTI",
+    "latitude": 44.472011,
+    "longitude": 26.071959
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Marasti Nr. 63 Sector 1 / Spitalul CFR 2, BUCURESTI",
+    "latitude": 44.474019,
+    "longitude": 26.070142
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Nicolae Balcescu Nr. 16, BUCURESTI",
+    "latitude": 44.439885,
+    "longitude": 26.100217
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Nicolae Grigorescu Nr. 29, BUCURESTI",
+    "latitude": 44.426377,
+    "longitude": 26.163353
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Nicolae Grigorescu, Nr. 29, BUCURESTI",
+    "latitude": 44.426372,
+    "longitude": 26.16336
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Regina Elisabeta Nr.16, BUCURESTI",
+    "latitude": 44.434983,
+    "longitude": 26.099481
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Regina Elisabeta, Nr. 16, BUCURESTI",
+    "latitude": 44.434983,
+    "longitude": 26.099482
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Theodor Pallady Nr.1 Bl. 26, BUCURESTI",
+    "latitude": 46.753516,
+    "longitude": 23.634345
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Theodor Pallady Nr.1 Bl. 26, BUCURESTI",
+    "latitude": 44.413198,
+    "longitude": 26.165111
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Theodor Pallady, Nr. 1, Bl. 26, BUCURESTI",
+    "latitude": 46.753516,
+    "longitude": 23.634345
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Theodor Pallady, Nr. 51, BUCURESTI",
+    "latitude": 44.409084,
+    "longitude": 26.199105
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Theodor Pallady, Nr. 51, BUCURESTI",
+    "latitude": 44.409084,
+    "longitude": 26.199105
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Timișoara 26z / Plazza Mall, BUCURESTI",
+    "latitude": 44.428485,
+    "longitude": 26.034886
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Timisoara Nr. 26Z, BUCURESTI",
+    "latitude": 44.429088,
+    "longitude": 26.034808
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Timisoara Nr. 90, BUCURESTI",
+    "latitude": 44.423356,
+    "longitude": 25.99249
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Timisoara, Nr. 26Z, BUCURESTI",
+    "latitude": 44.429088,
+    "longitude": 26.034808
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Unirii Nr. 59 / sector 3, BUCURESTI",
+    "latitude": 44.426469,
+    "longitude": 26.117615
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Unirii Nr. 59 / sector 3, BUCURESTI",
+    "latitude": 44.426469,
+    "longitude": 26.117615
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Unirii Nr.25-27 Bucuresti, BUCURESTI",
+    "latitude": 44.427314,
+    "longitude": 26.100984
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Bd. Unirii Nr.25-27 Bucuresti, BUCURESTI",
+    "latitude": 44.427314,
+    "longitude": 26.100984
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Vasile Milea Nr.4  / Kiosk AFI Cotroceni, BUCURESTI",
+    "latitude": 44.430701,
+    "longitude": 26.051917
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Bd. Voluntari Nr. 57 / Com Voluntari, BUCURESTI",
+    "latitude": 44.488288,
+    "longitude": 26.183094
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Calea 13 sept nr.108-112 bl.52-54 sect.5, BUCURESTI",
+    "latitude": 44.424534,
+    "longitude": 26.075183
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Calea 13 sept nr.108-112 bl.52-54 sect.5, BUCURESTI",
+    "latitude": 44.424534,
+    "longitude": 26.075183
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Calea 13 Septembrie Nr. 221- 225 / Prosper Mall, BUCURESTI",
+    "latitude": 44.420125,
+    "longitude": 26.063379
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Calea Floreasca Nr. 246B, BUCURESTI",
+    "latitude": 44.478487,
+    "longitude": 26.102618
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Calea Floreasca, Nr. 246B, BUCURESTI",
+    "latitude": 44.478505,
+    "longitude": 26.102608
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Calea Grivitei Nr.24 / DIICOT, BUCURESTI",
+    "latitude": 44.444706,
+    "longitude": 26.087866
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Calea Mosilor Nr.274 Bl.18 Sect2, BUCURESTI",
+    "latitude": 44.441883,
+    "longitude": 26.118369
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Calea Mosilor, Nr. 274, Bl. 18, Sector 2, BUCURESTI",
+    "latitude": 44.441883,
+    "longitude": 26.118369
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Calea Rahovei Nr.266-268 / ELECTROMAGNETICA, BUCURESTI",
+    "latitude": 44.415577,
+    "longitude": 26.07544
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Calea Vacaresti Nr.391, BUCURESTI",
+    "latitude": 44.491207,
+    "longitude": 26.150513
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Calea Vacaresti Nr.391, BUCURESTI",
+    "latitude": 44.395232,
+    "longitude": 26.120478
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "P-ta Alba-iulia Nr. 2, BUCURESTI",
+    "latitude": 44.426329,
+    "longitude": 26.12981
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "P-ta Alba-iulia Nr. 2, BUCURESTI",
+    "latitude": 44.426329,
+    "longitude": 26.12981
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "P-ta Alba-iulia Nr. 2, BUCURESTI",
+    "latitude": 44.426329,
+    "longitude": 26.12981
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "P-ta Garii De Nord Nr. 1 / Gara De Nord, BUCURESTI",
+    "latitude": 44.446496,
+    "longitude": 26.074238
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "P-ta Garii De Nord Nr. 1 / Regionala CFR, BUCURESTI",
+    "latitude": 44.445882,
+    "longitude": 26.074776
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "P-ta Presei Libere 3-5 / Turnul De Sud City Gate, BUCURESTI",
+    "latitude": 44.478172,
+    "longitude": 26.072402
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Alexandriei Nr. 152-154 Sector 5 / Cora Alexandriei  zona Serviciul Clienti, BUCURESTI",
+    "latitude": 44.399639,
+    "longitude": 26.044096
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Alexandriei Nr.16 Bl.l4 Sect.5, BUCURESTI",
+    "latitude": 44.405183,
+    "longitude": 26.061507
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Alexandriei, Nr. 16, Bl. l4, Sector 5, BUCURESTI",
+    "latitude": 44.405183,
+    "longitude": 26.061507
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Berceni Nr. 10 Sector 4 / Spitalul Clinic De Urgenta \"prof.dr. Bagdazar\", BUCURESTI",
+    "latitude": 44.385521,
+    "longitude": 26.127945
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Berceni Nr. 2 / Big Berceni, BUCURESTI",
+    "latitude": 44.3926,
+    "longitude": 26.121572
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Berceni Nr.35 Bl.104 Sect.4, BUCURESTI",
+    "latitude": 44.384649,
+    "longitude": 26.130577
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Berceni Nr.35 Bl.104 Sect.4, BUCURESTI",
+    "latitude": 44.384649,
+    "longitude": 26.130577
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Bucuresti Nord Nr.14 / Pipera - Plaza, BUCURESTI",
+    "latitude": 44.490165,
+    "longitude": 26.127039
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Bucuresti Nord Nr.14 / Pipera - Plaza, BUCURESTI",
+    "latitude": 44.490165,
+    "longitude": 26.127039
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Bucuresti Nr. 112 / C.P. 077055 Comuna Ciorogirla- Ilfov, BUCURESTI",
+    "latitude": 44.443733,
+    "longitude": 25.881796
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Bucuresti-ploiesti Nr. 44 A Sector 1 / Baneasa Shopping City, BUCURESTI",
+    "latitude": 44.512345,
+    "longitude": 26.081204
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Bucuresti-ploiesti Nr.43 Sector 1 Bucuresti / CRB, BUCURESTI",
+    "latitude": 44.495583,
+    "longitude": 26.078722
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Bucuresti-Ploiesti Nr.43 Sector 1 Bucuresti / CRB, BUCURESTI",
+    "latitude": 44.495597,
+    "longitude": 26.078569
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Bucuresti-Ploiesti, Nr. 44 A , Sector 1, Baneasa Shopping City, BUCURESTI",
+    "latitude": 44.509535,
+    "longitude": 26.088822
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Chitilei Nr.90 Sect 1, BUCURESTI",
+    "latitude": 44.439663,
+    "longitude": 26.096306
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Chitilei, Nr. 90, Sector 1, BUCURESTI",
+    "latitude": 44.480445,
+    "longitude": 26.035237
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Colentina Nr.53 Bl.59, BUCURESTI",
+    "latitude": 44.461634,
+    "longitude": 26.13244
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Colentina, Nr. 53, Bl. 59, BUCURESTI",
+    "latitude": 44.461634,
+    "longitude": 26.13244
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Cotroceni Nr. 1 / Administratia Prezidentiala, BUCURESTI",
+    "latitude": 44.433689,
+    "longitude": 26.061637
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. De Centura Nr. 50 Stefanestii De Jos 077175 / Ansamblul Rezidential Cosmopolis, BUCURESTI",
+    "latitude": 44.535559,
+    "longitude": 26.171764
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Erou Iancu Nicole Nr.49 / Pipera – Salon Donya, BUCURESTI",
+    "latitude": 44.513786,
+    "longitude": 26.130478
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Fundeni Nr.258 / Spital Fundeni, BUCURESTI",
+    "latitude": 44.464541,
+    "longitude": 26.155869
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Gheorghe Ionescu Sisesti 8A / Enayati Medical Center (ca reper in spatele Mega Image Sisesti/ Romatsa), BUCURESTI",
+    "latitude": 44.501886,
+    "longitude": 26.058667
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Giurgiului Nr.127 Bucuresti, BUCURESTI",
+    "latitude": 44.382306,
+    "longitude": 26.092433
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Giurgiului Nr.127 Bucuresti, BUCURESTI",
+    "latitude": 44.382306,
+    "longitude": 26.092433
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Giurgiului Nr.127 Bucuresti, BUCURESTI",
+    "latitude": 44.382306,
+    "longitude": 26.092433
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Kiseleff Nr.32 Sector 1 / Zona Herastrau Intrarea Dinspre Kiseleff Fost Pavilion H/ berarie H, BUCURESTI",
+    "latitude": 44.476738,
+    "longitude": 26.07369
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Mihai Bravu Nr 305 Bl14A-14B, BUCURESTI",
+    "latitude": 44.420544,
+    "longitude": 26.137103
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Mihai Bravu Nr 305 Bl14A-14B, BUCURESTI",
+    "latitude": 44.420546,
+    "longitude": 26.137104
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Mihai Bravu Nr. 10 Bl.p22, BUCURESTI",
+    "latitude": 44.4468,
+    "longitude": 26.125862
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Mihai Bravu Nr. 10 Bl.p22, BUCURESTI",
+    "latitude": 44.4468,
+    "longitude": 26.125862
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Mihai Bravu Nr.123-135 Bl.d11 Sect.2, BUCURESTI",
+    "latitude": 44.438123,
+    "longitude": 26.136362
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Mihai Bravu Nr.290 Bl.4 Sector 3, BUCURESTI",
+    "latitude": 44.427757,
+    "longitude": 26.137857
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Mihai Bravu Nr.290 Bl.4 Sector 3, BUCURESTI",
+    "latitude": 44.427768,
+    "longitude": 26.137857
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Mihai Bravu, Nr. 123-135, Bl. D11, Sector 2, BUCURESTI",
+    "latitude": 44.438123,
+    "longitude": 26.136362
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Odaii Nr. 20-22 Sector 1 / Academia Nationala De Informatii Mihai Viteazul, BUCURESTI",
+    "latitude": 44.529585,
+    "longitude": 26.043599
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Oltenitei Nr. 50 Bl. 7a, BUCURESTI",
+    "latitude": 44.401923,
+    "longitude": 26.107443
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Oltenitei Nr.162 Bl.3 Parter Sector 4, BUCURESTI",
+    "latitude": 44.395186,
+    "longitude": 26.11697
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Oltenitei Nr.232 Bl.23 Sect 4, BUCURESTI",
+    "latitude": 44.390756,
+    "longitude": 26.12851
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Oltenitei, Nr. 23, Bl. M1, BUCURESTI",
+    "latitude": 44.380177,
+    "longitude": 26.166566
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Oltenitei, Nr. 232, Bl. 23, Sector 4, BUCURESTI",
+    "latitude": 44.390502,
+    "longitude": 26.128341
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Oltenitei, Nr. 50, Bl. 7A, BUCURESTI",
+    "latitude": 44.401923,
+    "longitude": 26.107443
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Panduri Nr.90 sector 5 / Universitatea B– Rectorat, BUCURESTI",
+    "latitude": 44.435273,
+    "longitude": 26.08207
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Pantelimon Nr. 256 Bl. 53 Bucuresti, BUCURESTI",
+    "latitude": 44.442133,
+    "longitude": 26.157003
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Pantelimon Nr. 256 Bl. 53 Bucuresti, BUCURESTI",
+    "latitude": 44.442137,
+    "longitude": 26.157007
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Pantelimon Nr. 340-342 Sector 2 / Spitalul Sfantul Pantelimon, BUCURESTI",
+    "latitude": 44.442093,
+    "longitude": 26.172343
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Pantelimon Nr.328 bl 5 parter sector 2, BUCURESTI",
+    "latitude": 44.441874,
+    "longitude": 26.171213
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Pantelimon, Nr. 328, Bl. 5, parter, Sector 2, BUCURESTI",
+    "latitude": 44.441854,
+    "longitude": 26.171742
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Stefan Cel Mare Nr.16 Bl 22, BUCURESTI",
+    "latitude": 44.452801,
+    "longitude": 26.103897
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Stefan Cel Mare Nr.16 Bl 22, BUCURESTI",
+    "latitude": 44.452801,
+    "longitude": 26.103897
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Unirii Nr.236 / Moara Corbeanca, BUCURESTI",
+    "latitude": 44.591713,
+    "longitude": 26.027073
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Sos. Virtutii Nr.148, BUCURESTI",
+    "latitude": 44.450723,
+    "longitude": 26.045281
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Virtutii Nr.148, BUCURESTI",
+    "latitude": 44.450723,
+    "longitude": 26.045281
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos. Vitan-Barzesti Nr. 9 / INML, BUCURESTI",
+    "latitude": 44.389629,
+    "longitude": 26.143106
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Sos.Giurgiului Nr. 239 Jilava /BT URSU DEPOT CONSTRUCT, BUCURESTI",
+    "latitude": 44.332831,
+    "longitude": 26.078684
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Spalaiul Unirii Nr.165 / Cladirea Timpuri Noi Square, sect 3., BUCURESTI",
+    "latitude": 44.423733,
+    "longitude": 26.120003
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Spalaiul Unirii, Nr. 165, Cladirea Timpuri Noi Square, Sector 3, BUCURESTI",
+    "latitude": 44.423733,
+    "longitude": 26.120003
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. 13 Septembrie Nr. 90 / Hotel Mariott, BUCURESTI",
+    "latitude": 44.425638,
+    "longitude": 26.076626
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Amzei Nr.7-9, BUCURESTI",
+    "latitude": 44.443616,
+    "longitude": 26.094546
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Amzei, Nr. 7-9, BUCURESTI",
+    "latitude": 44.443616,
+    "longitude": 26.094546
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Apolodor Nr.17 Sect.5 / Ministerul Finantelor, BUCURESTI",
+    "latitude": 44.429343,
+    "longitude": 26.091819
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Atomistilor Nr. 401E / Magurele, BUCURESTI",
+    "latitude": 44.348996,
+    "longitude": 26.03298
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Atomistilor Nr. 401E / Magurele, BUCURESTI",
+    "latitude": 44.349065,
+    "longitude": 26.032978
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Atomistilor Nr. 401E / Magurele, BUCURESTI",
+    "latitude": 44.437985,
+    "longitude": 25.954551
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Atomistilor Nr. 401E / Magurele, BUCURESTI",
+    "latitude": 44.491207,
+    "longitude": 26.150513
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Av Radu Beller Nr.6 Bl.20, BUCURESTI",
+    "latitude": 44.46146,
+    "longitude": 26.094829
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Av Radu Beller Nr.6 Bl.20, BUCURESTI",
+    "latitude": 44.46146,
+    "longitude": 26.094829
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Brasov Nr. 23a / Magazin Billa, BUCURESTI",
+    "latitude": 44.419557,
+    "longitude": 26.035888
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Calea 13 Septembrie Nr. 1 Corp B2 / Parlamentul Romaniei, BUCURESTI",
+    "latitude": 44.426873,
+    "longitude": 26.087427
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Calea 13 Septembrie Nr. 1 Corp B4 / Parlamentul Romaniei, BUCURESTI",
+    "latitude": 44.427081,
+    "longitude": 26.08742
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Calea Bucuresti Nr. 1k Balotesti If In Incinta Therme / Comuna Balotesti-therme 077015 Vis-a-vis De Hornbach Corbeanca, BUCURESTI",
+    "latitude": 44.605218,
+    "longitude": 26.085494
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Calea Dorobantilor 102-110 Bl 2 Sect 1, BUCURESTI",
+    "latitude": 44.454837,
+    "longitude": 26.098234
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Calea Dorobantilor, Nr. 102-110, Bl. 2, Sector 1, BUCURESTI",
+    "latitude": 44.454667,
+    "longitude": 26.098224
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Calea Giulesti Nr. 113 / Farmacia Remedia, BUCURESTI",
+    "latitude": 44.460439,
+    "longitude": 26.046028
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Calea Grivitei Nr. 347 / Depou CFR, BUCURESTI",
+    "latitude": 44.458469,
+    "longitude": 26.059069
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Calea Grivitei Nr.395, BUCURESTI",
+    "latitude": 44.470495,
+    "longitude": 26.050113
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Calea Grivitei Nr.395, BUCURESTI",
+    "latitude": 44.470495,
+    "longitude": 26.050113
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Calea Rahovei Nr 322 Bl. 67 Sector 5, BUCURESTI",
+    "latitude": 44.412764,
+    "longitude": 26.072494
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Calea Rahovei Nr 322 Bl.67 Sector 5, BUCURESTI",
+    "latitude": 44.412764,
+    "longitude": 26.072494
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Calea Stirbei Voda Nr.97-99, BUCURESTI",
+    "latitude": 44.43974,
+    "longitude": 26.080835
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Calea Stirbei Voda, Nr. 97-99, BUCURESTI",
+    "latitude": 44.439976,
+    "longitude": 26.080846
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Calea Vitan Nr. 55-59 Parter, BUCURESTI",
+    "latitude": 44.419966,
+    "longitude": 23.12605
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Calea Vitan Nr.199 Bl.52 Sector 3, BUCURESTI",
+    "latitude": 44.414881,
+    "longitude": 26.133325
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Calea Vitan Nr.199 Bl.52 Sector 3, BUCURESTI",
+    "latitude": 44.414881,
+    "longitude": 26.13325
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Calea Vitan Nr.6-6A, BUCURESTI",
+    "latitude": 44.422843,
+    "longitude": 26.123429
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Calea Vitan, Nr. 236, Sector 3, BUCURESTI",
+    "latitude": 44.407913,
+    "longitude": 26.140286
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Calea Vitan, Nr. 55-59, Parter, BUCURESTI",
+    "latitude": 44.419966,
+    "longitude": 23.12605
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Calea Vitan, Nr. 6-6A, BUCURESTI",
+    "latitude": 44.422843,
+    "longitude": 26.123429
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Calea Vitan. Nr. 236 Sector 3, BUCURESTI",
+    "latitude": 44.407913,
+    "longitude": 26.140286
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Cap. Aviator Serbanescu, Nr. 26, BUCURESTI",
+    "latitude": 44.484749,
+    "longitude": 26.096767
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Cap.av Serbanescu Nr.26, BUCURESTI",
+    "latitude": 44.484749,
+    "longitude": 26.096767
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Cavafii Vechi Nr. 15 Sector 3  / Sediul Radet, BUCURESTI",
+    "latitude": 44.432714,
+    "longitude": 26.10573
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Dem I. Dobrescu Nr. 2 / MINISTERUL MUNCII, BUCURESTI",
+    "latitude": 44.439205,
+    "longitude": 26.098447
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Dimitrie Gerota Nr.13 / Directia Generala A Finantelor Publice, BUCURESTI",
+    "latitude": 44.43774,
+    "longitude": 26.105413
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Dimitrie Pompeiu Nr. 6A, BUCURESTI",
+    "latitude": 44.479763,
+    "longitude": 26.112245
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Dimitrie Pompeiu Nr. 6A, BUCURESTI",
+    "latitude": 44.479763,
+    "longitude": 26.112245
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Doamnei Nr.8 Et. 2 / BNR, BUCURESTI",
+    "latitude": 44.433113,
+    "longitude": 26.09975
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Doamnei Nr.8 Et. 3 / BNR, BUCURESTI",
+    "latitude": 44.433113,
+    "longitude": 26.09975
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Dr.Lister /  Intrarea Arenele BNR, BUCURESTI",
+    "latitude": 44.430045,
+    "longitude": 26.07705
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Dr.taberei Nr.96 Sector 6, BUCURESTI",
+    "latitude": 44.417782,
+    "longitude": 26.020334
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Dr.taberei Nr.96 Sector 6, BUCURESTI",
+    "latitude": 44.417782,
+    "longitude": 26.020334
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Drumul Intre Tarlale Nr.42 / ICME ECAB, BUCURESTI",
+    "latitude": 44.420526,
+    "longitude": 26.218357
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Drumul Taberei Nr 32 Sec  6, BUCURESTI",
+    "latitude": 44.423593,
+    "longitude": 26.040951
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Drumul Taberei Nr. 42 Bl. T. 6 / Complex T6 Amanet, BUCURESTI",
+    "latitude": 44.422936,
+    "longitude": 26.036737
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Drumul Taberei Nr. 82, BUCURESTI",
+    "latitude": 44.421471,
+    "longitude": 26.020419
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Drumul Taberei, Nr. 32, Sector  6, BUCURESTI",
+    "latitude": 44.423593,
+    "longitude": 26.040951
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Drumul Taberei, Nr. 82, BUCURESTI",
+    "latitude": 44.421471,
+    "longitude": 26.020419
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Episcopiei Nr. 1-3 Sector 1 / Hotel Hilton, BUCURESTI",
+    "latitude": 44.441131,
+    "longitude": 26.0959
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Garii De Nord Nr. 1 Sector 1 / Sc Informatica Feroviara, BUCURESTI",
+    "latitude": 44.44387,
+    "longitude": 26.078778
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. General Henri Mathias Berthelot Nr. 60-64 Sector 1 Bucuresti / In Incinta Srr, BUCURESTI",
+    "latitude": 44.441016,
+    "longitude": 26.083891
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Ion Ghica Nr. 5 Sector 3 / Sediul Osim, BUCURESTI",
+    "latitude": 44.434168,
+    "longitude": 26.101996
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Ion I.C.Bratianu Nr 34 Sector 3, BUCURESTI",
+    "latitude": 44.431903,
+    "longitude": 26.103371
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Ion Ionescu De La Brad Nr.10 / RA ROMATSA SA, BUCURESTI",
+    "latitude": 44.500648,
+    "longitude": 26.066711
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Lanariei Nr.5 /Gh Sincai Sector 4, BUCURESTI",
+    "latitude": 44.415381,
+    "longitude": 26.106435
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Lanariei, Nr. 5 /Gh Sincai, Sector 4, BUCURESTI",
+    "latitude": 44.415427,
+    "longitude": 26.106396
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+",
+    "address": "Str. Lipscani 102 Bucuresti, BUCURESTI",
+    "latitude": 44.432217,
+    "longitude": 26.104889
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Lipscani 102 Bucuresti, BUCURESTI",
+    "latitude": 44.432217,
+    "longitude": 26.104889
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Lipscani Nr. 16 / BNR-SMB, BUCURESTI",
+    "latitude": 44.432723,
+    "longitude": 26.099559
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Liviu Rebreanu 4, BUCURESTI",
+    "latitude": 44.421295,
+    "longitude": 26.149903
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Liviu Rebreanu Nr. 6a Sectorul 3 / Centrul Comercial Galeriile Titan, BUCURESTI",
+    "latitude": 44.424457,
+    "longitude": 26.161298
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Liviu Rebreanu, Nr. 4, BUCURESTI",
+    "latitude": 44.421295,
+    "longitude": 26.149903
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Lucretiu Patrascanu Nr.10 / ANAF, BUCURESTI",
+    "latitude": 44.433042,
+    "longitude": 26.170443
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Maica Domnului Nr. 48a / Sc Severin SRL, BUCURESTI",
+    "latitude": 44.459952,
+    "longitude": 26.119846
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Margeanului Nr.26 Bl. M23A Sector 5, BUCURESTI",
+    "latitude": 44.409477,
+    "longitude": 26.059823
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Margeanului, Nr. 26, Bl. M23A, Sector 5, BUCURESTI",
+    "latitude": 44.409477,
+    "longitude": 26.059823
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Mihai Eminescu Nr. 226 / Serviciul Ambulanta  la intrare, BUCURESTI",
+    "latitude": 44.445936,
+    "longitude": 26.115847
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Mihai Eminescu Nr.45 / Groupama, BUCURESTI",
+    "latitude": 44.447627,
+    "longitude": 26.102791
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Mihai Voda Nr. 17 / MI - Casa De Cultura, BUCURESTI",
+    "latitude": 44.432489,
+    "longitude": 26.094243
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Negru Voda Nr. 3 / BNR, BUCURESTI",
+    "latitude": 44.427497,
+    "longitude": 26.106439
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Nicolae G. Caramfil 85a / Ponderas Academic Hospital, BUCURESTI",
+    "latitude": 44.483326,
+    "longitude": 26.08939
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Piata Unirii Nr.37 Sectorul 3 / Tribunalul Bucuresti:, BUCURESTI",
+    "latitude": 44.427117,
+    "longitude": 26.110313
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Piata Victoriei Nr.1 / Jud Ilfov Guvernul Romaniei, BUCURESTI",
+    "latitude": 44.452881,
+    "longitude": 26.087404
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Pierre De Coubertin Nr.3-5, BUCURESTI",
+    "latitude": 44.441631,
+    "longitude": 26.152175
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Pierre De Coubertin, Nr. 3-5, BUCURESTI",
+    "latitude": 44.442132,
+    "longitude": 26.152074
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Popesti Vest Nr.1 / Popesti Leordeni Raffaello Shoes Factory, BUCURESTI",
+    "latitude": 44.367961,
+    "longitude": 26.146535
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Prelungirea Ghencea Nr 126-132, BUCURESTI",
+    "latitude": 44.410541,
+    "longitude": 26.003316
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Prelungirea Ghencea Nr 126-132, BUCURESTI",
+    "latitude": 44.410541,
+    "longitude": 26.003316
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Smardan Nr. 30 Sector 3 Bucuresti / Centrul Vechi, BUCURESTI",
+    "latitude": 44.430277,
+    "longitude": 26.100262
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Splaiul Independentei 169 Sector 5 / Spitalul Municipal, BUCURESTI",
+    "latitude": 44.436183,
+    "longitude": 26.071912
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Splaiul Independentei Nr. 319 Sect. 6., BUCURESTI",
+    "latitude": 44.443402,
+    "longitude": 26.043204
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Splaiul Independentei Nr. 323 A Bucuresti Sediu STS, BUCURESTI",
+    "latitude": 44.443019,
+    "longitude": 26.038301
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Splaiul Independentei, Nr. 319, Sector 6, BUCURESTI",
+    "latitude": 44.444691,
+    "longitude": 26.047831
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Stirbei Voda Nr. 79-81 / Parchetul National Anticoruptie, BUCURESTI",
+    "latitude": 44.439908,
+    "longitude": 26.084137
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Straduintei Nr.1  Sector 4 Bucuresti /  Sc Iacob Trans, BUCURESTI",
+    "latitude": 44.382612,
+    "longitude": 26.117192
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Vasile Serbanica Nr. 12 / Federatia Romana De Fotbal, BUCURESTI",
+    "latitude": 44.43645,
+    "longitude": 26.154767
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Zarii Nr.13 Bl C1, BUCURESTI",
+    "latitude": 44.437882,
+    "longitude": 26.069521
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Zarii, Nr. 13, Bl. C1, BUCURESTI",
+    "latitude": 44.382306,
+    "longitude": 26.092433
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Str. Ziduri Mosi 23, BUCURESTI",
+    "latitude": 44.452189,
+    "longitude": 26.130365
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "BT Express+ contactless",
+    "address": "Str. Ziduri Mosi, Nr. 23, BUCURESTI",
+    "latitude": 44.452189,
+    "longitude": 26.130365
+  },
+  {
+    "bank_name": "Banca Transilvania",
+    "name": "ATM",
+    "address": "Strada Independentei Nr. 110 / Tartasesti, BUCURESTI",
+    "latitude": 44.5675,
+    "longitude": 25.839324
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "STR.LIPSCANI NR.25, BUCURESTI",
+    "latitude": 44.430043,
+    "longitude": 26.104098
+  },
+  {
+    "bank_name": "BCR",
+    "name": "MFM",
+    "address": "BD.UNIRII NR.25-27, BUCURESTI",
+    "latitude": 44.427465,
+    "longitude": 26.095757
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "STR.DANIELOPOL NR.2-4, BUCURESTI",
+    "latitude": 44.418571,
+    "longitude": 26.096392
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "BD.UNIRII NR.37, BUCURESTI",
+    "latitude": 44.425418,
+    "longitude": 26.122251
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "BD.UNIRII NR.43-45, BUCURESTI",
+    "latitude": 44.418571,
+    "longitude": 26.096392
+  },
+  {
+    "bank_name": "BCR",
+    "name": "MFM",
+    "address": "BD.UNIRII NR.43-45, BUCURESTI",
+    "latitude": 44.418571,
+    "longitude": 26.096392
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "STR.APOLODOR NR.17B, BUCURESTI",
+    "latitude": 44.418571,
+    "longitude": 26.096392
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "STR.APOLODOR NR.17, BUCURESTI",
+    "latitude": 44.428301,
+    "longitude": 26.093911
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "BD.REGINA ELISABETA NR.5, BUCURESTI",
+    "latitude": 44.435212,
+    "longitude": 26.100892
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "BD.HRISTO BOTEV NR.16-18, BUCURESTI",
+    "latitude": 44.432389,
+    "longitude": 26.10898
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "STR.SCAUNE NR.1-3, BUCURESTI",
+    "latitude": 44.435367,
+    "longitude": 26.105629
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "BD.NICOLAE BALCESCU NR.2, BUCURESTI",
+    "latitude": 44.438333,
+    "longitude": 26.101087
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "STR.MIRCEA VODA NR.44, BUCURESTI",
+    "latitude": 44.418571,
+    "longitude": 26.096392
+  },
+  {
+    "bank_name": "BCR",
+    "name": "MFM",
+    "address": "BD.LIBERTATII NR.1, BUCURESTI",
+    "latitude": 44.424259,
+    "longitude": 26.090715
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "BD.LIBERTATII NR.1, BUCURESTI",
+    "latitude": 44.424259,
+    "longitude": 26.090715
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "BD.REGINA ELISABETA NR.53, BUCURESTI",
+    "latitude": 44.435377,
+    "longitude": 26.100904
+  },
+  {
+    "bank_name": "BCR",
+    "name": "MFM",
+    "address": "CALEA VICTORIEI NR.46, BUCURESTI",
+    "latitude": 44.435979,
+    "longitude": 26.097872
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "CALEA VICTORIEI NR.46, BUCURESTI",
+    "latitude": 44.435979,
+    "longitude": 26.097872
+  },
+  {
+    "bank_name": "BCR",
+    "name": "MFM",
+    "address": "STR.NERVA TRAIAN NR.13, BUCURESTI",
+    "latitude": 44.418959,
+    "longitude": 26.114892
+  },
+  {
+    "bank_name": "BCR",
+    "name": "ATM",
+    "address": "BD.GH.SINCAI NR.6 BL.2, BUCURESTI",
+    "latitude": 44.418571,
+    "longitude": 26.096392
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Baneasa Shopping City",
+    "address": "Soseaua Bucuresti - Ploiesti, nr. 42D, incinta Baneasa Shopping City, sector 1, Bucuresti",
+    "latitude": 44.505391,
+    "longitude": 26.081905
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Gara de Nord",
+    "address": "Calea Grivitei, nr. 163, sector 1, Bucuresti",
+    "latitude": 44.46897,
+    "longitude": 26.051688
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Cotroceni Mall",
+    "address": "Bulevardul Iuliu Maniu, nr. 7, magazin 303, sector 6, Bucuresti",
+    "latitude": 44.434292,
+    "longitude": 26.052632
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Victoriei",
+    "address": "Calea Victoriei, nr.60-64, sector 1, Bucuresti, Sectorul 3",
+    "latitude": 44.437484,
+    "longitude": 26.097617
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Sebastian",
+    "address": "Piata Rahova, nr.293, bl.81A, parter, sector 5, Bucuresti",
+    "latitude": 44.38808,
+    "longitude": 26.07144
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Militari",
+    "address": "Bulevardul Iuliu Maniu, nr. 16, bl. 14, sector 6, Bucuresti, Sectorul 6",
+    "latitude": 44.433933,
+    "longitude": 26.009645
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Colentina",
+    "address": "Soseaua Colentina, nr. 24, bl. 10, sector 2, Bucuresti",
+    "latitude": 44.466029,
+    "longitude": 26.137434
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Mega Image Vitan - Bucuresti",
+    "address": "Calea Vitan, nr. 13-19, sector 3, Bucuresti, Sectorul 3",
+    "latitude": 44.422591,
+    "longitude": 26.124049
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Crangasi",
+    "address": "Calea Crangasi, nr. 18, sector 6, Bucuresti, Sectorul 6",
+    "latitude": 44.45252,
+    "longitude": 26.041486
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Mosilor",
+    "address": "Calea Mosilor, nr. 284, bl. 22A, sector 2, Bucuresti, Sectorul 3",
+    "latitude": 44.438323,
+    "longitude": 26.115161
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Theodor Pallady",
+    "address": "Bulevardul Pallady Theodor, nr. 2, bl.M2A, parter, sector 3, Bucuresti, Sectorul 3",
+    "latitude": 44.412471,
+    "longitude": 26.164751
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Dristor",
+    "address": "Strada Dristorului, nr. 96, bl. 17, sector 3, Bucuresti, Sectorul 3",
+    "latitude": 44.423362,
+    "longitude": 26.13772
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Dorobanti",
+    "address": "Calea Dorobantilor, nr. 135-145, sector 1, Bucuresti, Sectorul 1",
+    "latitude": 44.456125,
+    "longitude": 26.096617
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Aviatiei",
+    "address": "Soseaua Pipera, nr. 35, bloc 5B, sector 1, Bucuresti",
+    "latitude": 44.479874,
+    "longitude": 26.100776
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Stefan cel Mare Lizeanu",
+    "address": "Soseaua Stefan cel Mare, nr. 56-58, sector 2, Bucuresti, Sectorul 2",
+    "latitude": 44.452198,
+    "longitude": 26.117924
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Mihalache",
+    "address": "Bulevardul Ion Mihalache, nr. 109, bl. 13A, sector 1, Bucuresti, Sectorul 1",
+    "latitude": 44.4607,
+    "longitude": 26.073927
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Lacul Tei",
+    "address": "Bulevardul Lacul Tei, nr. 121, sector 2, Bucuresti, Sectorul 2",
+    "latitude": 44.462891,
+    "longitude": 26.121039
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office 13 Septembrie",
+    "address": "Calea 13 Septembrie, nr. 107-109, bl. 103-105, sector 5, Bucuresti",
+    "latitude": 44.424508,
+    "longitude": 26.076687
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Media Pro Aurel Vlaicu - Bucuresti",
+    "address": "Strada Aurel Vlaicu, nr. 62-66, parter, sector 2, Bucuresti",
+    "latitude": 44.447204,
+    "longitude": 26.106035
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Stefan cel Mare Polona",
+    "address": "Soseaua Stefan cel Mare, nr.12, bl.18, sector 1, Bucuresti, Sectorul 2",
+    "latitude": 44.452791,
+    "longitude": 26.102337
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Vitan-Oltenitei",
+    "address": "Soseaua Oltenitei, nr. 252, bl. 149, parter, sector 4, Bucuresti",
+    "latitude": 44.386545,
+    "longitude": 26.137944
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Gorjului",
+    "address": "Bulevardul Iuliu Maniu, nr. 158A, bl. J, sector 6, Bucuresti, Sectorul 6",
+    "latitude": 44.434186,
+    "longitude": 26.016222
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Oltenitei",
+    "address": "Soseaua Oltenitei, nr. 50-52, bl. 7A, sc. 1, sector 4, Bucuresti",
+    "latitude": 44.381474,
+    "longitude": 26.149247
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Nerva Traian",
+    "address": "Bulevardul Nerva Traian, nr. 5, bl. M65, sector 3, Bucuresti",
+    "latitude": 44.423264,
+    "longitude": 26.118848
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Iancului",
+    "address": "Strada Mihai Bravu, nr. 107-119, sector 2, Bucuresti",
+    "latitude": 44.439803,
+    "longitude": 26.135024
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Balcescu",
+    "address": "Bulevardul Nicolae Balcescu, nr. 22, sector 1, Bucuresti, Sectorul 1",
+    "latitude": 44.43884,
+    "longitude": 26.10099
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Mega Image Sebastian (Prosper) Bucuresti",
+    "address": "Calea 13 Septembrie, nr. 221-225, parter si subsol, sector 5, Bucuresti",
+    "latitude": 44.420368,
+    "longitude": 26.065296
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Unirii",
+    "address": "Bulevardul Corneliu Coposu, nr. 3, bl. 101, sector 3, Bucuresti, Sectorul 3",
+    "latitude": 44.429914,
+    "longitude": 26.106294
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Bucurestii Noi",
+    "address": "Bulevardul Bucurestii Noi, nr. 64, Bucuresti",
+    "latitude": 44.500751,
+    "longitude": 26.027054
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Giurgiului",
+    "address": "Soseaua Giurgiului, nr. 119, bl. 11, parter, sector 4, Bucuresti",
+    "latitude": 44.38802,
+    "longitude": 26.092675
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Titan",
+    "address": "Bulevardul Nicolae Grigorescu, nr. 31A, bl. N21, parter, sector 3, Bucuresti",
+    "latitude": 44.4254,
+    "longitude": 26.163678
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Stirbei Voda",
+    "address": "Strada Stirbei Voda, nr.103, bl.24A, parter, sector 1, Bucuresti, Sectorul 1",
+    "latitude": 44.439077,
+    "longitude": 26.079868
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office 1 Decembrie",
+    "address": "Bulevardul 1 Decembrie 1918, nr. 37, bl. P105, parter, sector 3, Bucuresti, Sectorul 3",
+    "latitude": 44.415678,
+    "longitude": 26.175421
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Drumul Taberei",
+    "address": "Bulevardul Drumul Taberei, nr. 90, bl. C8, sector 6, Bucuresti",
+    "latitude": 44.420049,
+    "longitude": 26.019761
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Romana",
+    "address": "Bulevardul General Gheorghe Magheru, nr. 32-36, sector 1, Bucuresti, Sectorul 1",
+    "latitude": 44.446709,
+    "longitude": 26.097011
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Tricodava",
+    "address": "Strada Brasov, nr. 28, bl. 719, parter, sector 6, Bucuresti, Sectorul 6",
+    "latitude": 44.416539,
+    "longitude": 26.034143
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Kaufland Sebastian Bucuresti",
+    "address": "Strada Sebastian Mihail, nr. 88, sector 5, Bucuresti, Sectorul 5",
+    "latitude": 44.419603,
+    "longitude": 26.067144
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Baneasa",
+    "address": "Soseaua Bucuresti - Ploiesti, nr. 24-28, sector 1, Bucuresti",
+    "latitude": 44.492375,
+    "longitude": 26.079721
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Titulescu",
+    "address": "Soseaua Nicolae Titulescu, nr. 64, bl. 24A, sector 1, Bucuresti, Sectorul 1",
+    "latitude": 44.452218,
+    "longitude": 26.070871
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Obregia",
+    "address": "Bulevardul Alexandru Obregia, nr. 31, bl. 5, parter, sector 4, Bucuresti, Sectorul 4",
+    "latitude": 44.381341,
+    "longitude": 26.116423
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Alba Iulia",
+    "address": "Piata Alba Iulia, nr. 2, bl. I1, parter, sector 3, Bucuresti",
+    "latitude": 44.426226,
+    "longitude": 26.129967
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Calarasi",
+    "address": "Bulevardul Decebal, nr. 22, bl. S2B, sector 3, Bucuresti, Sectorul 3",
+    "latitude": 44.430659,
+    "longitude": 26.136941
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Kaufland Floreasca Bucuresti",
+    "address": "Strada Barbu Vacarescu, nr. 120-144, sector 2, Bucuresti",
+    "latitude": 44.480827,
+    "longitude": 26.101965
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Cotroceni",
+    "address": "Soseaua Cotroceni, nr. 11, sector 6, Bucuresti, Sectorul 6",
+    "latitude": 44.437781,
+    "longitude": 26.069165
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Pantelimon",
+    "address": "Soseaua Pantelimon, nr. 256, bl. 53, sector 2, Bucuresti",
+    "latitude": 44.442698,
+    "longitude": 26.156275
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Chibrit",
+    "address": "Calea Grivitei, nr. 395, sector 1, Bucuresti, Sectorul 1",
+    "latitude": 44.470446,
+    "longitude": 26.050039
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Buzesti",
+    "address": "Strada Buzesti, nr. 63-69, sector 1, Bucuresti, Sectorul 1",
+    "latitude": 44.450048,
+    "longitude": 26.083347
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Uverturii",
+    "address": "Bulevardul Uverturii, nr. 85, bl. O14, parter, sector 6, Bucuresti, Sectorul 6",
+    "latitude": 44.439704,
+    "longitude": 26.02686
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Tineretului",
+    "address": "Bulevardul Sincai Gheorghe, nr. 2, bl. 4, parter, Sectorul 4, Bucuresti",
+    "latitude": 44.416078,
+    "longitude": 26.109907
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Favorit",
+    "address": "Bulevardul Drumul Taberei, nr. 32, sector 6, Bucuresti",
+    "latitude": 44.427876,
+    "longitude": 26.040172
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Granitului",
+    "address": "Soseaua Pantelimon, nr. 354, bl. 2, parter, sector 2, Bucuresti",
+    "latitude": 44.440835,
+    "longitude": 26.178903
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Conect Business Park Pipera - Bucuresti",
+    "address": "Bulevardul Dimitrie Pompeiu, nr. 10A, sector 2, Bucuresti, Sectorul 2",
+    "latitude": 44.481882,
+    "longitude": 26.114259
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Bank Crystal Tower",
+    "address": "Bulevardul Iancu de Hunedoara, nr. 48, parter, sector 1, Bucuresti",
+    "latitude": 44.452661,
+    "longitude": 26.095027
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Office Brancoveanu",
+    "address": "Bulevardul Constantin Brancoveanu, nr. 114, bl. M1/1, sector 4, Bucuresti",
+    "latitude": 44.38625,
+    "longitude": 26.109715
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING real,-Pallady Bucuresti",
+    "address": "Bulevardul Pallady Theodor, nr. 51N, cladire C1, corp B, etaj P, sector 3, Bucuresti, Sectorul 3",
+    "latitude": 44.406309,
+    "longitude": 26.203058
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Spitalul Militar Bucuresti",
+    "address": "Strada Mircea Vulcanescu, nr. 88, sector 1, Bucuresti",
+    "latitude": 44.44147,
+    "longitude": 26.075618
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Bank Unirii",
+    "address": "Bulevardul Unirii, nr. 68, sector 3, Bucuresti",
+    "latitude": 44.426424,
+    "longitude": 26.112217
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Bank Metropolis",
+    "address": "Intrarea Grigore Alexandrescu, nr. 89-97 Corp C, sector 1, Bucuresti, Sectorul 1",
+    "latitude": 44.451631,
+    "longitude": 26.096946
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Bank Opera",
+    "address": "Strada Costache Negri, nr. 1-5, sector 5, Bucuresti",
+    "latitude": 44.432504,
+    "longitude": 26.078582
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Oriflame Bucuresti",
+    "address": "Strada Macelariu Horia, nr. 61-81, sector 1, Bucuresti",
+    "latitude": 44.49239,
+    "longitude": 26.04831
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Bank Soseaua Vitan Barzesti",
+    "address": "Soseaua Vitan Barzesti, nr. 11A (langa IML), sector 4, Bucuresti",
+    "latitude": 44.392214,
+    "longitude": 26.142788
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Bank Tipografilor",
+    "address": "Strada Tipografilor, nr. 11-15, cladire B3-B4, sector 1, Bucuresti, Sectorul 1",
+    "latitude": 44.483826,
+    "longitude": 26.072239
+  },
+  {
+    "bank_name": "ING",
+    "name": "Bancomat ING Orange Romania - Bucuresti",
+    "address": "Bulevardul Lascar Catargiu, nr. 51-53, Europa House, intrarea Business Center, sector 1, Bucuresti, Sectorul 1",
+    "latitude": 44.49239,
+    "longitude": 26.04831
+  }
+]

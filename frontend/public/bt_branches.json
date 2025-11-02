@@ -1,0 +1,606 @@
+{
+  "total": 75,
+  "extracted_at": "2025-11-01T15:20:11.217691",
+  "branches": [
+    {
+      "name": "Agentia Bucuresti Plaza Mall",
+      "address": "B-dul Timisoara, Nr. 26, Sector 6, BUCURESTI",
+      "latitude": "44.428641",
+      "longitude": "26.035103",
+      "rating": 4.35,
+      "operating_hours": "Luni - Vineri: 10:00 - 22:00, Sambata: 10:00 - 22:00, Duminica: 10:00 - 22:00"
+    },
+    {
+      "name": "Agentia Bucuresti AFI Cotroceni Mall",
+      "address": "B-dul Vasile Milea, Nr. 4, Sector 6, BUCURESTI",
+      "latitude": "44.43074",
+      "longitude": "26.051912",
+      "rating": 3.04,
+      "operating_hours": "Luni - Vineri: 10:00 - 22:00, Sambata: 10:00 - 22:00, Duminica: 10:00 - 22:00"
+    },
+    {
+      "name": "Agentia Bucuresti Park Lake Mall",
+      "address": "B-dul. Liviu Rebreanu, Nr. 4, Sector 3, BUCURESTI",
+      "latitude": "44.421381",
+      "longitude": "26.150455",
+      "rating": 4.0,
+      "operating_hours": "Luni - Vineri: 10:00 - 21:00, Sambata: 10:00 - 21:00, Duminica: 10:00 - 21:00"
+    },
+    {
+      "name": "Agentia Bucuresti Militari Shopping Mall",
+      "address": "Bd. Iuliu Maniu, Nr. 536-560 si 560 B, Sector 6, BUCURESTI",
+      "latitude": "44.440240",
+      "longitude": "25.983100",
+      "rating": 3.16,
+      "operating_hours": "Luni - Vineri: 10:00 - 18:30, Sambata: 10:00 - 18:30, Duminica: 10:00 - 18:30"
+    },
+    {
+      "name": "Agentia Mega Mall",
+      "address": "Bd. Pierre De Coubertin, Nr 3-5, Sector 2, BUCURESTI",
+      "latitude": "44.441880",
+      "longitude": "26.152120",
+      "rating": 4.3,
+      "operating_hours": "Luni - Vineri: 10:00 - 21:00, Sambata: 10:00 - 21:00, Duminica: 10:00 - 21:00"
+    },
+    {
+      "name": "Agentia Auchan Pallady Mall",
+      "address": "Bd. Theodor Pallady, Nr. 51, Sector 3, BUCURESTI",
+      "latitude": "44.4082830946424",
+      "longitude": "26.2031296839483",
+      "rating": 4.3,
+      "operating_hours": "Luni - Vineri: 09:00 - 21:00, Sambata: 09:00 - 21:00, Duminica: 09:00 - 21:00"
+    },
+    {
+      "name": "Agentia Sun Plaza Mall",
+      "address": "Calea Vacaresti, Nr. 391, BUCURESTI",
+      "latitude": "44.395385",
+      "longitude": "26.116302",
+      "rating": 3.87,
+      "operating_hours": "Luni - Vineri: 10:00 - 19:00, Sambata: 11:00 - 17:00, Duminica: 11:00 - 17:00"
+    },
+    {
+      "name": "Agentia Auchan Vitan Mall",
+      "address": "Calea Vitan, Nr. 236, Sector 3, BUCURESTI",
+      "latitude": "44.407975",
+      "longitude": "26.140285",
+      "rating": 3.78,
+      "operating_hours": "Luni - Vineri: 10:00 - 19:00, Sambata: 10:00 - 19:00, Duminica: 10:00 - 19:00"
+    },
+    {
+      "name": "Agentia Bucuresti Mall",
+      "address": "Calea Vitan, nr. 55-59, sector 3, BUCURESTI",
+      "latitude": "44.419732",
+      "longitude": "26.126733",
+      "rating": 5.0,
+      "operating_hours": "Luni - Vineri: 10:00 - 22:00, Sambata: 10:00 - 22:00, Duminica: 10:00 - 22:00"
+    },
+    {
+      "name": "Agentia Bucuresti Baneasa Mall",
+      "address": "Sos. Bucuresti Ploiesti, Nr. 44 A, Sector 1, BUCURESTI",
+      "latitude": "44.509593",
+      "longitude": "26.088742",
+      "rating": 3.57,
+      "operating_hours": "Luni - Vineri: 10:00 - 21:00, Sambata: 10:00 - 21:00, Duminica: 10:00 - 21:00"
+    },
+    {
+      "name": "Agentia Colosseum Mall",
+      "address": "Sos. Chitilei, Nr. 284, Sector 1, BUCURESTI",
+      "latitude": "44.49181333",
+      "longitude": "26.0141394",
+      "rating": 4.56,
+      "operating_hours": "Luni - Vineri: 10:00 - 18:30, Sambata: 10:30 - 17:00, Duminica: 10:00 - 17:00"
+    },
+    {
+      "name": "Agentia Bucuresti Promenada Mall",
+      "address": "Str. Calea Floreasca, Nr. 246B, Sector 1, BUCURESTI",
+      "latitude": "44.478596",
+      "longitude": "26.10269",
+      "rating": 3.98,
+      "operating_hours": "Luni - Vineri: 10:00 - 21:00, Sambata: 10:00 - 21:00, Duminica: 10:00 - 21:00"
+    },
+    {
+      "name": "Agentia Veranda Mall",
+      "address": "Str. Ziduri Mosi, Nr. 23, Sector 2, BUCURESTI",
+      "latitude": "44.451606",
+      "longitude": "26.130828",
+      "rating": 4.71,
+      "operating_hours": "Luni - Vineri: 10:00 - 22:00, Sambata: 10:00 - 22:00, Duminica: 10:00 - 22:00"
+    },
+    {
+      "name": "Agentia Basarabia",
+      "address": "B-dul Basarabia, Nr. 110, Bl. L8, Sector 2, BUCURESTI",
+      "latitude": "44.433662",
+      "longitude": "26.156039",
+      "rating": 4.78,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Rosetti",
+      "address": "B-dul Carol I, Nr. 23, Sector 3, BUCURESTI",
+      "latitude": "44.43622",
+      "longitude": "26.105482",
+      "rating": 2.5,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Dimitrie Pompeiu",
+      "address": "B-dul Dimitrie Pompeiu, Nr. 6A, Parter, Sector 2, BUCURESTI",
+      "latitude": "44.4801338",
+      "longitude": "26.1136844",
+      "rating": 4.96,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Victoria",
+      "address": "B-dul Iancu De Hunedoara, Nr. 6, Bl. H4, Sector 1, BUCURESTI",
+      "latitude": "44.452031",
+      "longitude": "26.088945",
+      "rating": 4.85,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Domenii",
+      "address": "B-dul Ion Mihalache, Nr. 126 , Sector 1, BUCURESTI",
+      "latitude": "44.464675",
+      "longitude": "26.069656",
+      "rating": 4.73,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia 1 Mai",
+      "address": "B-dul Ion Mihalache, Nr. 65, Sector 1, BUCURESTI",
+      "latitude": "44.45836",
+      "longitude": "26.077199",
+      "rating": 4.1,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Lujerului",
+      "address": "B-dul Iuliu Maniu, Nr. 14, Bl. 13, Sector 6, BUCURESTI",
+      "latitude": "44.43454522913085",
+      "longitude": "26.038987728831266",
+      "rating": 4.78,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Libertatii",
+      "address": "B-dul Libertatii, Nr. 18, Bl. 103-104, Tronson I si III, Sector 5, BUCURESTI",
+      "latitude": "44.430985",
+      "longitude": "26.091578",
+      "rating": 4.98,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Berceni",
+      "address": "Bd. Alexandru Obregia, Nr. 35, Bl. 35, Sector 4, BUCURESTI",
+      "latitude": "44.378584",
+      "longitude": "26.11899",
+      "rating": 4.41,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Bucurestii Noi",
+      "address": "Bd. Bucurestii Noi, Nr. 68, Sector 1, BUCURESTI",
+      "latitude": "44.486129",
+      "longitude": "26.038741",
+      "rating": 3.88,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Brancoveanu",
+      "address": "Bd. Constantin Brancoveanu, Nr. 114, Bl. 1/1, Sector 4, BUCURESTI",
+      "latitude": "44.387463",
+      "longitude": "26.10976",
+      "rating": 4.83,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Coposu",
+      "address": "Bd. Corneliu Coposu, Nr. 3-5, Bl. 101, Sector 3, BUCURESTI",
+      "latitude": "44.429993",
+      "longitude": "26.106177",
+      "rating": 4.6,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Decebal",
+      "address": "Bd. Decebal, Nr. 25-29, Piata Muncii, Sector 3, BUCURESTI",
+      "latitude": "44.431401",
+      "longitude": "26.137266",
+      "rating": 4.5,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Ghencea",
+      "address": "Bd. Ghencea, Nr. 126-132, Sector 6, BUCURESTI",
+      "latitude": "44.415442",
+      "longitude": "26.040668",
+      "rating": 4.61,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Piata Romana",
+      "address": "Bd. Gheorghe Magheru, Nr. 11, Parter, Sector 1, BUCURESTI",
+      "latitude": "44.444178",
+      "longitude": "26.097917",
+      "rating": 4.88,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Apusului",
+      "address": "Bd. Iuliu Maniu, Nr. 190, Bl. C1, Parter, Spatiul Comercial Nr. 1, Sector 6, BUCURESTI",
+      "latitude": "44.434128",
+      "longitude": "26.009933",
+      "rating": 4.29,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Gorjului",
+      "address": "Bd. Iuliu Maniu, Nr. 65, Sector 6, BUCURESTI",
+      "latitude": "44.433849",
+      "longitude": "26.020819",
+      "rating": 4.78,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Lacul Tei",
+      "address": "Bd. Lacul Tei, Nr. 109, Bl. 13, Sector 2, BUCURESTI",
+      "latitude": "44.461781",
+      "longitude": "26.118594",
+      "rating": 4.85,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Patrascanu",
+      "address": "Bd. Lucretiu Patrascanu, Nr. 19, Bl. MC18, Parter, Sector 3, BUCURESTI",
+      "latitude": "44.43636",
+      "longitude": "26.168214",
+      "rating": 5.0,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Titan",
+      "address": "Bd. Nicolae Grigorescu, Nr. 31, Bl. N22,  Sector 3, BUCURESTI",
+      "latitude": "44.426473",
+      "longitude": "26.16336",
+      "rating": 4.08,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Universitate",
+      "address": "Bd. Regina Elisabeta, Nr. 16, Sector 3, BUCURESTI",
+      "latitude": "44.435126",
+      "longitude": "26.099414",
+      "rating": 4.3,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Theodor Pallady",
+      "address": "Bd. Theodor Pallady, Nr. 1, Bl. 26, Sector 3, BUCURESTI",
+      "latitude": "44.413214",
+      "longitude": "26.165014",
+      "rating": 4.74,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Centrul Civic",
+      "address": "Bd. Unirii, Nr. 25-27, Bl. 14-15, Sector 4, BUCURESTI",
+      "latitude": "44.427425",
+      "longitude": "26.100763",
+      "rating": 3.0,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Unirii Bucuresti",
+      "address": "Bd. Unirii, nr. 59, BUCURESTI",
+      "latitude": "44.42623",
+      "longitude": "26.119834",
+      "rating": 5.0,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Sucursala Bucuresti Vest",
+      "address": "BDUL IULIU MANIU, NR. 6Q,  SECTOR 6, BUCURESTI",
+      "latitude": "44.434915",
+      "longitude": "26.050207",
+      "rating": 4.82,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:30, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Marriott",
+      "address": "Calea 13 Septembrie, Nr. 108-112, Bl. 52-54, Sector 5, BUCURESTI",
+      "latitude": "44.424228",
+      "longitude": "26.074311",
+      "rating": 4.76,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Perla Bucuresti",
+      "address": "Calea Dorobantilor, Nr. 102-110, Bl. 2, Sector 1, BUCURESTI",
+      "latitude": "44.454642",
+      "longitude": "26.098221",
+      "rating": 4.83,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Piata Chibrit",
+      "address": "Calea Grivitei, Nr. 395, Sector 1, BUCURESTI",
+      "latitude": "44.470493",
+      "longitude": "26.050163",
+      "rating": 2.87,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Mosilor",
+      "address": "Calea Mosilor, Nr. 274, Bl. 18, Sector 2, BUCURESTI",
+      "latitude": "44.441887",
+      "longitude": "26.118365",
+      "rating": 3.47,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Sebastian",
+      "address": "Calea Rahovei, Nr. 322, Bl. 67, Sector 5, BUCURESTI",
+      "latitude": "44.412883",
+      "longitude": "26.072789",
+      "rating": 4.92,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Stup",
+      "address": "Calea Serban Voda, Nr. 206, BUCURESTI",
+      "latitude": "44.414142",
+      "longitude": "26.103152",
+      "rating": 5.0,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Stirbei Voda",
+      "address": "Calea Stirbei Voda, Nr. 97-99, Bl. 25C-25D, Sector 1, BUCURESTI",
+      "latitude": "44.439718",
+      "longitude": "26.080782",
+      "rating": 4.73,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Drumul Taberei",
+      "address": "Drumul Taberei, Nr. 32, Sector 6, BUCURESTI",
+      "latitude": "44.42385",
+      "longitude": "26.04236",
+      "rating": 3.57,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Valea Argesului",
+      "address": "Drumul Taberei, Nr. 96, Bl. 521, Sector 6, BUCURESTI",
+      "latitude": "44.417583",
+      "longitude": "26.020326",
+      "rating": 4.63,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Sucursala Bucuresti Est",
+      "address": "Piata Alba Iulia, Nr. 2, Bl. I1, Sector 3, BUCURESTI",
+      "latitude": "44.426344",
+      "longitude": "26.129842",
+      "rating": 4.13,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:30, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Amzei",
+      "address": "Piata Amzei, Nr. 10-22, Sector 1, BUCURESTI",
+      "latitude": "44.44348",
+      "longitude": "26.09501",
+      "rating": 3.56,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Rahova",
+      "address": "Sos. Alexandriei, Nr. 16, Bl. L4, Sector 5, BUCURESTI",
+      "latitude": "44.405157",
+      "longitude": "26.061505",
+      "rating": 4.66,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Bagdasar",
+      "address": "Sos. Berceni, Nr. 35, Bl. 104, Sector 4, BUCURESTI",
+      "latitude": "44.384463",
+      "longitude": "26.130687",
+      "rating": 4.61,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Sucursala Bucuresti Nord",
+      "address": "Sos. Bucuresti Ploiesti, Nr. 43, Sector 1, BUCURESTI",
+      "latitude": "44.495352",
+      "longitude": "26.078591",
+      "rating": 4.36,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:30, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Doamna Ghica",
+      "address": "Sos. Colentina, Nr. 53, Bl. 59, Sector 2, BUCURESTI",
+      "latitude": "44.461634",
+      "longitude": "26.132436",
+      "rating": 4.73,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Calea Giurgiului",
+      "address": "Sos. Giurgiului, Nr. 127, Bl. 2B, Sector 4, BUCURESTI",
+      "latitude": "44.383173",
+      "longitude": "26.092345",
+      "rating": 4.1,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Bucur Obor",
+      "address": "Sos. Mihai Bravu, Nr. 10, Bl. P22, Sector 2, BUCURESTI",
+      "latitude": "44.446868",
+      "longitude": "26.125851",
+      "rating": 4.39,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Iancului",
+      "address": "Sos. Mihai Bravu, Nr. 139-145, Bl. D10, Sector 2, BUCURESTI",
+      "latitude": "44.438181",
+      "longitude": "26.136368",
+      "rating": 4.71,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Mihai Bravu",
+      "address": "Sos. Mihai Bravu, Nr. 290, Bl. 4, Sector 3, BUCURESTI",
+      "latitude": "44.427815",
+      "longitude": "26.138057",
+      "rating": 4.88,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Dristor",
+      "address": "Sos. Mihai Bravu, Nr. 305, Bl. 14A-14B, BUCURESTI",
+      "latitude": "44.420542",
+      "longitude": "26.137088",
+      "rating": 4.61,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Vitan",
+      "address": "Șos. Mihai Bravu, nr. 452-460, sector 3, BUCURESTI",
+      "latitude": "44.415453",
+      "longitude": "26.132959",
+      "rating": 4.23,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Soseaua Oltenitei",
+      "address": "Sos. Oltenitei, Nr. 232, Bl. 23, Sector 4, BUCURESTI",
+      "latitude": "44.390665",
+      "longitude": "26.128329",
+      "rating": 4.11,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Oraselul Copiilor",
+      "address": "Sos. Oltenitei, Nr. 50, Bl. 7A, Sector 4, BUCURESTI",
+      "latitude": "44.399267",
+      "longitude": "26.106403",
+      "rating": 4.25,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Pantelimon",
+      "address": "Sos. Pantelimon, Nr. 256, Bl. 53, Sector 2, BUCURESTI",
+      "latitude": "44.442097",
+      "longitude": "26.156968",
+      "rating": 3.92,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Morarilor",
+      "address": "Sos. Pantelimon, Nr. 328, Bl. 5, Sector 2, BUCURESTI",
+      "latitude": "44.44189",
+      "longitude": "26.170862",
+      "rating": 4.4,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Stefan Cel Mare",
+      "address": "Sos. Stefan Cel Mare, Nr. 16, Bl. 22, Parter, Sector 2, BUCURESTI",
+      "latitude": "44.452795",
+      "longitude": "26.103879",
+      "rating": 4.5,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Crangasi",
+      "address": "Sos. Virtutii, Nr. 148, Sector 6, BUCURESTI",
+      "latitude": "44.451034",
+      "longitude": "26.045714",
+      "rating": 4.29,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Sema Parc",
+      "address": "Splaiul Independentei, Nr. 319, Sector 6, BUCURESTI",
+      "latitude": "44.445161",
+      "longitude": "26.046263",
+      "rating": 3.92,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Timpuri Noi",
+      "address": "Splaiul Unirii, Nr. 165, Sector 3, BUCURESTI",
+      "latitude": "44.417195",
+      "longitude": "26.114196",
+      "rating": 2.67,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Dorobanti",
+      "address": "Str. Av. Radu Beller, Nr. 6, Bl. 20, Sector 1, BUCURESTI",
+      "latitude": "44.461472",
+      "longitude": "26.09482",
+      "rating": 4.61,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Aviatiei",
+      "address": "Str. Cap. Av. Serbanescu, Nr.26, Bl. 17B, Sector 1, BUCURESTI",
+      "latitude": "44.484572",
+      "longitude": "26.097069",
+      "rating": 4.64,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Gara De Nord",
+      "address": "Str. Dinicu Golescu, Nr. 38, Parter, Aripa Grivita, Sector 1, BUCURESTI",
+      "latitude": "44.444501",
+      "longitude": "26.078029",
+      "rating": 4.66,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Valea Ialomitei",
+      "address": "Str. Drumul Taberei, Nr. 82, Bl. C16, Parter, Sector 6, BUCURESTI",
+      "latitude": "44.421563",
+      "longitude": "26.020363",
+      "rating": 4.56,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Tineretului",
+      "address": "Str. Lanariei, Nr. 5, Sector 4, BUCURESTI",
+      "latitude": "44.415461",
+      "longitude": "26.106549",
+      "rating": 4.92,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Lipscani",
+      "address": "Str. Lipscani, Nr. 102, Sector 3, BUCURESTI",
+      "latitude": "44.432195",
+      "longitude": "26.105179",
+      "rating": 4.39,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Margeanului",
+      "address": "Str. Margeanului, Nr. 26, Bl. M23A, Sector 5, BUCURESTI",
+      "latitude": "44.409485",
+      "longitude": "26.059562",
+      "rating": 4.38,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    },
+    {
+      "name": "Agentia Divizia pentru Medici Bucuresti",
+      "address": "Str. Zarii, Nr. 13, Parter, Sector 5, BUCURESTI",
+      "latitude": "44.437589",
+      "longitude": "26.069033",
+      "rating": 4.79,
+      "operating_hours": "Luni - Vineri: 09:00 - 17:00, Sambata: inchis, Duminica: inchis"
+    }
+  ]
+}

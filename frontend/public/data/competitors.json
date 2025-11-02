@@ -1,0 +1,1325 @@
+[
+  {
+    "id": 0,
+    "name": "Agentia Bucuresti Plaza Mall",
+    "bank_name": "Transilavania",
+    "lat": 44.428641,
+    "lng": 26.035103
+  },
+  {
+    "id": 1,
+    "name": "Agentia Bucuresti AFI Cotroceni Mall",
+    "bank_name": "Transilavania",
+    "lat": 44.43074,
+    "lng": 26.051912
+  },
+  {
+    "id": 2,
+    "name": "Agentia Bucuresti Park Lake Mall",
+    "bank_name": "Transilavania",
+    "lat": 44.421381,
+    "lng": 26.150455
+  },
+  {
+    "id": 3,
+    "name": "Agentia Bucuresti Militari Shopping Mall",
+    "bank_name": "Transilavania",
+    "lat": 44.44024,
+    "lng": 25.9831
+  },
+  {
+    "id": 4,
+    "name": "Agentia Mega Mall",
+    "bank_name": "Transilavania",
+    "lat": 44.44188,
+    "lng": 26.15212
+  },
+  {
+    "id": 5,
+    "name": "Agentia Auchan Pallady Mall",
+    "bank_name": "Transilavania",
+    "lat": 44.4082830946424,
+    "lng": 26.2031296839483
+  },
+  {
+    "id": 6,
+    "name": "Agentia Sun Plaza Mall",
+    "bank_name": "Transilavania",
+    "lat": 44.395385,
+    "lng": 26.116302
+  },
+  {
+    "id": 7,
+    "name": "Agentia Auchan Vitan Mall",
+    "bank_name": "Transilavania",
+    "lat": 44.407975,
+    "lng": 26.140285
+  },
+  {
+    "id": 8,
+    "name": "Agentia Bucuresti Mall",
+    "bank_name": "Transilavania",
+    "lat": 44.419732,
+    "lng": 26.126733
+  },
+  {
+    "id": 9,
+    "name": "Agentia Bucuresti Baneasa Mall",
+    "bank_name": "Transilavania",
+    "lat": 44.509593,
+    "lng": 26.088742
+  },
+  {
+    "id": 10,
+    "name": "Agentia Colosseum Mall",
+    "bank_name": "Transilavania",
+    "lat": 44.49181333,
+    "lng": 26.0141394
+  },
+  {
+    "id": 11,
+    "name": "Agentia Bucuresti Promenada Mall",
+    "bank_name": "Transilavania",
+    "lat": 44.478596,
+    "lng": 26.10269
+  },
+  {
+    "id": 12,
+    "name": "Agentia Veranda Mall",
+    "bank_name": "Transilavania",
+    "lat": 44.451606,
+    "lng": 26.130828
+  },
+  {
+    "id": 13,
+    "name": "Agentia Basarabia",
+    "bank_name": "Transilavania",
+    "lat": 44.433662,
+    "lng": 26.156039
+  },
+  {
+    "id": 14,
+    "name": "Agentia Rosetti",
+    "bank_name": "Transilavania",
+    "lat": 44.43622,
+    "lng": 26.105482
+  },
+  {
+    "id": 15,
+    "name": "Agentia Dimitrie Pompeiu",
+    "bank_name": "Transilavania",
+    "lat": 44.4801338,
+    "lng": 26.1136844
+  },
+  {
+    "id": 16,
+    "name": "Agentia Victoria",
+    "bank_name": "Transilavania",
+    "lat": 44.452031,
+    "lng": 26.088945
+  },
+  {
+    "id": 17,
+    "name": "Agentia Domenii",
+    "bank_name": "Transilavania",
+    "lat": 44.464675,
+    "lng": 26.069656
+  },
+  {
+    "id": 18,
+    "name": "Agentia 1 Mai",
+    "bank_name": "Transilavania",
+    "lat": 44.45836,
+    "lng": 26.077199
+  },
+  {
+    "id": 19,
+    "name": "Agentia Lujerului",
+    "bank_name": "Transilavania",
+    "lat": 44.43454522913085,
+    "lng": 26.038987728831266
+  },
+  {
+    "id": 20,
+    "name": "Agentia Libertatii",
+    "bank_name": "Transilavania",
+    "lat": 44.430985,
+    "lng": 26.091578
+  },
+  {
+    "id": 21,
+    "name": "Agentia Berceni",
+    "bank_name": "Transilavania",
+    "lat": 44.378584,
+    "lng": 26.11899
+  },
+  {
+    "id": 22,
+    "name": "Agentia Bucurestii Noi",
+    "bank_name": "Transilavania",
+    "lat": 44.486129,
+    "lng": 26.038741
+  },
+  {
+    "id": 23,
+    "name": "Agentia Brancoveanu",
+    "bank_name": "Transilavania",
+    "lat": 44.387463,
+    "lng": 26.10976
+  },
+  {
+    "id": 24,
+    "name": "Agentia Coposu",
+    "bank_name": "Transilavania",
+    "lat": 44.429993,
+    "lng": 26.106177
+  },
+  {
+    "id": 25,
+    "name": "Agentia Decebal",
+    "bank_name": "Transilavania",
+    "lat": 44.431401,
+    "lng": 26.137266
+  },
+  {
+    "id": 26,
+    "name": "Agentia Ghencea",
+    "bank_name": "Transilavania",
+    "lat": 44.415442,
+    "lng": 26.040668
+  },
+  {
+    "id": 27,
+    "name": "Agentia Piata Romana",
+    "bank_name": "Transilavania",
+    "lat": 44.444178,
+    "lng": 26.097917
+  },
+  {
+    "id": 28,
+    "name": "Agentia Apusului",
+    "bank_name": "Transilavania",
+    "lat": 44.434128,
+    "lng": 26.009933
+  },
+  {
+    "id": 29,
+    "name": "Agentia Gorjului",
+    "bank_name": "Transilavania",
+    "lat": 44.433849,
+    "lng": 26.020819
+  },
+  {
+    "id": 30,
+    "name": "Agentia Lacul Tei",
+    "bank_name": "Transilavania",
+    "lat": 44.461781,
+    "lng": 26.118594
+  },
+  {
+    "id": 31,
+    "name": "Agentia Patrascanu",
+    "bank_name": "Transilavania",
+    "lat": 44.43636,
+    "lng": 26.168214
+  },
+  {
+    "id": 32,
+    "name": "Agentia Titan",
+    "bank_name": "Transilavania",
+    "lat": 44.426473,
+    "lng": 26.16336
+  },
+  {
+    "id": 33,
+    "name": "Agentia Universitate",
+    "bank_name": "Transilavania",
+    "lat": 44.435126,
+    "lng": 26.099414
+  },
+  {
+    "id": 34,
+    "name": "Agentia Theodor Pallady",
+    "bank_name": "Transilavania",
+    "lat": 44.413214,
+    "lng": 26.165014
+  },
+  {
+    "id": 35,
+    "name": "Agentia Centrul Civic",
+    "bank_name": "Transilavania",
+    "lat": 44.427425,
+    "lng": 26.100763
+  },
+  {
+    "id": 36,
+    "name": "Agentia Unirii Bucuresti",
+    "bank_name": "Transilavania",
+    "lat": 44.42623,
+    "lng": 26.119834
+  },
+  {
+    "id": 37,
+    "name": "Sucursala Bucuresti Vest",
+    "bank_name": "Transilavania",
+    "lat": 44.434915,
+    "lng": 26.050207
+  },
+  {
+    "id": 38,
+    "name": "Agentia Marriott",
+    "bank_name": "Transilavania",
+    "lat": 44.424228,
+    "lng": 26.074311
+  },
+  {
+    "id": 39,
+    "name": "Agentia Perla Bucuresti",
+    "bank_name": "Transilavania",
+    "lat": 44.454642,
+    "lng": 26.098221
+  },
+  {
+    "id": 40,
+    "name": "Agentia Piata Chibrit",
+    "bank_name": "Transilavania",
+    "lat": 44.470493,
+    "lng": 26.050163
+  },
+  {
+    "id": 41,
+    "name": "Agentia Mosilor",
+    "bank_name": "Transilavania",
+    "lat": 44.441887,
+    "lng": 26.118365
+  },
+  {
+    "id": 42,
+    "name": "Agentia Sebastian",
+    "bank_name": "Transilavania",
+    "lat": 44.412883,
+    "lng": 26.072789
+  },
+  {
+    "id": 43,
+    "name": "Stup",
+    "bank_name": "Transilavania",
+    "lat": 44.414142,
+    "lng": 26.103152
+  },
+  {
+    "id": 44,
+    "name": "Agentia Stirbei Voda",
+    "bank_name": "Transilavania",
+    "lat": 44.439718,
+    "lng": 26.080782
+  },
+  {
+    "id": 45,
+    "name": "Agentia Drumul Taberei",
+    "bank_name": "Transilavania",
+    "lat": 44.42385,
+    "lng": 26.04236
+  },
+  {
+    "id": 46,
+    "name": "Agentia Valea Argesului",
+    "bank_name": "Transilavania",
+    "lat": 44.417583,
+    "lng": 26.020326
+  },
+  {
+    "id": 47,
+    "name": "Sucursala Bucuresti Est",
+    "bank_name": "Transilavania",
+    "lat": 44.426344,
+    "lng": 26.129842
+  },
+  {
+    "id": 48,
+    "name": "Agentia Amzei",
+    "bank_name": "Transilavania",
+    "lat": 44.44348,
+    "lng": 26.09501
+  },
+  {
+    "id": 49,
+    "name": "Agentia Rahova",
+    "bank_name": "Transilavania",
+    "lat": 44.405157,
+    "lng": 26.061505
+  },
+  {
+    "id": 50,
+    "name": "Agentia Bagdasar",
+    "bank_name": "Transilavania",
+    "lat": 44.384463,
+    "lng": 26.130687
+  },
+  {
+    "id": 51,
+    "name": "Sucursala Bucuresti Nord",
+    "bank_name": "Transilavania",
+    "lat": 44.495352,
+    "lng": 26.078591
+  },
+  {
+    "id": 52,
+    "name": "Agentia Doamna Ghica",
+    "bank_name": "Transilavania",
+    "lat": 44.461634,
+    "lng": 26.132436
+  },
+  {
+    "id": 53,
+    "name": "Agentia Calea Giurgiului",
+    "bank_name": "Transilavania",
+    "lat": 44.383173,
+    "lng": 26.092345
+  },
+  {
+    "id": 54,
+    "name": "Agentia Bucur Obor",
+    "bank_name": "Transilavania",
+    "lat": 44.446868,
+    "lng": 26.125851
+  },
+  {
+    "id": 55,
+    "name": "Agentia Iancului",
+    "bank_name": "Transilavania",
+    "lat": 44.438181,
+    "lng": 26.136368
+  },
+  {
+    "id": 56,
+    "name": "Agentia Mihai Bravu",
+    "bank_name": "Transilavania",
+    "lat": 44.427815,
+    "lng": 26.138057
+  },
+  {
+    "id": 57,
+    "name": "Agentia Dristor",
+    "bank_name": "Transilavania",
+    "lat": 44.420542,
+    "lng": 26.137088
+  },
+  {
+    "id": 58,
+    "name": "Agentia Vitan",
+    "bank_name": "Transilavania",
+    "lat": 44.415453,
+    "lng": 26.132959
+  },
+  {
+    "id": 59,
+    "name": "Agentia Soseaua Oltenitei",
+    "bank_name": "Transilavania",
+    "lat": 44.390665,
+    "lng": 26.128329
+  },
+  {
+    "id": 60,
+    "name": "Agentia Oraselul Copiilor",
+    "bank_name": "Transilavania",
+    "lat": 44.399267,
+    "lng": 26.106403
+  },
+  {
+    "id": 61,
+    "name": "Agentia Pantelimon",
+    "bank_name": "Transilavania",
+    "lat": 44.442097,
+    "lng": 26.156968
+  },
+  {
+    "id": 62,
+    "name": "Agentia Morarilor",
+    "bank_name": "Transilavania",
+    "lat": 44.44189,
+    "lng": 26.170862
+  },
+  {
+    "id": 63,
+    "name": "Agentia Stefan Cel Mare",
+    "bank_name": "Transilavania",
+    "lat": 44.452795,
+    "lng": 26.103879
+  },
+  {
+    "id": 64,
+    "name": "Agentia Crangasi",
+    "bank_name": "Transilavania",
+    "lat": 44.451034,
+    "lng": 26.045714
+  },
+  {
+    "id": 65,
+    "name": "Agentia Sema Parc",
+    "bank_name": "Transilavania",
+    "lat": 44.445161,
+    "lng": 26.046263
+  },
+  {
+    "id": 66,
+    "name": "Agentia Timpuri Noi",
+    "bank_name": "Transilavania",
+    "lat": 44.417195,
+    "lng": 26.114196
+  },
+  {
+    "id": 67,
+    "name": "Agentia Dorobanti",
+    "bank_name": "Transilavania",
+    "lat": 44.461472,
+    "lng": 26.09482
+  },
+  {
+    "id": 68,
+    "name": "Agentia Aviatiei",
+    "bank_name": "Transilavania",
+    "lat": 44.484572,
+    "lng": 26.097069
+  },
+  {
+    "id": 69,
+    "name": "Agentia Gara De Nord",
+    "bank_name": "Transilavania",
+    "lat": 44.444501,
+    "lng": 26.078029
+  },
+  {
+    "id": 70,
+    "name": "Agentia Valea Ialomitei",
+    "bank_name": "Transilavania",
+    "lat": 44.421563,
+    "lng": 26.020363
+  },
+  {
+    "id": 71,
+    "name": "Agentia Tineretului",
+    "bank_name": "Transilavania",
+    "lat": 44.415461,
+    "lng": 26.106549
+  },
+  {
+    "id": 72,
+    "name": "Agentia Lipscani",
+    "bank_name": "Transilavania",
+    "lat": 44.432195,
+    "lng": 26.105179
+  },
+  {
+    "id": 73,
+    "name": "Agentia Margeanului",
+    "bank_name": "Transilavania",
+    "lat": 44.409485,
+    "lng": 26.059562
+  },
+  {
+    "id": 74,
+    "name": "Agentia Divizia pentru Medici Bucuresti",
+    "bank_name": "Transilavania",
+    "lat": 44.437589,
+    "lng": 26.069033
+  },
+  {
+    "id": 75,
+    "name": "BCR Unirea Center",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 76,
+    "name": "BCR Unirea",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 77,
+    "name": "BCR Izvor",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 78,
+    "name": "BCR Universitate",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 79,
+    "name": "BCR Libertatii",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 80,
+    "name": "BCR Nerva Traian",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 81,
+    "name": "BCR Gheorghe Sincai",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 82,
+    "name": "BCR Unic",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 83,
+    "name": "BCR Serban Voda",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 84,
+    "name": "BCR Romana",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 85,
+    "name": "BCR Plevnei",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 86,
+    "name": "BCR Sector 5",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 87,
+    "name": "BCR Mosilor",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 88,
+    "name": "BCR Dristor",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 89,
+    "name": "BCR Sebastian",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 90,
+    "name": "BCR Sector 3",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 91,
+    "name": "BCR Mihai Bravu",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 92,
+    "name": "BCR Sector 1",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 93,
+    "name": "BCR Stefan cel Mare",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 94,
+    "name": "BCR Dorobanti",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 95,
+    "name": "BCR Piata Victoriei",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 96,
+    "name": "BCR Constantin Brancoveanu",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 97,
+    "name": "BCR Bobocica",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 98,
+    "name": "BCR Sector 2",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 99,
+    "name": "BCR Grivita",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 100,
+    "name": "BCR Park Lake",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 101,
+    "name": "BCR Toporasi",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 102,
+    "name": "BCR The Bridge",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 103,
+    "name": "BCR Lacul Tei",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 104,
+    "name": "BCR Politehnica",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 105,
+    "name": "BCR Rahova",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 106,
+    "name": "BCR Dr. Obregia",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 107,
+    "name": "BCR Ion Mihalache",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 108,
+    "name": "BCR Sector 6",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 109,
+    "name": "BCR Colentina",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 110,
+    "name": "BCR Drumul Taberei 34",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 111,
+    "name": "BCR Oltenitei",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 112,
+    "name": "BCR Balta Alba",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 113,
+    "name": "BCR Private Banking Bucuresti",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 114,
+    "name": "BCR Crangasi",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 115,
+    "name": "BCR Giurgiului",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 116,
+    "name": "BCR Mall Plaza",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 117,
+    "name": "BCR Lujerului",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 118,
+    "name": "BCR Ghencea",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 119,
+    "name": "BCR Th. Pallady",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 120,
+    "name": "BCR Berceni",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 121,
+    "name": "BCR Pantelimon",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 122,
+    "name": "BCR Iris Titan",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 123,
+    "name": "BCR WTC",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 124,
+    "name": "BCR Pipera",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 125,
+    "name": "BCR Pantelimon II",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 126,
+    "name": "BCR Drumul Taberei",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 127,
+    "name": "BCR Piata Chibrit",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 128,
+    "name": "BCR Vergului (Cora)",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 129,
+    "name": "BCR Titan",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 130,
+    "name": "BCR Popesti Leordeni",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 131,
+    "name": "BCR Iuliu Maniu",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 132,
+    "name": "BCR Ikea Pallady",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 133,
+    "name": "BCR Ikea Baneasa",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 134,
+    "name": "BCR Baneasa",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 135,
+    "name": "BCR Voluntari",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 136,
+    "name": "BCR Bucurestii Noi",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 137,
+    "name": "BCR Bragadiru",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 138,
+    "name": "BCR Otopeni",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 139,
+    "name": "BCR Buftea",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 140,
+    "name": "BCR Bolintin Vale",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 141,
+    "name": "BCR Videle",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 142,
+    "name": "BCR Titu",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 143,
+    "name": "BCR Urziceni",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 144,
+    "name": "BCR Ploiesti Sud",
+    "bank_name": "BCR",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 145,
+    "name": "ING Office Theodor Pallady",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 146,
+    "name": "ING Bank Obregia",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 147,
+    "name": "ING Office Bucur Obor",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 148,
+    "name": "ING Office Cotroceni Mall",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 149,
+    "name": "ING Office Stefan cel Mare Polona",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 150,
+    "name": "ING Office Mosilor",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 151,
+    "name": "ING Office Titan",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 152,
+    "name": "ING Office Buzesti",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 153,
+    "name": "ING Bank Uverturii",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 154,
+    "name": "ING Office 1 Decembrie",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 155,
+    "name": "ING Office 13 Septembrie",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 156,
+    "name": "ING Office Alba Iulia",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 157,
+    "name": "ING Office Bucurestii Noi",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 158,
+    "name": "ING Office Aviatiei",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 159,
+    "name": "ING Office Balcescu",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 160,
+    "name": "ING Office Baneasa",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 161,
+    "name": "ING Office Brancoveanu",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 162,
+    "name": "ING Office Dorobanti",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 163,
+    "name": "ING Office Dristor",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 164,
+    "name": "ING Office Drumul Taberei",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 165,
+    "name": "ING Office Gara de Nord",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 166,
+    "name": "ING Office Giurgiului",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 167,
+    "name": "ING Office Granitului",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 168,
+    "name": "ING Office Mihalache",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 169,
+    "name": "ING Office Militari",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 170,
+    "name": "ING Office Nerva Traian",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 171,
+    "name": "ING Bank Pantelimon",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 172,
+    "name": "ING Office Tineretului",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 173,
+    "name": "ING Office Titulescu",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 174,
+    "name": "ING Office Unirii",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 175,
+    "name": "ING Office Vitan-Oltenitei",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 176,
+    "name": "ING Office Colentina",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 177,
+    "name": "ING Office Gorjului",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 178,
+    "name": "ING Office Oltenitei",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 179,
+    "name": "ING Office Tricodava",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 180,
+    "name": "ING Bank Victoriei",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 181,
+    "name": "ING Bank Decebal",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 182,
+    "name": "ING Bank Opera",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 183,
+    "name": "ING Office Costin Georgian",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 184,
+    "name": "ING Office Crangasi",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 185,
+    "name": "ING Office Expozitiei",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 186,
+    "name": "ING Office Sebastian",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 187,
+    "name": "ING Office Splai Centru Vechi",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  },
+  {
+    "id": 188,
+    "name": "ING Office Park Lake",
+    "bank_name": "ING",
+    "lat": 0.0,
+    "lng": 0.0
+  }
+]

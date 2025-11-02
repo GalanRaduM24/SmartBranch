@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Git
+.git/
+.gitignore
+
+# Datasets (not needed in container)
+datasets/
+
+# Databases (not needed in container)
+database/
+
+# Misc
+*.log
+.DS_Store
+README.md

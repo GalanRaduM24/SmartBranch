@@ -1,0 +1,290 @@
+[
+  {
+    "id": 0,
+    "name": "AGENTIA VITAN",
+    "lat": 44.426667,
+    "lng": 26.129216
+  },
+  {
+    "id": 1,
+    "name": "AGENTIA PIATA AMZEI",
+    "lat": 44.444695,
+    "lng": 26.095685
+  },
+  {
+    "id": 2,
+    "name": "AGENTIA BARBU VACARESCU",
+    "lat": 44.452753,
+    "lng": 26.105907
+  },
+  {
+    "id": 3,
+    "name": "AGENTIA MOSILOR",
+    "lat": 44.443901,
+    "lng": 26.11916
+  },
+  {
+    "id": 4,
+    "name": "AGENTIA BUCURESTI",
+    "lat": 44.450709,
+    "lng": 26.088168
+  },
+  {
+    "id": 5,
+    "name": "AGENTIA OBOR",
+    "lat": 44.450174,
+    "lng": 26.124419
+  },
+  {
+    "id": 6,
+    "name": "AGENTIA UVERTURII",
+    "lat": 44.439262,
+    "lng": 26.027881
+  },
+  {
+    "id": 7,
+    "name": "AGENTIA PERLA",
+    "lat": 44.453652,
+    "lng": 26.098701
+  },
+  {
+    "id": 8,
+    "name": "AGENTIA APARATORII PATRIEI",
+    "lat": 44.379091,
+    "lng": 26.135416
+  },
+  {
+    "id": 9,
+    "name": "AGENTIA GORJULUI",
+    "lat": 44.433805,
+    "lng": 26.019702
+  },
+  {
+    "id": 10,
+    "name": "AGENTIA COLENTINA 1( CARREFOUR)",
+    "lat": 44.47619,
+    "lng": 26.160748
+  },
+  {
+    "id": 11,
+    "name": "AGENTIA BRATIANU",
+    "lat": 44.43165,
+    "lng": 26.102979
+  },
+  {
+    "id": 12,
+    "name": "AGENTIA MAGHERU",
+    "lat": 44.43898,
+    "lng": 26.100238
+  },
+  {
+    "id": 13,
+    "name": "AGENTIA TITAN",
+    "lat": 44.413502,
+    "lng": 26.164373
+  },
+  {
+    "id": 14,
+    "name": "AGENTIA COTROCENI",
+    "lat": 44.431521,
+    "lng": 26.051365
+  },
+  {
+    "id": 15,
+    "name": "AGENTIA TOPORASI",
+    "lat": 44.380805,
+    "lng": 26.092699
+  },
+  {
+    "id": 16,
+    "name": "AGENTIA CHIBRIT",
+    "lat": 44.470403,
+    "lng": 26.05097
+  },
+  {
+    "id": 17,
+    "name": "AGENTIA GRIVITA",
+    "lat": 44.446901,
+    "lng": 26.077123
+  },
+  {
+    "id": 18,
+    "name": "AGENTIA IANCULUI",
+    "lat": 44.441112,
+    "lng": 26.134357
+  },
+  {
+    "id": 19,
+    "name": "AGENTIA SINCAI",
+    "lat": 44.413899,
+    "lng": 26.10567
+  },
+  {
+    "id": 20,
+    "name": "AGENTIA AVIATIEI",
+    "lat": 44.479478,
+    "lng": 26.097881
+  },
+  {
+    "id": 21,
+    "name": "AGENTIA OBREGIA",
+    "lat": 44.386918,
+    "lng": 26.117284
+  },
+  {
+    "id": 22,
+    "name": "AGENTIA 13 SEPTEMBRIE",
+    "lat": 44.424459,
+    "lng": 26.076568
+  },
+  {
+    "id": 23,
+    "name": "AGENTIA APUSULUI",
+    "lat": 44.433763,
+    "lng": 26.01258
+  },
+  {
+    "id": 24,
+    "name": "AGENTIA UNIREA",
+    "lat": 44.427389,
+    "lng": 26.100126
+  },
+  {
+    "id": 25,
+    "name": "AGENTIA VERGULUI",
+    "lat": 44.437856,
+    "lng": 26.186361
+  },
+  {
+    "id": 26,
+    "name": "AGENTIA TITAN EST",
+    "lat": 44.416197,
+    "lng": 26.176221
+  },
+  {
+    "id": 27,
+    "name": "AGENTIA GHENCEA",
+    "lat": 44.415442,
+    "lng": 26.0449
+  },
+  {
+    "id": 28,
+    "name": "AGENTIA SUN PLAZA",
+    "lat": 44.39541,
+    "lng": 26.12281
+  },
+  {
+    "id": 29,
+    "name": "AGENTIA LUJERULUI",
+    "lat": 44.434577,
+    "lng": 26.037569
+  },
+  {
+    "id": 30,
+    "name": "AGENTIA PIPERA",
+    "lat": 44.482693,
+    "lng": 26.120713
+  },
+  {
+    "id": 31,
+    "name": "AGENTIA BRANCOVEANU",
+    "lat": 44.398581,
+    "lng": 26.107945
+  },
+  {
+    "id": 32,
+    "name": "AGENTIA TITAN MALL",
+    "lat": 44.420402,
+    "lng": 26.179413
+  },
+  {
+    "id": 33,
+    "name": "AGENTIA BUCURESTI MALL",
+    "lat": 44.419841,
+    "lng": 26.125595
+  },
+  {
+    "id": 34,
+    "name": "AGENTIA DRISTOR",
+    "lat": 44.419465,
+    "lng": 26.138287
+  },
+  {
+    "id": 35,
+    "name": "AGENTIA RAHOVA",
+    "lat": 44.406483,
+    "lng": 26.064774
+  },
+  {
+    "id": 36,
+    "name": "AGENTIA ION MIHALACHE",
+    "lat": 44.460988,
+    "lng": 26.0738
+  },
+  {
+    "id": 37,
+    "name": "AGENTIA COLENTINA",
+    "lat": 44.461452,
+    "lng": 26.133493
+  },
+  {
+    "id": 38,
+    "name": "AGENTIA PANTELIMON",
+    "lat": 44.442212,
+    "lng": 26.166491
+  },
+  {
+    "id": 39,
+    "name": "AGENTIA DOROBANTI",
+    "lat": 44.460457,
+    "lng": 26.094729
+  },
+  {
+    "id": 40,
+    "name": "AGENTIA BUCURESTII NOI",
+    "lat": 44.482607,
+    "lng": 26.041417
+  },
+  {
+    "id": 41,
+    "name": "AGENTIA CRANGASI",
+    "lat": 44.453943,
+    "lng": 26.05242
+  },
+  {
+    "id": 42,
+    "name": "AGENTIA DECEBAL",
+    "lat": 44.429563,
+    "lng": 26.135025
+  },
+  {
+    "id": 43,
+    "name": "AGENTIA DELFINULUI",
+    "lat": 44.442827,
+    "lng": 26.156114
+  },
+  {
+    "id": 44,
+    "name": "AGENTIA PROMENADA",
+    "lat": 44.478299,
+    "lng": 26.10352
+  },
+  {
+    "id": 45,
+    "name": "AGENTIA DRUMUL TABEREI",
+    "lat": 44.418861,
+    "lng": 26.019763
+  },
+  {
+    "id": 46,
+    "name": "AGENTIA MILITARI",
+    "lat": 44.433166,
+    "lng": 26.03725
+  },
+  {
+    "id": 47,
+    "name": "AGENTIA FEERIA",
+    "lat": 44.506208,
+    "lng": 26.089176
+  }
+]

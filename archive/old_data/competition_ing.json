@@ -1,0 +1,438 @@
+{
+  "total": 54,
+  "extracted_at": "2025-11-02T06:01:00.000Z",
+  "branches": [
+    {
+      "name": "ING Bank - Crangasi",
+      "address": "Calea Crangasi, nr. 18, Sectorul 6, Bucuresti",
+      "latitude": "44.453733",
+      "longitude": "26.050165",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - 13 Septembrie",
+      "address": "Calea 13 Septembrie, nr. 107-109, bl. 103-105, Bucuresti",
+      "latitude": "44.424326",
+      "longitude": "26.076322",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Dorobanti",
+      "address": "Calea Dorobantilor, nr. 135-145, Sectorul 1, Bucuresti",
+      "latitude": "44.456527",
+      "longitude": "26.096553",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Titan",
+      "address": "Bulevardul Nicolae Grigorescu, nr. 31 A, bl. N 21, Bucuresti",
+      "latitude": "44.425704",
+      "longitude": "26.163591",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Cotroceni Mall",
+      "address": "Bulevardul Iuliu Maniu, nr. 7, Sectorul 6, Bucuresti",
+      "latitude": "44.434121",
+      "longitude": "26.019485",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Iancului",
+      "address": "Strada Mihai Bravu, nr. 107-119, Bucuresti",
+      "latitude": "44.439803",
+      "longitude": "26.135024",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Gara de Nord",
+      "address": "Calea Grivitei, nr. 163, Sectorul 1, Bucuresti",
+      "latitude": "44.446725",
+      "longitude": "26.077499",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Bucurestii Noi",
+      "address": "Bulevardul Bucurestii Noi, nr. 64, Bucuresti",
+      "latitude": "44.486764",
+      "longitude": "26.038198",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Gorjului",
+      "address": "Bulevardul Iuliu Maniu, nr. 158 A, bl. J, Sectorul 6, Bucuresti",
+      "latitude": "44.434886",
+      "longitude": "26.016176",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Stefan cel Mare",
+      "address": "Soseaua Stefan cel Mare, nr. 56-58, Sectorul 2, Bucuresti",
+      "latitude": "44.452765",
+      "longitude": "26.102137",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Mosilor",
+      "address": "Calea Mosilor, nr. 284, bl. 22 A, Sectorul 3, Bucuresti",
+      "latitude": "44.444584",
+      "longitude": "26.119868",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Nerva Traian",
+      "address": "Bulevardul Nerva Traian, nr. 5, bl. M 65, Bucuresti",
+      "latitude": "44.423107",
+      "longitude": "26.118524",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Dristor",
+      "address": "Strada Dristorului, nr. 96, bl. 17, Sectorul 3, Bucuresti",
+      "latitude": "44.423227",
+      "longitude": "26.137496",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Unirii",
+      "address": "Bulevardul Corneliu Coposu, nr. 3, bl. 101, Sectorul 3, Bucuresti",
+      "latitude": "44.429914",
+      "longitude": "26.106294",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Giurgiului",
+      "address": "Soseaua Giurgiului, nr. 119, bl. 11, Bucuresti",
+      "latitude": "44.388748",
+      "longitude": "26.092955",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Romana",
+      "address": "Bulevardul General Gheorghe Magheru, nr. 32-36, Sectorul 1, Bucuresti",
+      "latitude": "44.437395",
+      "longitude": "26.097801",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Cotroceni",
+      "address": "Soseaua Cotroceni, nr. 11, Sectorul 6, Bucuresti",
+      "latitude": "44.437503",
+      "longitude": "26.069011",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Drumul Taberei",
+      "address": "Drumul Taberei, nr. 90, bl. C 8, Bucuresti",
+      "latitude": "44.417472",
+      "longitude": "26.035378",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Aviatiei",
+      "address": "Soseaua Pipera, nr. 35, Bucuresti",
+      "latitude": "44.479941",
+      "longitude": "26.100818",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Buzesti",
+      "address": "Strada Buzesti, nr. 63-69, Sectorul 1, Bucuresti",
+      "latitude": "44.449925",
+      "longitude": "26.083159",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Obregia",
+      "address": "Bulevardul Alexandru Obregia, nr. 31, bl. 5, Sectorul 4, Bucuresti",
+      "latitude": "44.381817",
+      "longitude": "26.115971",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Lacul Tei",
+      "address": "Bulevardul Lacul Tei, nr. 121, Sectorul 2, Bucuresti",
+      "latitude": "44.462891",
+      "longitude": "26.121039",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Balcescu",
+      "address": "Bulevardul Nicolae Balcescu, nr. 22, Sectorul 1, Bucuresti",
+      "latitude": "44.438840",
+      "longitude": "26.100990",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Mihalache",
+      "address": "Bulevardul Ion Mihalache, nr. 109, bl. 13 A, Sectorul 1, Bucuresti",
+      "latitude": "44.461860",
+      "longitude": "26.073344",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Titulescu",
+      "address": "Soseaua Nicolae Titulescu, nr. 64, bl. 24 A, Sectorul 1, Bucuresti",
+      "latitude": "44.452967",
+      "longitude": "26.074560",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Tricodava",
+      "address": "Strada Brasov, nr. 28, bl. 719, Sectorul 6, Bucuresti",
+      "latitude": "44.416539",
+      "longitude": "26.034143",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Obor",
+      "address": "Strada Mihai Bravu, nr. 7, Bucuresti",
+      "latitude": "44.446648",
+      "longitude": "26.125638",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Stirbei Voda",
+      "address": "Strada Stirbei Voda, nr. 103, bl. 24 A, Sectorul 1, Bucuresti",
+      "latitude": "44.439016",
+      "longitude": "26.079920",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Theodor Pallady",
+      "address": "Bulevardul Pallady Theodor, nr. 2, bl. M 2 A, Sectorul 3, Bucuresti",
+      "latitude": "44.412688",
+      "longitude": "26.164851",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Pantelimon",
+      "address": "Soseaua Pantelimon, nr. 256, bl. 53, Bucuresti",
+      "latitude": "44.442941",
+      "longitude": "26.154644",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Oltenitei",
+      "address": "Soseaua Oltenitei, nr. 50-52, bl. 7 A, sc. 1, Bucuresti",
+      "latitude": "44.386133",
+      "longitude": "26.138352",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Alba Iulia",
+      "address": "Piata Alba Iulia, nr. 2, bl. I 1, Bucuresti",
+      "latitude": "44.426135",
+      "longitude": "26.130080",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Colentina",
+      "address": "Soseaua Colentina, nr. 24, bl. 10, Bucuresti",
+      "latitude": "44.469159",
+      "longitude": "26.143890",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Calarasi",
+      "address": "Bulevardul Decebal, nr. 22, bl. S 2 B, Sectorul 3, Bucuresti",
+      "latitude": "44.198748",
+      "longitude": "27.319576",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Oltenitei",
+      "address": "Soseaua Oltenitei, nr. 252, bl. 149, Bucuresti",
+      "latitude": "44.386133",
+      "longitude": "26.138352",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Chibrit",
+      "address": "Calea Grivitei, nr. 395, Sectorul 1, Bucuresti",
+      "latitude": "44.470446",
+      "longitude": "26.050039",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Victoriei",
+      "address": "Calea Victoriei, nr. 60-64, Sectorul 3, Bucuresti",
+      "latitude": "44.437395",
+      "longitude": "26.097801",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Baneasa",
+      "address": "Soseaua Bucuresti - Ploiesti, nr. 24-28, Bucuresti",
+      "latitude": "44.492452",
+      "longitude": "26.079635",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Favorit",
+      "address": "Drumul Taberei, nr. 32, Bucuresti",
+      "latitude": "44.419810",
+      "longitude": "26.028383",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Sebastian",
+      "address": "Strada Prahova, nr. 293, bl. 81 A, Bucuresti",
+      "latitude": "44.419392",
+      "longitude": "26.067313",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Granitului",
+      "address": "Soseaua Pantelimon, nr. 354, bl. 2, Bucuresti",
+      "latitude": "44.440835",
+      "longitude": "26.178903",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Brancoveanu",
+      "address": "Bulevardul Constantin Brancoveanu, nr. 114, bl. M 1/1, Bucuresti",
+      "latitude": "44.428687",
+      "longitude": "26.100438",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Militari",
+      "address": "Bulevardul Iuliu Maniu, nr. 16, bl. 14, Sectorul 6, Bucuresti",
+      "latitude": "44.434121",
+      "longitude": "26.019485",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Metropolis",
+      "address": "Strada Grigore Alexandrescu, nr. 89-97, Corp C, Sectorul 1, Bucuresti",
+      "latitude": "44.452015",
+      "longitude": "26.096954",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Crystal Tower",
+      "address": "Bulevardul Iancu de Hunedoara, nr. 48, Bucuresti",
+      "latitude": "44.452402",
+      "longitude": "26.088521",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Opera",
+      "address": "Strada Costache Negri, nr. 1-5, Bucuresti",
+      "latitude": "44.432504",
+      "longitude": "26.078582",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Tineretului",
+      "address": "Bulevardul Gheorghe Sincai, nr. 2, bl. 4, Sectorul 4, Bucuresti",
+      "latitude": "44.414446",
+      "longitude": "26.105958",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Unirii",
+      "address": "Bulevardul Unirii, nr. 68, Bucuresti",
+      "latitude": "44.427141",
+      "longitude": "26.096401",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - 1 Decembrie",
+      "address": "Bulevardul 1 Decembrie 1918, nr. 37, bl. P 105, Sectorul 3, Bucuresti",
+      "latitude": "44.415852",
+      "longitude": "26.175825",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Uverturii",
+      "address": "Bulevardul Uverturii, nr. 85, bl. O 14, Sectorul 6, Bucuresti",
+      "latitude": "44.436845",
+      "longitude": "26.033097",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Stefan cel Mare",
+      "address": "Soseaua Stefan cel Mare, nr. 12, bl. 18, Sectorul 2, Bucuresti",
+      "latitude": "44.452765",
+      "longitude": "26.102137",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Tipografilor",
+      "address": "Strada Tipografilor, nr. 11-15, Sectorul 1, Bucuresti",
+      "latitude": "44.483826",
+      "longitude": "26.072239",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Uverturii",
+      "address": "Bulevardul Uverturii, nr. 49, Sectorul 6, Bucuresti",
+      "latitude": "44.436845",
+      "longitude": "26.033097",
+      "rating": null,
+      "operating_hours": ""
+    },
+    {
+      "name": "ING Bank - Oltenitei",
+      "address": "Soseaua Oltenitei, nr. 31, Bucuresti",
+      "latitude": "44.386133",
+      "longitude": "26.138352",
+      "rating": null,
+      "operating_hours": ""
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Frontend build
+frontend/build/
+
+# ML Models (large files - optional, uncomment to exclude)
+# ml/models/*.pkl
+
+# Data files (optional, uncomment if too large)
+# datasets/**/*.json
+# datasets/**/*.csv
+# datasets/**/*.geojson
+
+# Test coverage
+coverage/
+.coverage
+.pytest_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Archive folder (optional - keep for now)
+# archive/

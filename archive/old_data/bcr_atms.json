@@ -1,0 +1,146 @@
+{
+  "total": 20,
+  "extracted_at": "2025-11-02T05:57:00.000Z",
+  "atms": [
+    {
+      "name": "ATM",
+      "address": "STR.LIPSCANI NR.25, BUCURESTI",
+      "latitude": "44.430043",
+      "longitude": "26.104098"
+      
+    },
+    {
+      "name": "MFM",
+      "address": "BD.UNIRII NR.25-27, BUCURESTI",
+      "latitude": "44.427465",
+      "longitude": "26.095757"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "STR.DANIELOPOL NR.2-4, BUCURESTI",
+      "latitude": "44.418571",
+      "longitude": "26.096392"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "BD.UNIRII NR.37, BUCURESTI",
+      "latitude": "44.425418",
+      "longitude": "26.122251"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "BD.UNIRII NR.43-45, BUCURESTI",
+      "latitude": "44.418571",
+      "longitude": "26.096392"
+      
+    },
+    {
+      "name": "MFM",
+      "address": "BD.UNIRII NR.43-45, BUCURESTI",
+      "latitude": "44.418571",
+      "longitude": "26.096392"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "STR.APOLODOR NR.17B, BUCURESTI",
+      "latitude": "44.418571",
+      "longitude": "26.096392"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "STR.APOLODOR NR.17, BUCURESTI",
+      "latitude": "44.428301",
+      "longitude": "26.093911"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "BD.REGINA ELISABETA NR.5, BUCURESTI",
+      "latitude": "44.435212",
+      "longitude": "26.100892"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "BD.HRISTO BOTEV NR.16-18, BUCURESTI",
+      "latitude": "44.432389",
+      "longitude": "26.108980"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "STR.SCAUNE NR.1-3, BUCURESTI",
+      "latitude": "44.435367",
+      "longitude": "26.105629"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "BD.NICOLAE BALCESCU NR.2, BUCURESTI",
+      "latitude": "44.438333",
+      "longitude": "26.101087"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "STR.MIRCEA VODA NR.44, BUCURESTI",
+      "latitude": "44.418571",
+      "longitude": "26.096392"
+      
+    },
+    {
+      "name": "MFM",
+      "address": "BD.LIBERTATII NR.1, BUCURESTI",
+      "latitude": "44.424259",
+      "longitude": "26.090715"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "BD.LIBERTATII NR.1, BUCURESTI",
+      "latitude": "44.424259",
+      "longitude": "26.090715"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "BD.REGINA ELISABETA NR.53, BUCURESTI",
+      "latitude": "44.435377",
+      "longitude": "26.100904"
+      
+    },
+    {
+      "name": "MFM",
+      "address": "CALEA VICTORIEI NR.46, BUCURESTI",
+      "latitude": "44.435979",
+      "longitude": "26.097872"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "CALEA VICTORIEI NR.46, BUCURESTI",
+      "latitude": "44.435979",
+      "longitude": "26.097872"
+      
+    },
+    {
+      "name": "MFM",
+      "address": "STR.NERVA TRAIAN NR.13, BUCURESTI",
+      "latitude": "44.418959",
+      "longitude": "26.114892"
+      
+    },
+    {
+      "name": "ATM",
+      "address": "BD.GH.SINCAI NR.6 BL.2, BUCURESTI",
+      "latitude": "44.418571",
+      "longitude": "26.096392"
+      
+    }
+  ]
+}

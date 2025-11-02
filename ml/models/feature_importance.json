@@ -1,0 +1,134 @@
+{
+  "lgb_importance": [
+    {
+      "feature": "area_km2",
+      "importance": 177
+    },
+    {
+      "feature": "avg_density",
+      "importance": 157
+    },
+    {
+      "feature": "growth_score",
+      "importance": 124
+    },
+    {
+      "feature": "raiffeisen_atm_count",
+      "importance": 101
+    },
+    {
+      "feature": "market_share",
+      "importance": 77
+    },
+    {
+      "feature": "max_density",
+      "importance": 74
+    },
+    {
+      "feature": "competitor_count",
+      "importance": 62
+    },
+    {
+      "feature": "raiffeisen_density",
+      "importance": 54
+    },
+    {
+      "feature": "saturation_index",
+      "importance": 23
+    },
+    {
+      "feature": "competitor_density",
+      "importance": 21
+    },
+    {
+      "feature": "competition_intensity",
+      "importance": 21
+    },
+    {
+      "feature": "raiffeisen_branch_count",
+      "importance": 8
+    },
+    {
+      "feature": "competitor_brands",
+      "importance": 4
+    },
+    {
+      "feature": "raiffeisen_total",
+      "importance": 0
+    },
+    {
+      "feature": "max_foot_traffic",
+      "importance": 0
+    },
+    {
+      "feature": "avg_foot_traffic",
+      "importance": 0
+    }
+  ],
+  "shap_importance": [
+    {
+      "feature": "avg_density",
+      "shap_importance": 0.05133304919459373
+    },
+    {
+      "feature": "max_density",
+      "shap_importance": 0.037861869721410424
+    },
+    {
+      "feature": "area_km2",
+      "shap_importance": 0.014311252290035919
+    },
+    {
+      "feature": "raiffeisen_atm_count",
+      "shap_importance": 0.012367142517408227
+    },
+    {
+      "feature": "market_share",
+      "shap_importance": 0.007188480155984043
+    },
+    {
+      "feature": "growth_score",
+      "shap_importance": 0.007058363379447016
+    },
+    {
+      "feature": "competitor_count",
+      "shap_importance": 0.005533555594946019
+    },
+    {
+      "feature": "competition_intensity",
+      "shap_importance": 0.003112402744833252
+    },
+    {
+      "feature": "raiffeisen_density",
+      "shap_importance": 0.0021546713764361365
+    },
+    {
+      "feature": "competitor_density",
+      "shap_importance": 0.0009195509661598072
+    },
+    {
+      "feature": "saturation_index",
+      "shap_importance": 0.0007103361525220873
+    },
+    {
+      "feature": "raiffeisen_branch_count",
+      "shap_importance": 0.0005113387404600449
+    },
+    {
+      "feature": "competitor_brands",
+      "shap_importance": 0.00011999045449427617
+    },
+    {
+      "feature": "raiffeisen_total",
+      "shap_importance": 0.0
+    },
+    {
+      "feature": "max_foot_traffic",
+      "shap_importance": 0.0
+    },
+    {
+      "feature": "avg_foot_traffic",
+      "shap_importance": 0.0
+    }
+  ]
+}

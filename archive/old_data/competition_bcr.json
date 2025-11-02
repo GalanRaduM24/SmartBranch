@@ -1,0 +1,566 @@
+{
+  "total": 40,
+  "extracted_at": "2025-11-02T05:54:00.000Z",
+  "branches": [
+    {
+      "name": "BCR Unirea Center",
+      "address": "Bulevardul Unirii nr. 25-27 bl. 14-15 parter, 30119 Bucuresti",
+      "latitude": "44.427465",
+      "longitude": "26.095757",
+      "rating": null,
+      "operating_hours": "Program indisponibil pe site"
+    },
+    {
+      "name": "BCR Unirea",
+      "address": "Bulevardul Unirii nr.43-45 bl.E2-E3, 30824 Bucuresti",
+      "latitude": "44.427064",
+      "longitude": "26.112312",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Izvor",
+      "address": "Bulevardul Libertatii nr.22 bl.102, 050707 Bucuresti",
+      "latitude": "44.431105",
+      "longitude": "26.091571",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Universitate",
+      "address": "Calea Victoriei nr. 46, 30016 Bucuresti",
+      "latitude": "44.435979",
+      "longitude": "26.097872",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Libertatii",
+      "address": "Bulevardul Libertatii nr.1 bl.A1-A2, 40127 Bucuresti",
+      "latitude": "44.431105",
+      "longitude": "26.091571",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Nerva Traian",
+      "address": "Strada Nerva Traian nr. 13 bl. M69, 31042 Bucuresti",
+      "latitude": "44.421051",
+      "longitude": "26.116808",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Gheorghe Sincai",
+      "address": "Bulevardul Gh. Sincai nr.6 bl. 2 parter, 40316 Bucuresti",
+      "latitude": "44.415035",
+      "longitude": "26.106790",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Unic",
+      "address": "Bulevardul Nicolae Balcescu nr.27-33, 10054 Bucuresti",
+      "latitude": "44.439425",
+      "longitude": "26.100010",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Serban Voda",
+      "address": "Calea Serban Voda nr.209, 40215 Bucuresti",
+      "latitude": "44.409202",
+      "longitude": "26.098101",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Romana",
+      "address": "Bulevardul Gh. Magheru nr.43 si Strada Mendeleev nr.46 - 48, 10326 Bucuresti",
+      "latitude": "44.451469",
+      "longitude": "26.086271",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Plevnei",
+      "address": "Strada Stirbei Voda, nr. 95 bl 25B, 10236 Bucuresti",
+      "latitude": "44.439945",
+      "longitude": "26.081387",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Sector 5",
+      "address": "Bulevardul Tudor Vladimirescu nr.57 bl. T4, 50882 Bucuresti",
+      "latitude": "44.422722",
+      "longitude": "26.073184",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Mosilor",
+      "address": "Calea Mosilor nr.290 bl.36, 20896 Bucuresti",
+      "latitude": "44.444686",
+      "longitude": "26.120715",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Dristor",
+      "address": "Soseaua Mihai Bravu nr.305 bl.14A(14a -14b), 30307 Bucuresti",
+      "latitude": "44.420782",
+      "longitude": "26.137082",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Sebastian",
+      "address": "Calea Rahovei nr.322 bl. 67 sc.1 parter, 50904 Bucuresti",
+      "latitude": "44.413187",
+      "longitude": "26.072655",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Sector 3",
+      "address": "Soseaua Mihai Bravu nr.196 bl.200, 30967 Bucuresti",
+      "latitude": "44.434546",
+      "longitude": "26.101098",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Mihai Bravu",
+      "address": "Soseaua Mihai Bravu nr.172 bl.230, 21341 Bucuresti",
+      "latitude": "44.437101",
+      "longitude": "26.136169",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Sector 1",
+      "address": "Calea Victoriei nr.155 bl.D1 sector 1, 10073 Bucuresti",
+      "latitude": "44.463345",
+      "longitude": "26.087443",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Stefan cel Mare",
+      "address": "Soseaua St.cel Mare nr.60 bl.41 parter, 20152 Bucuresti",
+      "latitude": "44.451972",
+      "longitude": "26.118920",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Dorobanti",
+      "address": "Calea Dorobanti nr.111-117, 10562 Bucuresti",
+      "latitude": "44.447926",
+      "longitude": "26.099122",
+      "rating": null,
+      "operating_hours": "Temporar program special (Reluare activitate 20 Octombrie 2025)"
+    },
+    {
+      "name": "BCR Piata Victoriei",
+      "address": "Soseaua Nicolae Titulescu nr. 4 - 8 sector 1, 11141 Bucuresti",
+      "latitude": "44.452004",
+      "longitude": "26.077079",
+      "rating": null,
+      "operating_hours": "Program indisponibil pe site"
+    },
+    {
+      "name": "BCR Constantin Brancoveanu",
+      "address": "Strada Alunisului nr.3 bl. 12 C parter sector 4, 40741 Bucuresti",
+      "latitude": "44.397042",
+      "longitude": "26.107833",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Bobocica",
+      "address": "Strada Calea Vitan nr.233 bl. 1A parter Sector 3, 31294 Bucuresti",
+      "latitude": "44.409991",
+      "longitude": "26.137400",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Sector 2",
+      "address": "Strada Ziduri Mosi nr.23, sector 2, Bucuresti, 21586 Bucuresti",
+      "latitude": "44.453339",
+      "longitude": "26.127755",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Grivita",
+      "address": "Calea Grivitei nr.160 bl.42, 10746 Bucuresti",
+      "latitude": "44.452405",
+      "longitude": "26.081360",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Park Lake",
+      "address": "Bulevardul Liviu Rebreanu nr 4, 31783 Bucuresti",
+      "latitude": "44.421176",
+      "longitude": "26.148953",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 12:00 - 16:00 / 16:30 - 20:00, Sâmbătă: 12:00 - 20:00, Duminică: Închisă"
+    },
+    {
+      "name": "BCR Toporasi",
+      "address": "Soseaua Giurgiului nr. 90, 40673 Bucuresti",
+      "latitude": "44.397673",
+      "longitude": "26.096123",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR The Bridge",
+      "address": "Soseaua Orhideelor, nr.15D, 60071 Bucuresti",
+      "latitude": "44.445822",
+      "longitude": "26.059945",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Lacul Tei",
+      "address": "Bulevardul Lacul Tei nr.119 bl.5A1 parter, 20381 Bucuresti",
+      "latitude": "44.462508",
+      "longitude": "26.120181",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Politehnica",
+      "address": "Splaiul Independentei nr.313, 60042 Bucuresti",
+      "latitude": "44.444126",
+      "longitude": "26.053845",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Rahova",
+      "address": "Soseaua Alexandriei nr.11 bl.C11 parter, 51527 Bucuresti",
+      "latitude": "44.413187",
+      "longitude": "26.072655",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Dr. Obregia",
+      "address": "Strada Dr.Al.Obregia nr.2B bl.2B parter, 41733 Bucuresti",
+      "latitude": "44.388788",
+      "longitude": "26.117735",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Ion Mihalache",
+      "address": "Bulevardul Ion Mihalache nr.106 bl.84, 11202 Bucuresti",
+      "latitude": "44.462265",
+      "longitude": "26.073072",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Sector 6",
+      "address": "Bulevardul Doina Cornea, nr. 4E, sector 6, cladirea AFI Park 1, 61328 Bucuresti",
+      "latitude": "44.417081",
+      "longitude": "26.034965",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Colentina",
+      "address": "Soseaua Colentina nr.26, 21181 Bucuresti",
+      "latitude": "44.469159",
+      "longitude": "26.143890",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Drumul Taberei 34",
+      "address": "Strada Drumul Taberei nr. 32 parter, 61387 Bucuresti",
+      "latitude": "44.423448",
+      "longitude": "26.042346",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Oltenitei",
+      "address": "Soseaua Oltenitei nr.240 bl.48, 41331 Bucuresti",
+      "latitude": "44.388882",
+      "longitude": "26.132119",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Balta Alba",
+      "address": "Strada Nicolae Grigorescu nr.31A bloc N21, 30438 Bucuresti",
+      "latitude": "44.423208",
+      "longitude": "26.177026",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Private Banking Bucuresti",
+      "address": "Bulevardul Aviatorilor nr.92, 11867 Bucuresti",
+      "latitude": "44.455704",
+      "longitude": "26.086063",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Crangasi",
+      "address": "Calea Crangasi nr.10 bl.19A parter, 60336 Bucuresti",
+      "latitude": "44.454097",
+      "longitude": "26.053425",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Giurgiului",
+      "address": "Soseaua Giurgiului nr.131 bl.1 parter, 40665 Bucuresti",
+      "latitude": "44.393628",
+      "longitude": "26.093638",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Mall Plaza",
+      "address": "Bulevardul Timisoara nr.26, 61331 Bucuresti",
+      "latitude": "44.427876",
+      "longitude": "26.040172",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 10:00 - 14:00 / 14:30 - 20:00, Sâmbătă - Duminică: 12:00 - 20:00"
+    },
+    {
+      "name": "BCR Lujerului",
+      "address": "Bulevardul Iuliu Maniu nr.18-20 bl.15 A+B, 61106 Bucuresti",
+      "latitude": "44.434358",
+      "longitude": "26.037028",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Ghencea",
+      "address": "Strada Brasov nr. 25 sector 6, 61699 Bucuresti",
+      "latitude": "44.415261",
+      "longitude": "26.034965",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Th. Pallady",
+      "address": "Bulevardul Th. Pallady nr.7-9 bl.R5, 32258 Bucuresti",
+      "latitude": "44.412149",
+      "longitude": "26.169381",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Berceni",
+      "address": "Strada Ion Iriceanu nr.20-22 bl.131-132, 42075 Bucuresti",
+      "latitude": "44.388269",
+      "longitude": "26.117490",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Pantelimon",
+      "address": "Soseaua Pantelimon nr.291 bl 9 parter, 21616 Bucuresti",
+      "latitude": "44.433764",
+      "longitude": "26.185306",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Iris Titan",
+      "address": "Bulevardul 1 Decembrie 1918, nr. 33A, 32455 Bucuresti",
+      "latitude": "44.421261",
+      "longitude": "26.175466",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 12:00 - 16:00 / 16:30 - 20:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR WTC",
+      "address": "Piata Montreal nr.10, 11469 Bucuresti",
+      "latitude": "44.475196",
+      "longitude": "26.070668",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Pipera",
+      "address": "Strada Dimitrie Pompei nr.6 C, 20337 Bucuresti",
+      "latitude": "44.481111",
+      "longitude": "26.118647",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Pantelimon II",
+      "address": "Soseaua Pantelimon nr.357 bl B1 parter, 21624 Bucuresti",
+      "latitude": "44.441185",
+      "longitude": "26.180907",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Drumul Taberei",
+      "address": "Strada Drumul Taberei nr. 82, 61403 Bucuresti",
+      "latitude": "44.417081",
+      "longitude": "26.034965",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Piata Chibrit",
+      "address": "Calea Grivitei nr.397, 10722 Bucuresti",
+      "latitude": "44.471691",
+      "longitude": "26.049027",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Vergului (Cora)",
+      "address": "Soseaua Vergului nr.18, 22448 Bucuresti",
+      "latitude": "44.438191",
+      "longitude": "26.175082",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 10:00 - 13:00 / 13:30 - 18:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Titan",
+      "address": "Bulevardul Basarabiei nr.256, 30352 Bucuresti",
+      "latitude": "44.423208",
+      "longitude": "26.177026",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Popesti Leordeni",
+      "address": "Soseaua Oltenitei nr.66 parter, jud. Ilfov, 77160 Popesti Leordeni",
+      "latitude": "44.379669",
+      "longitude": "26.169220",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Iuliu Maniu",
+      "address": "Bulevardul Iuliu Maniu nr.190 - 192 bloc C1 parter, 61124 Bucuresti",
+      "latitude": "44.433753",
+      "longitude": "26.018970",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Ikea Pallady",
+      "address": "Bulevardul Th. Pallady, nr 57, 32258 Bucuresti",
+      "latitude": "44.405968",
+      "longitude": "26.205829",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 12:00 - 16:00 / 16:30 - 20:00, Sâmbătă - Duminică: 12:00 - 20:00"
+    },
+    {
+      "name": "BCR Ikea Baneasa",
+      "address": "Soseaua Bucuresti – Ploiesti, nr. 42A, 13696 Bucuresti",
+      "latitude": "44.505123",
+      "longitude": "26.081856",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 12:00 - 16:00 / 16:30 - 20:00, Sâmbătă - Duminică: 12:00 - 20:00"
+    },
+    {
+      "name": "BCR Baneasa",
+      "address": "Soseaua Bucuresti - Ploiesti, nr. 44 A, 13696 Bucuresti",
+      "latitude": "44.473609",
+      "longitude": "26.063383",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 10:00 - 14:00 / 14:30 - 20:00, Sâmbătă - Duminică: 10:00 - 20:00"
+    },
+    {
+      "name": "BCR Voluntari",
+      "address": "Soseaua Bucuresti Afumati nr.52, jud. Ilfov, 77190 Voluntari",
+      "latitude": "44.486331",
+      "longitude": "26.180281",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Bucurestii Noi",
+      "address": "Bulevardul Bucurestii Noi nr.170, 12369 Bucuresti",
+      "latitude": "44.496921",
+      "longitude": "26.030320",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Bragadiru",
+      "address": "Soseaua Alexandriei, Bl. D3 - 2, parter, jud. Ilfov, 77025 Bragadiru",
+      "latitude": "44.369239",
+      "longitude": "25.973763",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Otopeni",
+      "address": "Calea Bucuresti nr.82 bl.B2-2 parter, jud. Ilfov, 75100 Otopeni",
+      "latitude": "44.549344",
+      "longitude": "26.069287",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Buftea",
+      "address": "Bulevardul Mihai Eminescu nr. 18 - 22 bl. R6 parter, jud. Ilfov, 70000 Buftea",
+      "latitude": "44.561033",
+      "longitude": "25.948039",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Bolintin Vale",
+      "address": "Strada Republicii Bl.B5 Sc.A parter, 85100 Bolintin Vale",
+      "latitude": "44.446232",
+      "longitude": "25.760103",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 08:30 - 13:00 / 13:30 - 16:30, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Videle",
+      "address": "Soseaua Giurgiului nr. 24, 145300 Videle",
+      "latitude": "44.272073",
+      "longitude": "25.524130",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 08:30 - 13:00 / 13:30 - 16:30, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Titu",
+      "address": "Strada I.C.Visarion nr.8, 135500 Titu",
+      "latitude": "44.660649",
+      "longitude": "25.569429",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 08:30 - 13:00 / 13:30 - 16:30, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Urziceni",
+      "address": "Calea Bucuresti nr. 42, 925300 Urziceni",
+      "latitude": "44.712692",
+      "longitude": "26.637965",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    },
+    {
+      "name": "BCR Ploiesti Sud",
+      "address": "Strada Mihai Eminescu nr. 28 A, 100329 Ploiesti",
+      "latitude": "44.926796",
+      "longitude": "26.028357",
+      "rating": null,
+      "operating_hours": "Luni - Vineri: 09:00 - 13:00 / 13:30 - 17:00, Sâmbătă - Duminică: Închisă"
+    }
+  ]
+}

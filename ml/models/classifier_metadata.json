@@ -1,0 +1,93 @@
+{
+  "classes": [
+    "ATM",
+    "Skip"
+  ],
+  "n_features": 16,
+  "feature_names": [
+    "growth_score",
+    "area_km2",
+    "raiffeisen_atm_count",
+    "raiffeisen_branch_count",
+    "raiffeisen_total",
+    "competitor_count",
+    "competitor_brands",
+    "avg_density",
+    "max_density",
+    "avg_foot_traffic",
+    "max_foot_traffic",
+    "raiffeisen_density",
+    "competitor_density",
+    "market_share",
+    "saturation_index",
+    "competition_intensity"
+  ],
+  "test_accuracy": 0.8333333333333334,
+  "test_f1_macro": 0.7,
+  "feature_importance": [
+    {
+      "feature": "avg_foot_traffic",
+      "importance": 0.19830693461707438
+    },
+    {
+      "feature": "max_foot_traffic",
+      "importance": 0.17353035271816902
+    },
+    {
+      "feature": "avg_density",
+      "importance": 0.1608079159767949
+    },
+    {
+      "feature": "max_density",
+      "importance": 0.14125710198485447
+    },
+    {
+      "feature": "area_km2",
+      "importance": 0.08772891861103486
+    },
+    {
+      "feature": "market_share",
+      "importance": 0.05939252240821411
+    },
+    {
+      "feature": "saturation_index",
+      "importance": 0.03594864802953682
+    },
+    {
+      "feature": "competitor_count",
+      "importance": 0.03119464547632644
+    },
+    {
+      "feature": "competitor_density",
+      "importance": 0.021209033150120397
+    },
+    {
+      "feature": "competition_intensity",
+      "importance": 0.019509238573244776
+    },
+    {
+      "feature": "competitor_brands",
+      "importance": 0.018875403721179077
+    },
+    {
+      "feature": "raiffeisen_branch_count",
+      "importance": 0.014538263087937804
+    },
+    {
+      "feature": "growth_score",
+      "importance": 0.012284058739698147
+    },
+    {
+      "feature": "raiffeisen_total",
+      "importance": 0.010428895432809166
+    },
+    {
+      "feature": "raiffeisen_atm_count",
+      "importance": 0.009377876477133909
+    },
+    {
+      "feature": "raiffeisen_density",
+      "importance": 0.005610190995871721
+    }
+  ]
+}
